@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ch3-001",
+    "anchor": "Baltimore, Easton, and Annapolis",
+    "layer": "place",
+    "note": "Maryland’s chief tidewater towns: Baltimore (major commercial port), Annapolis (state capital), and Easton (county seat of Talbot County on the Eastern Shore).",
+    "source": "Wikipedia, “Annapolis”, https://en.wikipedia.org/wiki/Annapolis,_Maryland",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-002",
+    "anchor": "stratagems",
+    "layer": "vocab",
+    "note": "Stratagems: clever schemes or traps meant to catch someone.",
+    "source": "Merriam-Webster, “stratagem”, https://www.merriam-webster.com/dictionary/stratagem",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-003",
+    "anchor": "touching tar without being defiled",
+    "layer": "allusion",
+    "note": "Echoes Ecclesiasticus (Sirach) 13:1 in the Biblical Apocrypha (“He that toucheth pitch shall be defiled therewith”), warning that forbidden acts leave stains.",
+    "source": "Wikipedia, “Book of Sirach”, https://en.wikipedia.org/wiki/Book_of_Sirach",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-004",
+    "anchor": "riding equipage",
+    "layer": "vocab",
+    "note": "Equipage: fine carriages, horses, and matching gear kept for travel.",
+    "source": "Merriam-Webster, “equipage”, https://www.merriam-webster.com/dictionary/equipage",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-005",
+    "anchor": "livery establishments",
+    "layer": "history",
+    "note": "Commercial stables in cities that boarded, groomed, and rented out carriage horses and coaches for wealthy customers.",
+    "source": "Wikipedia, “Livery stable”, https://en.wikipedia.org/wiki/Livery_stable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-006",
+    "anchor": "gigs, besides dearborns and barouches",
+    "layer": "history",
+    "note": "Three 19th-century carriage types: light two-wheeled open gigs, modest four-wheeled curtained dearborns, and luxurious open summer barouches with folding hoods.",
+    "source": "Wikipedia, “Barouche”, https://en.wikipedia.org/wiki/Barouche",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-007",
+    "anchor": "curried",
+    "layer": "vocab",
+    "note": "Curried: brushed and cleaned with a toothed metal horse-comb.",
+    "source": "Merriam-Webster, “curry”, https://www.merriam-webster.com/dictionary/curry",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-008",
+    "anchor": "could not brook",
+    "layer": "vocab",
+    "note": "Brook: to tolerate, put up with, or endure.",
+    "source": "Merriam-Webster, “brook”, https://www.merriam-webster.com/dictionary/brook",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-009",
+    "anchor": "riches of Job",
+    "layer": "allusion",
+    "note": "Refers to the biblical figure Job (Job 1:3), described as “the greatest of all the men of the east” in flocks, herds, and servants.",
+    "source": "Wikipedia, “Book of Job”, https://en.wikipedia.org/wiki/Book_of_Job",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-010",
+    "anchor": "Georgia trader",
+    "layer": "history",
+    "note": "A domestic slave trader buying enslaved people in Upper South states like Maryland to march or ship south to booming cotton plantations in Georgia and Alabama.",
+    "source": "Wikipedia, “Slave trade in the United States”, https://en.wikipedia.org/wiki/Slave_trade_in_the_United_States",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-011",
+    "anchor": "forever sundered",
+    "layer": "vocab",
+    "note": "Sundered: torn apart and separated permanently.",
+    "source": "Merriam-Webster, “sunder”, https://www.merriam-webster.com/dictionary/sunder",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-012",
+    "anchor": "send in spies",
+    "layer": "history",
+    "note": "Slaveholders frequently paid informers or sent unfamiliar white men to question enslaved workers secretly and report signs of discontent or escape plots.",
+    "source": "Wikipedia, “Slavery in the United States”, https://en.wikipedia.org/wiki/Slavery_in_the_United_States",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-013",
+    "anchor": "maxim",
+    "layer": "vocab",
+    "note": "Maxim: a brief saying expressing a practical rule of conduct.",
+    "source": "Merriam-Webster, “maxim”, https://www.merriam-webster.com/dictionary/maxim",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-014",
+    "anchor": "imbibe prejudices",
+    "layer": "vocab",
+    "note": "Imbibe: to absorb or take in ideas and biases gradually.",
+    "source": "Merriam-Webster, “imbibe”, https://www.merriam-webster.com/dictionary/imbibe",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-015",
+    "anchor": "mutually execrate",
+    "layer": "vocab",
+    "note": "Execrate: to loathe bitterly and curse.",
+    "source": "Merriam-Webster, “execrate”, https://www.merriam-webster.com/dictionary/execrate",
+    "status": "draft",
+    "checker": null
+  }
+]

@@ -254,5 +254,39 @@ window.OMCOVERS = (function () {
       R(27, 84, 6, 1.5, '#f2ba49', ' opacity=".55"') + R(25, 92, 10, 1.5, '#f2ba49', ' opacity=".4"') + R(23, 100, 14, 1.5, '#f2ba49', ' opacity=".28"')) };
   })();
 
+  // FREDERICK DOUGLASS: the North Star and Big Dipper above Maryland pines and white sails on the Chesapeake.
+  (function () {
+    let rings = '', shimmer = '';
+    for (let i = 0; i < 4; i++) rings += C(50, 26, 9 + i * 5.5, 'none', ' stroke="#e8be5a" stroke-width="' + f(.75 - i * .12) + '" opacity="' + f(.55 - i * .11) + '"');
+    const dipper = [[14, 48], [21, 52], [25, 45], [32, 43], [38, 39], [42, 33], [36, 34]];
+    let stars = P('M14 48 L21 52 L25 45 L32 43 L38 39 L42 33 L36 34 L38 39', 'none', ' stroke="#f2dca1" stroke-width=".45" opacity=".32"') +
+      L('M42 33 L49 26.8', '#f2ca66', .55, ' stroke-dasharray="1.4 1.6" opacity=".48"');
+    for (const [x, y] of dipper) stars += C(x, y, 1.25, '#f4e3b8') + C(x, y, 2.5, '#e8be5a', ' opacity=".22"');
+    stars += C(74, 18, .9, '#efe3c3', ' opacity=".75"') + C(84, 30, 1.1, '#efe3c3', ' opacity=".85"') + C(18, 22, .9, '#efe3c3', ' opacity=".7"') + C(64, 14, .8, '#efe3c3', ' opacity=".65"');
+    for (let y = 74; y <= 104; y += 6) {
+      const w = 18 - (y - 74) * .35;
+      shimmer += R(f(50 - w / 2), y, f(w), 1.5, '#e8be5a', ' opacity="' + f(.64 - (y - 74) * .014) + '"');
+    }
+    const pine = (cx, topY, baseW) => P('M' + cx + ' ' + topY + ' L' + (cx - baseW * .45) + ' ' + (topY + 9) + ' H' + (cx - baseW * .2) + ' L' + (cx - baseW * .75) + ' ' + (topY + 18) + ' H' + (cx - baseW * .3) + ' L' + (cx - baseW) + ' 70 H' + (cx + baseW) + ' L' + (cx + baseW * .3) + ' ' + (topY + 18) + ' H' + (cx + baseW * .75) + ' L' + (cx + baseW * .2) + ' ' + (topY + 9) + ' H' + (cx + baseW * .45) + ' Z', '#130f1c');
+    out['frederick-douglass'] = { paper: '#efe3c3', ink: '#221c2e', svg: svg('fd',
+      R(0, 0, 100, 112, '#201a2e') +
+      '<g mask="url(#ma-fd)"><rect width="100" height="70" fill="url(#dt-fd)" style="color:#3d3254" opacity=".68"/></g>' +
+      rings +
+      star(50, 26, 7.6, '#f2ca66') +
+      star(50, 26, 4.2, '#fff2c9') +
+      C(50, 26, 2.0, '#fff7dc') +
+      stars +
+      P('M0 70 V63 Q18 59 36 65 Q52 68 68 63 Q84 58 100 64 V70 Z', '#191424') +
+      pine(8, 43, 8) + pine(20, 48, 7) + pine(90, 45, 8) +
+      P('M71 68 L74 52 L77 68 Z', '#efe3c3', ' opacity=".9"') +
+      P('M78 68 L80 56 L82 68 Z', '#d8cbb0', ' opacity=".82"') +
+      sea(70, 2.1, 14, 0, '#29223b', '#efe3c3') +
+      sea(79, 2.4, 16, 2, '#1f192f', '#efe3c3') +
+      sea(89, 2.6, 18, -2, '#171224', '#efe3c3') +
+      sea(99, 2.8, 20, 1, '#110d1b', '#efe3c3') +
+      shimmer +
+      P('M0 106 C28 98 72 98 100 106 V112 H0 Z', '#0e0b16')) };
+  })();
+
   return out;
 })();
