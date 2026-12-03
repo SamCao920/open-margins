@@ -1,6 +1,6 @@
 # Paintings and engravings
 
-All eleven images are in the public domain (their painters died more than a century
+All twelve images are in the public domain (their painters died more than a century
 ago). The photographs and scans were downloaded from Wikimedia Commons, where they are marked
 public domain, by `.github/workflows/fetch-art.yml`, then resized for the web.
 
@@ -17,3 +17,4 @@ public domain, by `.github/workflows/fetch-art.yml`, then resized for the web.
 | pocock-*.jpg | After Nicholas Pocock, *The Brunswick and the Sinking Vengeur after the Battle of the Glorious First of June, 1794*, a frontispiece for Billy Budd, Sailor | https://commons.wikimedia.org/wiki/File:Nicholas_Pocock_%281740-1821%29_%28after%29_-_The_%27Brunswick%27_and_the_Sinking_%27Vengeur%27_after_the_Battle_of_the_Glorious_First_of_June%2C_1794_-_P20339_-_HMS_Excellent.jpg |
 | plaza-*.jpg | Julian Alden Weir, *The Plaza: Nocturne* (1911), Hirshhorn Museum and Sculpture Garden, Washington, a frontispiece for The Great Gatsby | https://commons.wikimedia.org/wiki/File:Julien_Alden_Weir_-_The_Plaza%2C_Nocturne_%281911%29.jpg |
 | summernight-*.jpg | Winslow Homer, *Summer Night* (1890), Musée d’Orsay, Paris, a frontispiece for The Awakening | https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_Summer_Night%2C_1890.jpg |
+| westminster-*.jpg | John Atkinson Grimshaw, *Reflections on the Thames, Westminster* (1880), Leeds Art Gallery, a frontispiece for Dr. Jekyll and Mr. Hyde | https://commons.wikimedia.org/wiki/File:Reflections_on_the_Thames,_Westminster_-_Grimshaw,_John_Atkinson.jpg |

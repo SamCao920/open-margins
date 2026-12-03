@@ -69,5 +69,14 @@ window.OMBOOKS = {
     textNote: 'Published with Selected Short Stories in the Project Gutenberg file; only the novel is included here.',
     blurb: 'On a summer island off the Louisiana coast, a young New Orleans wife and mother begins to question the conventions that govern her life.',
     meta: 'The complete novel, in thirty-nine chapters'
+  },
+  'jekyll-hyde': {
+    form: 'Novella', notes: 529,
+    title: 'Dr. Jekyll and Mr. Hyde', coverTitle: 'Dr. Jekyll<br>and Mr. Hyde', sub: 'The Strange Case', author: 'Robert Louis Stevenson', year: 1886, chapters: 10,
+    unit: 'Chapter', cloth: '#451d24', gutenberg: 42, coverClass: 'long',
+    titles: ['Story of the Door', 'Search for Mr. Hyde', 'Dr. Jekyll Was Quite at Ease', 'The Carew Murder Case', 'Incident of the Letter', 'Remarkable Incident of Dr. Lanyon', 'Incident at the Window', 'The Last Night', 'Dr. Lanyon’s Narrative', 'Henry Jekyll’s Full Statement of the Case'],
+    textNote: 'Published in 1886 as Strange Case of Dr Jekyll and Mr Hyde; the dedication to Katharine de Mattos is not included in the reader.',
+    blurb: 'A London lawyer investigates the strange link between his respectable friend Dr. Henry Jekyll and the violent, mysterious Edward Hyde.',
+    meta: 'The complete novella, in ten chapters'
   }
 };
