@@ -1,0 +1,578 @@
+[
+  {
+    "id": "ch8-001",
+    "anchor": "What ails you",
+    "layer": "vocab",
+    "note": "Ails: troubles, afflicts, or causes distress to someone.",
+    "source": "Merriam-Webster, “ail”, https://www.merriam-webster.com/dictionary/ail",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-002",
+    "anchor": "seriously amiss",
+    "layer": "vocab",
+    "note": "Amiss: wrong, out of order, or improper.",
+    "source": "Merriam-Webster, “amiss”, https://www.merriam-webster.com/dictionary/amiss",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-003",
+    "anchor": "there’s been foul play",
+    "layer": "vocab",
+    "note": "Foul play: criminal violence, treachery, or murder.",
+    "source": "Merriam-Webster, “foul play”, https://www.merriam-webster.com/dictionary/foul%20play",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-004",
+    "anchor": "seasonable",
+    "layer": "vocab",
+    "note": "Seasonable: typical or fitting for the time of year (March winds).",
+    "source": "Merriam-Webster, “seasonable”, https://www.merriam-webster.com/dictionary/seasonable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-005",
+    "anchor": "lying on her back",
+    "layer": "history",
+    "note": "Traditional weather lore called a crescent moon tilted horizontally on its back a “wet moon,” taken as a sign of stormy or rainy weather.",
+    "source": "Wikipedia, “Wet moon”, https://en.wikipedia.org/wiki/Wet_moon",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-006",
+    "anchor": "flying wrack",
+    "layer": "vocab",
+    "note": "Wrack: tattered, fast-moving storm clouds driven by the wind.",
+    "source": "Merriam-Webster, “wrack”, https://www.merriam-webster.com/dictionary/wrack",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-007",
+    "anchor": "diaphanous",
+    "layer": "vocab",
+    "note": "Diaphanous: so thin and delicate that light shines through.",
+    "source": "Merriam-Webster, “diaphanous”, https://www.merriam-webster.com/dictionary/diaphanous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-008",
+    "anchor": "lawny",
+    "layer": "vocab",
+    "note": "Lawny: thin, fine, and sheer like fine linen lawn cloth.",
+    "source": "Merriam-Webster, “lawn”, https://www.merriam-webster.com/dictionary/lawn",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-009",
+    "anchor": "flecked",
+    "layer": "vocab",
+    "note": "Flecked: spotted or stung with flashes of color.",
+    "source": "Merriam-Webster, “fleck”, https://www.merriam-webster.com/dictionary/fleck",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-010",
+    "anchor": "calamity",
+    "layer": "vocab",
+    "note": "Calamity: a sudden disaster or terrible misfortune.",
+    "source": "Merriam-Webster, “calamity”, https://www.merriam-webster.com/dictionary/calamity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-011",
+    "anchor": "along the railing",
+    "layer": "history",
+    "note": "Wealthy London residential squares enclosed a private central garden behind iron railings, kept locked for residents of the surrounding houses.",
+    "source": "Wikipedia, “Garden square”, https://en.wikipedia.org/wiki/Garden_square",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-012",
+    "anchor": "dews of exertion",
+    "layer": "vocab",
+    "note": "Dews: beads of sweat; exertion: hard physical effort.",
+    "source": "Merriam-Webster, “exertion”, https://www.merriam-webster.com/dictionary/exertion",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-013",
+    "anchor": "strangling anguish",
+    "layer": "vocab",
+    "note": "Anguish: sharp, suffocating mental pain or terror.",
+    "source": "Merriam-Webster, “anguish”, https://www.merriam-webster.com/dictionary/anguish",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-014",
+    "anchor": "opened on the chain",
+    "layer": "history",
+    "note": "A sturdy security chain fixed across the inside of a front door let servants open a narrow crack to check a visitor before letting them in.",
+    "source": "Wikipedia, “Door chain”, https://en.wikipedia.org/wiki/Door_chain",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-015",
+    "anchor": "peevishly",
+    "layer": "vocab",
+    "note": "Peevishly: irritably, fretfully, and with impatience.",
+    "source": "Merriam-Webster, “peevish”, https://www.merriam-webster.com/dictionary/peevish",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-016",
+    "anchor": "unseemly",
+    "layer": "vocab",
+    "note": "Unseemly: improper, undignified, or against good order.",
+    "source": "Merriam-Webster, “unseemly”, https://www.merriam-webster.com/dictionary/unseemly",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-017",
+    "anchor": "lamentation",
+    "layer": "vocab",
+    "note": "Lamentation: loud, sorrowful crying or wailing.",
+    "source": "Merriam-Webster, “lamentation”, https://www.merriam-webster.com/dictionary/lamentation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-018",
+    "anchor": "knife-boy",
+    "layer": "history",
+    "note": "The junior male servant in a Victorian household, hired for rough chores such as scouring steel table knives, blacking boots, and hauling coal.",
+    "source": "Wikipedia, “Footman”, https://en.wikipedia.org/wiki/Footman",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-019",
+    "anchor": "through hands",
+    "layer": "vocab",
+    "note": "Get through hands: Scottish expression meaning to deal with or finish a task promptly.",
+    "source": "Wiktionary, “through”, https://en.wiktionary.org/wiki/through",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-020",
+    "anchor": "unlooked-for termination",
+    "layer": "vocab",
+    "note": "Unlooked-for: unexpected; termination: sudden ending or outcome.",
+    "source": "Merriam-Webster, “unlooked-for”, https://www.merriam-webster.com/dictionary/unlooked-for",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-021",
+    "anchor": "re-collected",
+    "layer": "vocab",
+    "note": "Re-collected: gathered together again; regained composure.",
+    "source": "Merriam-Webster, “recollect”, https://www.merriam-webster.com/dictionary/recollect",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-022",
+    "anchor": "lumber of crates",
+    "layer": "vocab",
+    "note": "Lumber: here, cluttered boxes, crates, and bulky odds and ends (British usage).",
+    "source": "Merriam-Webster, “lumber”, https://www.merriam-webster.com/dictionary/lumber",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-023",
+    "anchor": "smuggled in",
+    "layer": "vocab",
+    "note": "Smuggled in: slipped in quietly and secretly.",
+    "source": "Merriam-Webster, “smuggle”, https://www.merriam-webster.com/dictionary/smuggle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-024",
+    "anchor": "thrice",
+    "layer": "vocab",
+    "note": "Thrice: three times in succession.",
+    "source": "Merriam-Webster, “thrice”, https://www.merriam-webster.com/dictionary/thrice",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-025",
+    "anchor": "wholesale chemists",
+    "layer": "history",
+    "note": "Large Victorian pharmaceutical houses in London that imported and refined bulk chemical salts, drugs, and surgical supplies for doctors, hospitals, and apothecaries.",
+    "source": "Wikipedia, “Pharmacy”, https://en.wikipedia.org/wiki/Pharmacy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-026",
+    "anchor": "Messrs. Maw",
+    "layer": "history",
+    "note": "Alludes to S. Maw, Son & Thompson (founded 1807), a famous London firm of wholesale druggists and surgical instrument makers on Aldersgate Street.",
+    "source": "Wikipedia, “Aldersgate”, https://en.wikipedia.org/wiki/Aldersgate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-027",
+    "anchor": "sedulous care",
+    "layer": "vocab",
+    "note": "Sedulous: diligent, thorough, and unremitting.",
+    "source": "Merriam-Webster, “sedulous”, https://www.merriam-webster.com/dictionary/sedulous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-028",
+    "anchor": "splutter of the pen",
+    "layer": "vocab",
+    "note": "Splutter: sudden messy spattering of ink from pressing a nib pen hard.",
+    "source": "Merriam-Webster, “splutter”, https://www.merriam-webster.com/dictionary/splutter",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-029",
+    "anchor": "main angry",
+    "layer": "vocab",
+    "note": "Main: British dialectal word meaning “very” or “exceedingly.”",
+    "source": "Wiktionary, “main”, https://en.wiktionary.org/wiki/main",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-030",
+    "anchor": "hand-of-write",
+    "layer": "vocab",
+    "note": "Hand-of-write: Scottish expression meaning handwriting.",
+    "source": "Wiktionary, “hand”, https://en.wiktionary.org/wiki/hand",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-031",
+    "anchor": "like quills",
+    "layer": "allusion",
+    "note": "Echoes the Ghost in Shakespeare’s Hamlet (1.5.19–20), warning of hair standing on end “like quills upon the fretful porpentine.”",
+    "source": "Wikipedia, “Hamlet”, https://en.wikipedia.org/wiki/Hamlet",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-032",
+    "anchor": "for aught I know",
+    "layer": "vocab",
+    "note": "Aught: anything at all; as far as I know.",
+    "source": "Merriam-Webster, “aught”, https://www.merriam-webster.com/dictionary/aught",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-033",
+    "anchor": "exorbitant alarms",
+    "layer": "vocab",
+    "note": "Exorbitant: excessive, wild, or going far beyond reason.",
+    "source": "Merriam-Webster, “exorbitant”, https://www.merriam-webster.com/dictionary/exorbitant",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-034",
+    "anchor": "mottled pallor",
+    "layer": "vocab",
+    "note": "Mottled: blotchy or patchy; pallor: unnatural paleness.",
+    "source": "Merriam-Webster, “mottled”, https://www.merriam-webster.com/dictionary/mottled",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-035",
+    "anchor": "undaunted",
+    "layer": "vocab",
+    "note": "Undaunted: fearless and firm despite danger.",
+    "source": "Merriam-Webster, “undaunted”, https://www.merriam-webster.com/dictionary/undaunted",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-036",
+    "anchor": "kitchen poker",
+    "layer": "history",
+    "note": "A sturdy iron rod kept beside a coal hearth to stir the fire, heavy enough to serve as a makeshift weapon.",
+    "source": "Wikipedia, “Fireplace poker”, https://en.wikipedia.org/wiki/Fireplace_poker",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-037",
+    "anchor": "rude but weighty",
+    "layer": "vocab",
+    "note": "Rude: here, plain, rough, and unrefined.",
+    "source": "Merriam-Webster, “rude”, https://www.merriam-webster.com/dictionary/rude",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-038",
+    "anchor": "position of some peril",
+    "layer": "vocab",
+    "note": "Peril: serious, immediate danger or risk.",
+    "source": "Merriam-Webster, “peril”, https://www.merriam-webster.com/dictionary/peril",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-039",
+    "anchor": "bible-word",
+    "layer": "vocab",
+    "note": "Bible-word: a solemn oath sworn as faithfully as on the Bible.",
+    "source": "Wiktionary, “book oath”, https://en.wiktionary.org/wiki/book_oath",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-040",
+    "anchor": "The footman came",
+    "layer": "history",
+    "note": "In a wealthy Victorian household, a uniformed male servant ranking below the butler who answered doors, served meals, and ran errands.",
+    "source": "Wikipedia, “Footman”, https://en.wikipedia.org/wiki/Footman",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-041",
+    "anchor": "any malefactor",
+    "layer": "vocab",
+    "note": "Malefactor: an evildoer or criminal.",
+    "source": "Merriam-Webster, “malefactor”, https://www.merriam-webster.com/dictionary/malefactor",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-042",
+    "anchor": "The scud",
+    "layer": "vocab",
+    "note": "Scud: wind-driven low mist or ragged clouds.",
+    "source": "Merriam-Webster, “scud”, https://www.merriam-webster.com/dictionary/scud",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-043",
+    "anchor": "hark again",
+    "layer": "vocab",
+    "note": "Hark: listen closely and carefully.",
+    "source": "Merriam-Webster, “hark”, https://www.merriam-webster.com/dictionary/hark",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-044",
+    "anchor": "bated breath",
+    "layer": "vocab",
+    "note": "Bated breath: holding one’s breath in suspense or dread.",
+    "source": "Merriam-Webster, “bated”, https://www.merriam-webster.com/dictionary/bated",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-045",
+    "anchor": "in sunder",
+    "layer": "vocab",
+    "note": "In sunder: apart, into separate broken pieces.",
+    "source": "Merriam-Webster, “asunder”, https://www.merriam-webster.com/dictionary/asunder",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-046",
+    "anchor": "besiegers",
+    "layer": "vocab",
+    "note": "Besiegers: people attacking and breaking into a closed place.",
+    "source": "Merriam-Webster, “besiege”, https://www.merriam-webster.com/dictionary/besiege",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-047",
+    "anchor": "appalled",
+    "layer": "vocab",
+    "note": "Appalled: horrified and stunned with dread.",
+    "source": "Merriam-Webster, “appall”, https://www.merriam-webster.com/dictionary/appall",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-048",
+    "anchor": "glazed presses",
+    "layer": "vocab",
+    "note": "Glazed presses: glass-fronted tall cupboards.",
+    "source": "Merriam-Webster, “glazed”, https://www.merriam-webster.com/dictionary/glazed",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-049",
+    "anchor": "sorely contorted",
+    "layer": "vocab",
+    "note": "Sorely: violently or severely; contorted: twisted out of natural shape.",
+    "source": "Merriam-Webster, “contort”, https://www.merriam-webster.com/dictionary/contort",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-050",
+    "anchor": "smell of kernels",
+    "layer": "history",
+    "note": "A sharp bitter-almond or peach-kernel smell is the classic sign of prussic acid (hydrogen cyanide), a fast-acting nineteenth-century poison.",
+    "source": "Wikipedia, “Hydrogen cyanide”, https://en.wikipedia.org/wiki/Hydrogen_cyanide",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-051",
+    "anchor": "self-destroyer",
+    "layer": "vocab",
+    "note": "Self-destroyer: someone who takes their own life.",
+    "source": "Merriam-Webster, “suicide”, https://www.merriam-webster.com/dictionary/suicide",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-052",
+    "anchor": "gone to his account",
+    "layer": "allusion",
+    "note": "Echoes the Ghost in Shakespeare’s Hamlet (1.5.78), “Sent to my account / With all my imperfections on my head,” meaning facing God’s judgment.",
+    "source": "Wikipedia, “Hamlet”, https://en.wikipedia.org/wiki/Hamlet",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-053",
+    "anchor": "crazy lumber",
+    "layer": "vocab",
+    "note": "Crazy: here, rickety, cracked, and broken-down (an older sense).",
+    "source": "Merriam-Webster, “crazy”, https://www.merriam-webster.com/dictionary/crazy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-054",
+    "anchor": "advertised of",
+    "layer": "vocab",
+    "note": "Advertised of: here, notified or warned of (an older formal sense).",
+    "source": "Merriam-Webster, “advertise”, https://www.merriam-webster.com/dictionary/advertise",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-055",
+    "anchor": "with a scare",
+    "layer": "vocab",
+    "note": "Scare: a sudden shock of fear or alarm.",
+    "source": "Merriam-Webster, “scare”, https://www.merriam-webster.com/dictionary/scare",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-056",
+    "anchor": "great esteem",
+    "layer": "vocab",
+    "note": "Esteem: high respect and admiration.",
+    "source": "Merriam-Webster, “esteem”, https://www.merriam-webster.com/dictionary/esteem",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-057",
+    "anchor": "blasphemies",
+    "layer": "vocab",
+    "note": "Blasphemies: irreverent, mocking, or profane remarks against sacred things.",
+    "source": "Merriam-Webster, “blasphemy”, https://www.merriam-webster.com/dictionary/blasphemy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-058",
+    "anchor": "involuntary horror",
+    "layer": "vocab",
+    "note": "Involuntary: automatic and beyond conscious control.",
+    "source": "Merriam-Webster, “involuntary”, https://www.merriam-webster.com/dictionary/involuntary",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-059",
+    "anchor": "eccentric terms",
+    "layer": "vocab",
+    "note": "Eccentric: odd, unconventional, and straying from normal rules.",
+    "source": "Merriam-Webster, “eccentric”, https://www.merriam-webster.com/dictionary/eccentric",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-060",
+    "anchor": "testament",
+    "layer": "vocab",
+    "note": "Testament: a formal written will disposing of property after death.",
+    "source": "Merriam-Webster, “testament”, https://www.merriam-webster.com/dictionary/testament",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-061",
+    "anchor": "deed of gift",
+    "layer": "history",
+    "note": "A legal instrument transferring ownership of property immediately during the giver’s lifetime, without waiting for death as a will does.",
+    "source": "Wikipedia, “Deed of gift”, https://en.wikipedia.org/wiki/Deed_of_gift",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-062",
+    "anchor": "penetration to foresee",
+    "layer": "vocab",
+    "note": "Penetration: keen mental insight or ability to see clearly.",
+    "source": "Merriam-Webster, “penetration”, https://www.merriam-webster.com/dictionary/penetration",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-063",
+    "anchor": "save his credit",
+    "layer": "vocab",
+    "note": "Credit: here, public reputation, honor, and good name.",
+    "source": "Merriam-Webster, “credit”, https://www.merriam-webster.com/dictionary/credit",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-064",
+    "anchor": "trudged",
+    "layer": "vocab",
+    "note": "Trudged: walked slowly and heavily, tired out.",
+    "source": "Merriam-Webster, “trudge”, https://www.merriam-webster.com/dictionary/trudge",
+    "status": "draft",
+    "checker": null
+  }
+]

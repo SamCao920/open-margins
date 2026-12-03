@@ -1,0 +1,587 @@
+[
+  {
+    "id": "ch2-001",
+    "anchor": "without relish",
+    "layer": "vocab",
+    "note": "Relish: enjoyment, appetite, or pleasure.",
+    "source": "Merriam-Webster, “relish”, https://www.merriam-webster.com/dictionary/relish",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-002",
+    "anchor": "dry divinity",
+    "layer": "history",
+    "note": "Theology or scholarly religious books, considered proper Sunday-evening reading for serious Victorians who avoided novels and secular entertainments on the Sabbath.",
+    "source": "Merriam-Webster, “divinity”, https://www.merriam-webster.com/dictionary/divinity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-003",
+    "anchor": "The will was holograph",
+    "layer": "history",
+    "note": "A holograph will is written out entirely in the maker’s own handwriting and signed by them, valid under Scottish law and certain jurisdictions without formal witnesses.",
+    "source": "Wikipedia, “Holographic will”, https://en.wikipedia.org/wiki/Holographic_will",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-004",
+    "anchor": "M.D., D.C.L., L.L.D., F.R.S.",
+    "layer": "history",
+    "note": "British honors: Doctor of Medicine, Doctor of Civil Law (usually Oxford), Doctor of Laws (usually LL.D.), and Fellow of the Royal Society, Britain’s leading scientific academy.",
+    "source": "Wikipedia, “Royal Society”, https://en.wikipedia.org/wiki/Royal_Society",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-005",
+    "anchor": "benefactor",
+    "layer": "vocab",
+    "note": "Benefactor: someone who gives money, help, or protection to another.",
+    "source": "Merriam-Webster, “benefactor”, https://www.merriam-webster.com/dictionary/benefactor",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-006",
+    "anchor": "burthen",
+    "layer": "vocab",
+    "note": "Burthen: archaic or Scottish spelling of burden, meaning a duty or obligation.",
+    "source": "Wiktionary, “burthen”, https://en.wiktionary.org/wiki/burthen",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-007",
+    "anchor": "eyesore",
+    "layer": "vocab",
+    "note": "Eyesore: something deeply offensive or unpleasant to look at.",
+    "source": "Merriam-Webster, “eyesore”, https://www.merriam-webster.com/dictionary/eyesore",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-008",
+    "anchor": "fanciful was the immodest",
+    "layer": "vocab",
+    "note": "Fanciful: whimsical or unrealistic; immodest: improper and lacking restraint.",
+    "source": "Merriam-Webster, “fanciful”, https://www.merriam-webster.com/dictionary/fanciful",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-009",
+    "anchor": "indignation",
+    "layer": "vocab",
+    "note": "Indignation: anger aroused by something felt to be unjust or shameful.",
+    "source": "Merriam-Webster, “indignation”, https://www.merriam-webster.com/dictionary/indignation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-010",
+    "anchor": "detestable attributes",
+    "layer": "vocab",
+    "note": "Detestable: deserving intense hatred; attributes: qualities or traits.",
+    "source": "Merriam-Webster, “detestable”, https://www.merriam-webster.com/dictionary/detestable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-011",
+    "anchor": "presentment of a fiend",
+    "layer": "vocab",
+    "note": "Presentment: a vivid mental image or likeness.",
+    "source": "Merriam-Webster, “presentment”, https://www.merriam-webster.com/dictionary/presentment",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-012",
+    "anchor": "obnoxious paper",
+    "layer": "vocab",
+    "note": "Obnoxious: here, offensive, hateful, or deeply objectionable (older sense).",
+    "source": "Merriam-Webster, “obnoxious”, https://www.merriam-webster.com/dictionary/obnoxious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-013",
+    "anchor": "put on a great-coat",
+    "layer": "vocab",
+    "note": "Great-coat: a heavy, long woolen overcoat worn outdoors in cold weather.",
+    "source": "Merriam-Webster, “greatcoat”, https://www.merriam-webster.com/dictionary/greatcoat",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-014",
+    "anchor": "Cavendish Square",
+    "layer": "place",
+    "note": "A prestigious square in London’s West End (Marylebone), near Harley Street, known in the nineteenth century as a fashionable address for eminent London doctors.",
+    "source": "Wikipedia, “Cavendish Square”, https://en.wikipedia.org/wiki/Cavendish_Square",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-015",
+    "anchor": "citadel",
+    "layer": "vocab",
+    "note": "Citadel: a fortress or commanding stronghold.",
+    "source": "Merriam-Webster, “citadel”, https://www.merriam-webster.com/dictionary/citadel",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-016",
+    "anchor": "dapper",
+    "layer": "vocab",
+    "note": "Dapper: neat, trim, and brisk in dress and manner.",
+    "source": "Merriam-Webster, “dapper”, https://www.merriam-webster.com/dictionary/dapper",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-017",
+    "anchor": "geniality",
+    "layer": "vocab",
+    "note": "Geniality: warm, cheerful, and welcoming friendliness.",
+    "source": "Merriam-Webster, “geniality”, https://www.merriam-webster.com/dictionary/geniality",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-018",
+    "anchor": "reposed on",
+    "layer": "vocab",
+    "note": "Reposed on: rested upon or was firmly founded on.",
+    "source": "Merriam-Webster, “repose”, https://www.merriam-webster.com/dictionary/repose",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-019",
+    "anchor": "rambling talk",
+    "layer": "vocab",
+    "note": "Rambling: wandering loosely from topic to topic.",
+    "source": "Merriam-Webster, “rambling”, https://www.merriam-webster.com/dictionary/rambling",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-020",
+    "anchor": "unscientific balderdash",
+    "layer": "vocab",
+    "note": "Balderdash: foolish, senseless talk or nonsense.",
+    "source": "Merriam-Webster, “balderdash”, https://www.merriam-webster.com/dictionary/balderdash",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-021",
+    "anchor": "Damon and Pythias",
+    "layer": "allusion",
+    "note": "In a Greek legend of loyal friendship, Damon pledged his own life so his condemned friend Pythias could settle his affairs, trusting Pythias to return for execution.",
+    "source": "Wikipedia, “Damon and Pythias”, https://en.wikipedia.org/wiki/Damon_and_Pythias",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-022",
+    "anchor": "conveyancing",
+    "layer": "history",
+    "note": "The branch of law handling deeds, wills, trusts, and property transfers—routine, respectable legal business handled by a Victorian family solicitor like Utterson.",
+    "source": "Wikipedia, “Conveyancing”, https://en.wikipedia.org/wiki/Conveyancing",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-023",
+    "anchor": "protege",
+    "layer": "vocab",
+    "note": "Protege: a younger person guided and supported by an older patron.",
+    "source": "Merriam-Webster, “protege”, https://www.merriam-webster.com/dictionary/protege",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-024",
+    "anchor": "small hours",
+    "layer": "vocab",
+    "note": "Small hours: the earliest hours after midnight, when the hour numbers are small.",
+    "source": "Merriam-Webster, “small hours”, https://www.merriam-webster.com/dictionary/small%20hours",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-025",
+    "anchor": "nocturnal",
+    "layer": "vocab",
+    "note": "Nocturnal: happening or active at night.",
+    "source": "Merriam-Webster, “nocturnal”, https://www.merriam-webster.com/dictionary/nocturnal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-026",
+    "anchor": "stealthily",
+    "layer": "vocab",
+    "note": "Stealthily: quietly and secretly, to avoid being noticed.",
+    "source": "Merriam-Webster, “stealthily”, https://www.merriam-webster.com/dictionary/stealthily",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-027",
+    "anchor": "labyrinths",
+    "layer": "vocab",
+    "note": "Labyrinths: confusing mazes of winding streets or passages.",
+    "source": "Merriam-Webster, “labyrinth”, https://www.merriam-webster.com/dictionary/labyrinth",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-028",
+    "anchor": "grew apace",
+    "layer": "vocab",
+    "note": "Apace: quickly, steadily, and at a rapid rate.",
+    "source": "Merriam-Webster, “apace”, https://www.merriam-webster.com/dictionary/apace",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-029",
+    "anchor": "inordinate",
+    "layer": "vocab",
+    "note": "Inordinate: unusually strong, excessive, or beyond normal limits.",
+    "source": "Merriam-Webster, “inordinate”, https://www.merriam-webster.com/dictionary/inordinate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-030",
+    "anchor": "bowels of mercy",
+    "layer": "allusion",
+    "note": "Echoes Colossians 3:12 (“bowels of mercies”) and 1 John 3:17 in the King James Bible; ancient writers viewed the bowels as the seat of deep compassion.",
+    "source": "Merriam-Webster, “bowel”, https://www.merriam-webster.com/dictionary/bowel",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-031",
+    "anchor": "unimpressionable",
+    "layer": "vocab",
+    "note": "Unimpressionable: calm and not easily stirred or frightened.",
+    "source": "Merriam-Webster, “unimpressionable”, https://www.merriam-webster.com/dictionary/unimpressionable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-032",
+    "anchor": "concourse",
+    "layer": "vocab",
+    "note": "Concourse: a gathering or moving crowd of people.",
+    "source": "Merriam-Webster, “concourse”, https://www.merriam-webster.com/dictionary/concourse",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-033",
+    "anchor": "rumour of the approach",
+    "layer": "vocab",
+    "note": "Rumour: here, a faint, distant sound or murmur (an older sense).",
+    "source": "Merriam-Webster, “rumor”, https://www.merriam-webster.com/dictionary/rumor",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-034",
+    "anchor": "quaint effect",
+    "layer": "vocab",
+    "note": "Quaint: strange, odd, or curious in an unusual way.",
+    "source": "Merriam-Webster, “quaint”, https://www.merriam-webster.com/dictionary/quaint",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-035",
+    "anchor": "superstitious prevision",
+    "layer": "vocab",
+    "note": "Prevision: a foreboding or sense of knowing what will happen.",
+    "source": "Merriam-Webster, “prevision”, https://www.merriam-webster.com/dictionary/prevision",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-036",
+    "anchor": "Gaunt Street",
+    "layer": "place",
+    "note": "A fictional London street name where Mr. Utterson lives, evoking the gloomy, austere dignity of older Georgian streets in central London.",
+    "source": "Wikipedia, “Strange Case of Dr Jekyll and Mr Hyde”, https://en.wikipedia.org/wiki/Strange_Case_of_Dr_Jekyll_and_Mr_Hyde",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-037",
+    "anchor": "fronted about",
+    "layer": "vocab",
+    "note": "Fronted about: turned squarely around to face someone.",
+    "source": "Wiktionary, “front”, https://en.wiktionary.org/wiki/front",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-038",
+    "anchor": "à propos",
+    "layer": "vocab",
+    "note": "À propos: French for “by the way” or “on that subject.”",
+    "source": "Wiktionary, “à propos”, https://en.wiktionary.org/wiki/%C3%A0_propos",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-039",
+    "anchor": "street in Soho",
+    "layer": "place",
+    "note": "A crowded district in London’s West End south of Oxford Street, known in the 1880s for foreign immigrants, cheap lodgings, and shabby lanes alongside older houses.",
+    "source": "Wikipedia, “Soho”, https://en.wikipedia.org/wiki/Soho",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-040",
+    "anchor": "disquietude",
+    "layer": "vocab",
+    "note": "Disquietude: deep unease, worry, or restlessness of mind.",
+    "source": "Merriam-Webster, “disquietude”, https://www.merriam-webster.com/dictionary/disquietude",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-041",
+    "anchor": "malformation",
+    "layer": "vocab",
+    "note": "Malformation: a physical flaw or abnormal shape in a body part.",
+    "source": "Merriam-Webster, “malformation”, https://www.merriam-webster.com/dictionary/malformation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-042",
+    "anchor": "husky, whispering",
+    "layer": "vocab",
+    "note": "Husky: rough, dry, and hoarse in voice.",
+    "source": "Merriam-Webster, “husky”, https://www.merriam-webster.com/dictionary/husky",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-043",
+    "anchor": "troglodytic",
+    "layer": "vocab",
+    "note": "Troglodytic: resembling a cave dweller; primitive, brutish, or living hidden away.",
+    "source": "Merriam-Webster, “troglodytic”, https://www.merriam-webster.com/dictionary/troglodytic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-044",
+    "anchor": "old story of Dr. Fell",
+    "layer": "allusion",
+    "note": "Refers to Tom Brown’s c. 1680 rhyme on Dean John Fell of Christ Church, Oxford: “I do not love thee, Doctor Fell, / The reason why I cannot tell.”",
+    "source": "Wikipedia, “I do not love thee, Doctor Fell”, https://en.wikipedia.org/wiki/I_do_not_love_thee,_Doctor_Fell",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-045",
+    "anchor": "transpires through",
+    "layer": "vocab",
+    "note": "Transpires: leaks out or becomes visible through something.",
+    "source": "Merriam-Webster, “transpire”, https://www.merriam-webster.com/dictionary/transpire",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-046",
+    "anchor": "clay continent",
+    "layer": "vocab",
+    "note": "Clay: the mortal body; continent: here, the container or outer vessel holding the soul.",
+    "source": "Merriam-Webster, “continent”, https://www.merriam-webster.com/dictionary/continent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-047",
+    "anchor": "Satan’s signature",
+    "layer": "history",
+    "note": "Victorian theories of physiognomy claimed a person’s moral character—or innate criminality—could be read directly from the lines and features of their face.",
+    "source": "Wikipedia, “Physiognomy”, https://en.wikipedia.org/wiki/Physiognomy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-048",
+    "anchor": "decayed from their high estate",
+    "layer": "vocab",
+    "note": "High estate: former wealth, rank, and fashionable status.",
+    "source": "Merriam-Webster, “estate”, https://www.merriam-webster.com/dictionary/estate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-049",
+    "anchor": "flats and chambers",
+    "layer": "history",
+    "note": "Large eighteenth-century London townhouses built for single wealthy families were frequently subdivided during the nineteenth century into rented apartments and offices for professionals.",
+    "source": "Wikipedia, “Townhouse (Great Britain)”, https://en.wikipedia.org/wiki/Townhouse_(Great_Britain)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-050",
+    "anchor": "fan-light",
+    "layer": "vocab",
+    "note": "Fan-light: a semicircular or rectangular window set above a front door.",
+    "source": "Merriam-Webster, “fanlight”, https://www.merriam-webster.com/dictionary/fanlight",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-051",
+    "anchor": "paved with flags",
+    "layer": "vocab",
+    "note": "Flags: large, flat paving stones laid across a floor (flagstones).",
+    "source": "Merriam-Webster, “flagstone”, https://www.merriam-webster.com/dictionary/flagstone",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-052",
+    "anchor": "tall fender",
+    "layer": "vocab",
+    "note": "Fender: a low metal frame or guard standing in front of an open fireplace.",
+    "source": "Merriam-Webster, “fender”, https://www.merriam-webster.com/dictionary/fender",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-053",
+    "anchor": "wont to speak",
+    "layer": "vocab",
+    "note": "Wont: accustomed or in the habit of doing something.",
+    "source": "Merriam-Webster, “wont”, https://www.merriam-webster.com/dictionary/wont",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-054",
+    "anchor": "dissecting-room door",
+    "layer": "history",
+    "note": "Before the Anatomy Act of 1832 regulated medical schools, prominent London surgeons often kept private dissecting rooms and lecture theatres behind their residences.",
+    "source": "Wikipedia, “Anatomy Act 1832”, https://en.wikipedia.org/wiki/Anatomy_Act_1832",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-055",
+    "anchor": "repose a great deal of trust",
+    "layer": "vocab",
+    "note": "Repose: here, to place or entrust confidence in someone.",
+    "source": "Merriam-Webster, “repose”, https://www.merriam-webster.com/dictionary/repose",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-056",
+    "anchor": "dines",
+    "layer": "vocab",
+    "note": "Dines: eats dinner (usually the main formal meal of the evening).",
+    "source": "Merriam-Webster, “dine”, https://www.merriam-webster.com/dictionary/dine",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-057",
+    "anchor": "mind misgives me",
+    "layer": "vocab",
+    "note": "Misgives: fills with doubt, suspicion, or anxious foreboding.",
+    "source": "Merriam-Webster, “misgive”, https://www.merriam-webster.com/dictionary/misgive",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-058",
+    "anchor": "statute of limitations",
+    "layer": "history",
+    "note": "A law setting a fixed time limit after an event within which legal charges or claims must be brought; Utterson reflects that God’s justice never expires.",
+    "source": "Wikipedia, “Statute of limitations”, https://en.wikipedia.org/wiki/Statute_of_limitations",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-059",
+    "anchor": "pede claudo",
+    "layer": "allusion",
+    "note": "Latin for “with a limping foot,” from Horace’s Odes (3.2.32): “Seldom has Punishment, though lame of foot, left the fleeing wrongdoer behind.”",
+    "source": "Wikipedia, “Odes (Horace)”, https://en.wikipedia.org/wiki/Odes_(Horace)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-060",
+    "anchor": "condoned",
+    "layer": "vocab",
+    "note": "Condoned: overlooked, excused, or treated an offense as harmless.",
+    "source": "Merriam-Webster, “condone”, https://www.merriam-webster.com/dictionary/condone",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-061",
+    "anchor": "Jack-in-the-Box",
+    "layer": "vocab",
+    "note": "Jack-in-the-box: a toy figure on a spring that pops suddenly out of a closed box.",
+    "source": "Merriam-Webster, “jack-in-the-box”, https://www.merriam-webster.com/dictionary/jack-in-the-box",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-062",
+    "anchor": "iniquity",
+    "layer": "vocab",
+    "note": "Iniquity: wickedness, gross injustice, or serious sin.",
+    "source": "Merriam-Webster, “iniquity”, https://www.merriam-webster.com/dictionary/iniquity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-063",
+    "anchor": "apprehension",
+    "layer": "vocab",
+    "note": "Apprehension: anxious fear that something bad will happen.",
+    "source": "Merriam-Webster, “apprehension”, https://www.merriam-webster.com/dictionary/apprehension",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-064",
+    "anchor": "put my shoulder to the wheel",
+    "layer": "vocab",
+    "note": "Put one’s shoulder to the wheel: to pitch in and work hard to fix trouble.",
+    "source": "Merriam-Webster, “shoulder”, https://www.merriam-webster.com/dictionary/shoulder",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-065",
+    "anchor": "clear as a transparency",
+    "layer": "history",
+    "note": "In nineteenth-century entertainment, a transparency was a picture painted on glass or thin cloth lit from behind, such as a magic-lantern slide.",
+    "source": "Merriam-Webster, “transparency”, https://www.merriam-webster.com/dictionary/transparency",
+    "status": "draft",
+    "checker": null
+  }
+]

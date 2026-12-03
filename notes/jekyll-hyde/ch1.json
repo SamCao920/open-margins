@@ -1,0 +1,605 @@
+[
+  {
+    "id": "ch1-001",
+    "anchor": "rugged countenance",
+    "layer": "vocab",
+    "note": "Countenance: a person’s face or facial expression, especially as it shows character.",
+    "source": "Merriam-Webster, “countenance”, https://www.merriam-webster.com/dictionary/countenance",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-002",
+    "anchor": "scanty and embarrassed",
+    "layer": "vocab",
+    "note": "Scanty: sparse and brief; embarrassed: awkward and hesitant in speech.",
+    "source": "Merriam-Webster, “scanty”, https://www.merriam-webster.com/dictionary/scanty",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-003",
+    "anchor": "discourse",
+    "layer": "vocab",
+    "note": "Discourse: spoken conversation or formal exchange of ideas.",
+    "source": "Merriam-Webster, “discourse”, https://www.merriam-webster.com/dictionary/discourse",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-004",
+    "anchor": "eminently",
+    "layer": "vocab",
+    "note": "Eminently: clearly, noticeably, or to a high degree.",
+    "source": "Merriam-Webster, “eminently”, https://www.merriam-webster.com/dictionary/eminently",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-005",
+    "anchor": "beaconed",
+    "layer": "vocab",
+    "note": "Beaconed: shone out clearly like a guiding light.",
+    "source": "Merriam-Webster, “beacon”, https://www.merriam-webster.com/dictionary/beacon",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-006",
+    "anchor": "austere with himself",
+    "layer": "vocab",
+    "note": "Austere: strict, plain, and self-denying in personal habits.",
+    "source": "Merriam-Webster, “austere”, https://www.merriam-webster.com/dictionary/austere",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-007",
+    "anchor": "mortify",
+    "layer": "vocab",
+    "note": "Mortify: to discipline or subdue bodily desires through self-denial.",
+    "source": "Merriam-Webster, “mortify”, https://www.merriam-webster.com/dictionary/mortify",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-008",
+    "anchor": "vintages",
+    "layer": "vocab",
+    "note": "Vintages: fine wines identified by the year and place of harvest.",
+    "source": "Merriam-Webster, “vintage”, https://www.merriam-webster.com/dictionary/vintage",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-009",
+    "anchor": "reprove",
+    "layer": "vocab",
+    "note": "Reprove: to scold, criticize, or express disapproval of someone.",
+    "source": "Merriam-Webster, “reprove”, https://www.merriam-webster.com/dictionary/reprove",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-010",
+    "anchor": "Cain’s heresy",
+    "layer": "allusion",
+    "note": "In Genesis 4:9, after murdering Abel, Cain asks God, “Am I my brother’s keeper?” Utterson jokingly adapts it to mean leaving others to their own sins.",
+    "source": "Wikipedia, “Cain and Abel”, https://en.wikipedia.org/wiki/Cain_and_Abel",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-011",
+    "anchor": "quaintly",
+    "layer": "vocab",
+    "note": "Quaintly: in an oddly old-fashioned, dryly humorous, or clever way.",
+    "source": "Merriam-Webster, “quaint”, https://www.merriam-webster.com/dictionary/quaint",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-012",
+    "anchor": "down-going",
+    "layer": "vocab",
+    "note": "Down-going: declining in fortune, respectability, or moral standing.",
+    "source": "Wiktionary, “downgoing”, https://en.wiktionary.org/wiki/downgoing",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-013",
+    "anchor": "about his chambers",
+    "layer": "history",
+    "note": "In London, lawyers rented suites of rooms called chambers—often in the Inns of Court—for offices and, for bachelors like Utterson, living quarters.",
+    "source": "Wikipedia, “Chambers (law)”, https://en.wikipedia.org/wiki/Chambers_(law)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-014",
+    "anchor": "demeanour",
+    "layer": "vocab",
+    "note": "Demeanour: outward behavior, manner, or bearing (British spelling of demeanor).",
+    "source": "Merriam-Webster, “demeanor”, https://www.merriam-webster.com/dictionary/demeanor",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-015",
+    "anchor": "undemonstrative",
+    "layer": "vocab",
+    "note": "Undemonstrative: reserved and restrained, rarely showing emotion openly.",
+    "source": "Merriam-Webster, “undemonstrative”, https://www.merriam-webster.com/dictionary/undemonstrative",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-016",
+    "anchor": "catholicity",
+    "layer": "vocab",
+    "note": "Catholicity: broad-mindedness; wide, inclusive acceptance of different people.",
+    "source": "Merriam-Webster, “catholicity”, https://www.merriam-webster.com/dictionary/catholicity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-017",
+    "anchor": "aptness",
+    "layer": "vocab",
+    "note": "Aptness: natural suitability or shared fitness.",
+    "source": "Merriam-Webster, “apt”, https://www.merriam-webster.com/dictionary/apt",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-018",
+    "anchor": "distant kinsman",
+    "layer": "vocab",
+    "note": "Kinsman: a male relative connected by blood or marriage.",
+    "source": "Merriam-Webster, “kinsman”, https://www.merriam-webster.com/dictionary/kinsman",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-019",
+    "anchor": "man about town",
+    "layer": "vocab",
+    "note": "Man about town: a fashionable man who frequents London clubs, theaters, and social circles.",
+    "source": "Merriam-Webster, “man about town”, https://www.merriam-webster.com/dictionary/man%20about%20town",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-020",
+    "anchor": "nut to crack",
+    "layer": "vocab",
+    "note": "Nut to crack: a puzzling problem or mystery difficult to figure out.",
+    "source": "Merriam-Webster, “nut”, https://www.merriam-webster.com/dictionary/nut",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-021",
+    "anchor": "singularly",
+    "layer": "vocab",
+    "note": "Singularly: remarkably, unusually, or noticeably.",
+    "source": "Merriam-Webster, “singular”, https://www.merriam-webster.com/dictionary/singular",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-022",
+    "anchor": "store by these excursions",
+    "layer": "vocab",
+    "note": "Put store by: to value highly or regard as important.",
+    "source": "Merriam-Webster, “store”, https://www.merriam-webster.com/dictionary/store",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-023",
+    "anchor": "emulously",
+    "layer": "vocab",
+    "note": "Emulously: competitively; eagerly trying to equal or outdo rivals.",
+    "source": "Merriam-Webster, “emulous”, https://www.merriam-webster.com/dictionary/emulous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-024",
+    "anchor": "coquetry",
+    "layer": "vocab",
+    "note": "Coquetry: playful display or showiness meant to attract attention.",
+    "source": "Merriam-Webster, “coquetry”, https://www.merriam-webster.com/dictionary/coquetry",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-025",
+    "anchor": "florid",
+    "layer": "vocab",
+    "note": "Florid: showy, brightly ornamented, or flashy in appearance.",
+    "source": "Merriam-Webster, “florid”, https://www.merriam-webster.com/dictionary/florid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-026",
+    "anchor": "gaiety of note",
+    "layer": "vocab",
+    "note": "Gaiety of note: bright, lively, and cheerful character.",
+    "source": "Merriam-Webster, “gaiety”, https://www.merriam-webster.com/dictionary/gaiety",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-027",
+    "anchor": "eye of the passenger",
+    "layer": "vocab",
+    "note": "Passenger: here, a passer-by walking along the street (an older sense).",
+    "source": "Merriam-Webster, “passenger”, https://www.merriam-webster.com/dictionary/passenger",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-028",
+    "anchor": "entry of a court",
+    "layer": "place",
+    "note": "In older London, a court was a narrow paved alleyway or enclosed yard branching off a street, surrounded closely by buildings.",
+    "source": "Wikipedia, “Court (alley)”, https://en.wikipedia.org/wiki/Court_(alley)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-029",
+    "anchor": "sinister block",
+    "layer": "vocab",
+    "note": "Sinister: threatening or giving an impression of evil or harm.",
+    "source": "Merriam-Webster, “sinister”, https://www.merriam-webster.com/dictionary/sinister",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-030",
+    "anchor": "gable",
+    "layer": "vocab",
+    "note": "Gable: the triangular upper wall of a building beneath a pitched roof.",
+    "source": "Merriam-Webster, “gable”, https://www.merriam-webster.com/dictionary/gable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-031",
+    "anchor": "sordid negligence",
+    "layer": "vocab",
+    "note": "Sordid: dirty, neglected, and run-down.",
+    "source": "Merriam-Webster, “sordid”, https://www.merriam-webster.com/dictionary/sordid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-032",
+    "anchor": "distained",
+    "layer": "vocab",
+    "note": "Distained: stained, soiled, or discolored (an archaic word).",
+    "source": "Merriam-Webster, “distained”, https://www.merriam-webster.com/dictionary/distained",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-033",
+    "anchor": "Tramps",
+    "layer": "vocab",
+    "note": "Tramps: homeless wanderers who travel on foot.",
+    "source": "Merriam-Webster, “tramp”, https://www.merriam-webster.com/dictionary/tramp",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-034",
+    "anchor": "mouldings",
+    "layer": "vocab",
+    "note": "Mouldings: shaped decorative strips of wood or stone framing a doorway or wall.",
+    "source": "Merriam-Webster, “molding”, https://www.merriam-webster.com/dictionary/molding",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-035",
+    "anchor": "ravages",
+    "layer": "vocab",
+    "note": "Ravages: damage or destruction caused by neglect or vandalism.",
+    "source": "Merriam-Webster, “ravage”, https://www.merriam-webster.com/dictionary/ravage",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-036",
+    "anchor": "abreast",
+    "layer": "vocab",
+    "note": "Abreast: side by side with; directly opposite.",
+    "source": "Merriam-Webster, “abreast”, https://www.merriam-webster.com/dictionary/abreast",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-037",
+    "anchor": "in the affirmative",
+    "layer": "vocab",
+    "note": "In the affirmative: answering “yes” or agreeing.",
+    "source": "Merriam-Webster, “affirmative”, https://www.merriam-webster.com/dictionary/affirmative",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-038",
+    "anchor": "stumping along",
+    "layer": "vocab",
+    "note": "Stumping: walking heavily or briskly with short, stiff steps.",
+    "source": "Merriam-Webster, “stump”, https://www.merriam-webster.com/dictionary/stump",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-039",
+    "anchor": "Juggernaut",
+    "layer": "allusion",
+    "note": "From Jagannath, a Hindu deity whose massive festival chariot in Puri, India, was rumored in British accounts to crush devotees under its wheels; used for a merciless, unstoppable force.",
+    "source": "Wikipedia, “Juggernaut”, https://en.wikipedia.org/wiki/Juggernaut",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-040",
+    "anchor": "view-halloa",
+    "layer": "history",
+    "note": "In British fox hunting, the loud shout given by a hunter or whipper-in upon spotting the fox break cover; Enfield uses it as a cry of pursuit.",
+    "source": "Wiktionary, “view halloo”, https://en.wiktionary.org/wiki/view_halloo",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-041",
+    "anchor": "collared",
+    "layer": "vocab",
+    "note": "Collared: grabbed firmly by the collar or neck to stop someone fleeing.",
+    "source": "Merriam-Webster, “collar”, https://www.merriam-webster.com/dictionary/collar",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-042",
+    "anchor": "according to the Sawbones",
+    "layer": "vocab",
+    "note": "Sawbones: old British slang for a surgeon or doctor.",
+    "source": "Wiktionary, “sawbones”, https://en.wiktionary.org/wiki/sawbones",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-043",
+    "anchor": "cut-and-dry",
+    "layer": "vocab",
+    "note": "Cut-and-dry: ordinary, routine, and unemotional (variant of cut-and-dried).",
+    "source": "Merriam-Webster, “cut-and-dried”, https://www.merriam-webster.com/dictionary/cut-and-dried",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-044",
+    "anchor": "apothecary",
+    "layer": "history",
+    "note": "In nineteenth-century Britain, a licensed medical practitioner who mixed and sold medicines and attended ordinary patients, ranking below physicians and surgeons.",
+    "source": "Wikipedia, “Apothecary”, https://en.wikipedia.org/wiki/Apothecary",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-045",
+    "anchor": "Edinburgh accent",
+    "layer": "place",
+    "note": "Edinburgh, the capital of Scotland, housed one of Britain’s foremost university medical schools, training many Scottish doctors who practiced in London.",
+    "source": "Wikipedia, “Edinburgh”, https://en.wikipedia.org/wiki/Edinburgh",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-046",
+    "anchor": "pitching it in red hot",
+    "layer": "vocab",
+    "note": "Pitching it in: scolding or attacking someone fiercely and without restraint.",
+    "source": "Wiktionary, “pitch into”, https://en.wiktionary.org/wiki/pitch_into",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-047",
+    "anchor": "harpies",
+    "layer": "allusion",
+    "note": "In Greek mythology, fierce winged monsters with women’s faces and sharp claws who snatched away food and tormented wrongdoers.",
+    "source": "Wikipedia, “Harpy”, https://en.wikipedia.org/wiki/Harpy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-048",
+    "anchor": "make capital out of",
+    "layer": "vocab",
+    "note": "Make capital out of: to exploit or turn a situation to one’s profit.",
+    "source": "Merriam-Webster, “capital”, https://www.merriam-webster.com/dictionary/capital",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-049",
+    "anchor": "a hundred pounds for",
+    "layer": "history",
+    "note": "In 1880s Britain, one hundred pounds was a substantial sum—more than a full year’s wages for a skilled worker or domestic servant.",
+    "source": "Wikipedia, “Pound sterling”, https://en.wikipedia.org/wiki/Pound_sterling",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-050",
+    "anchor": "stick out",
+    "layer": "vocab",
+    "note": "Stick out: here, to hold out stubbornly against a demand.",
+    "source": "Merriam-Webster, “stick out”, https://www.merriam-webster.com/dictionary/stick%20out",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-051",
+    "anchor": "at last he struck",
+    "layer": "vocab",
+    "note": "Struck: here, gave in and agreed to their terms (like striking a bargain).",
+    "source": "Merriam-Webster, “strike”, https://www.merriam-webster.com/dictionary/strike",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-052",
+    "anchor": "Coutts’s",
+    "layer": "history",
+    "note": "Coutts & Co., a prestigious private bank on the Strand in London, founded in 1692, whose clientele included British royalty and wealthy aristocrats.",
+    "source": "Wikipedia, “Coutts”, https://en.wikipedia.org/wiki/Coutts",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-053",
+    "anchor": "drawn payable to bearer",
+    "layer": "history",
+    "note": "A bank check payable to whoever presents it in person rather than to a named payee, allowing anyone holding it to draw the cash.",
+    "source": "Wikipedia, “Bearer instrument”, https://en.wikipedia.org/wiki/Bearer_instrument",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-054",
+    "anchor": "figure was stiff",
+    "layer": "vocab",
+    "note": "Stiff: here, steep, unusually high, or hard to swallow.",
+    "source": "Merriam-Webster, “stiff”, https://www.merriam-webster.com/dictionary/stiff",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-055",
+    "anchor": "apocryphal",
+    "layer": "vocab",
+    "note": "Apocryphal: doubtful, shady, or hard to believe as genuine.",
+    "source": "Merriam-Webster, “apocryphal”, https://www.merriam-webster.com/dictionary/apocryphal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-056",
+    "anchor": "very pink of the proprieties",
+    "layer": "vocab",
+    "note": "Pink of the proprieties: the highest example of respectable, proper conduct.",
+    "source": "Merriam-Webster, “pink”, https://www.merriam-webster.com/dictionary/pink",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-057",
+    "anchor": "Black-mail",
+    "layer": "history",
+    "note": "Originally a Scottish term for protection money paid to Border raiders; by Victorian times it meant extorting money by threatening to expose a secret.",
+    "source": "Wikipedia, “Blackmail”, https://en.wikipedia.org/wiki/Blackmail",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-058",
+    "anchor": "capers",
+    "layer": "vocab",
+    "note": "Capers: reckless pranks, escapades, or wild youthful behavior.",
+    "source": "Merriam-Webster, “caper”, https://www.merriam-webster.com/dictionary/caper",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-059",
+    "anchor": "delicacy",
+    "layer": "vocab",
+    "note": "Delicacy: polite tact; a scruple against prying into someone’s private affairs.",
+    "source": "Merriam-Webster, “delicacy”, https://www.merriam-webster.com/dictionary/delicacy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-060",
+    "anchor": "day of judgment",
+    "layer": "allusion",
+    "note": "In Christian theology, the Last Judgment, when God questions every soul and brings all hidden deeds to light.",
+    "source": "Wikipedia, “Last Judgment”, https://en.wikipedia.org/wiki/Last_Judgment",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-061",
+    "anchor": "bland old bird",
+    "layer": "vocab",
+    "note": "Bland: smooth, mild, and seemingly harmless or respectable.",
+    "source": "Merriam-Webster, “bland”, https://www.merriam-webster.com/dictionary/bland",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-062",
+    "anchor": "Queer Street",
+    "layer": "history",
+    "note": "A nineteenth-century British idiom for being in trouble, especially debt or disgrace; Enfield means the more suspicious a matter looks, the fewer questions he asks.",
+    "source": "Wikipedia, “Queer Street”, https://en.wikipedia.org/wiki/Queer_Street",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-063",
+    "anchor": "feeling of deformity",
+    "layer": "vocab",
+    "note": "Deformity: physical misshapenness or distortion of the body.",
+    "source": "Merriam-Webster, “deformity”, https://www.merriam-webster.com/dictionary/deformity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-064",
+    "anchor": "make no hand of it",
+    "layer": "vocab",
+    "note": "Make no hand of it: to be unable to manage or describe something.",
+    "source": "Merriam-Webster, “hand”, https://www.merriam-webster.com/dictionary/hand",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-065",
+    "anchor": "gone home",
+    "layer": "vocab",
+    "note": "Gone home: struck deeply and hit the mark.",
+    "source": "Merriam-Webster, “home”, https://www.merriam-webster.com/dictionary/home",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-066",
+    "anchor": "pedantically",
+    "layer": "vocab",
+    "note": "Pedantically: with fussy, overly exact attention to minor details.",
+    "source": "Merriam-Webster, “pedantic”, https://www.merriam-webster.com/dictionary/pedantic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-067",
+    "anchor": "sullenness",
+    "layer": "vocab",
+    "note": "Sullenness: moody, resentful silence or irritation.",
+    "source": "Merriam-Webster, “sullen”, https://www.merriam-webster.com/dictionary/sullen",
+    "status": "draft",
+    "checker": null
+  }
+]

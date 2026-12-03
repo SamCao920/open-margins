@@ -1,0 +1,1091 @@
+[
+  {
+    "id": "ch10-001",
+    "anchor": "endowed",
+    "layer": "vocab",
+    "note": "Endowed: naturally gifted or richly supplied with qualities.",
+    "source": "Merriam-Webster, “endow”, https://www.merriam-webster.com/dictionary/endow",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-002",
+    "anchor": "excellent parts",
+    "layer": "vocab",
+    "note": "Parts: here, natural talents, abilities, and intellectual gifts (older sense).",
+    "source": "Merriam-Webster, “part”, https://www.merriam-webster.com/dictionary/part",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-003",
+    "anchor": "imperious desire",
+    "layer": "vocab",
+    "note": "Imperious: commanding, urgent, and demanding obedience.",
+    "source": "Merriam-Webster, “imperious”, https://www.merriam-webster.com/dictionary/imperious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-004",
+    "anchor": "duplicity of life",
+    "layer": "vocab",
+    "note": "Duplicity: double-dealing; leading two contradictory lives at once.",
+    "source": "Merriam-Webster, “duplicity”, https://www.merriam-webster.com/dictionary/duplicity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-005",
+    "anchor": "blazoned",
+    "layer": "vocab",
+    "note": "Blazoned: displayed openly or boasted of in public.",
+    "source": "Merriam-Webster, “blazon”, https://www.merriam-webster.com/dictionary/blazon",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-006",
+    "anchor": "inveterately",
+    "layer": "vocab",
+    "note": "Inveterately: deeply, persistently, and out of fixed habit.",
+    "source": "Merriam-Webster, “inveterate”, https://www.merriam-webster.com/dictionary/inveterate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-007",
+    "anchor": "double-dealer",
+    "layer": "vocab",
+    "note": "Double-dealer: someone practicing deception by living or acting two ways.",
+    "source": "Merriam-Webster, “double-dealer”, https://www.merriam-webster.com/dictionary/double-dealer",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-008",
+    "anchor": "war among my members",
+    "layer": "allusion",
+    "note": "Echoes Romans 7:23 (“I see another law in my members, warring against the law of my mind”), St. Paul’s account of inner moral conflict.",
+    "source": "Wikipedia, “Romans 7”, https://en.wikipedia.org/wiki/Romans_7",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-009",
+    "anchor": "mere polity",
+    "layer": "vocab",
+    "note": "Polity: an organized community or state of separate citizens.",
+    "source": "Merriam-Webster, “polity”, https://www.merriam-webster.com/dictionary/polity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-010",
+    "anchor": "multifarious",
+    "layer": "vocab",
+    "note": "Multifarious: having many varied and contrasting parts.",
+    "source": "Merriam-Webster, “multifarious”, https://www.merriam-webster.com/dictionary/multifarious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-011",
+    "anchor": "incongruous, and independent",
+    "layer": "vocab",
+    "note": "Incongruous: mismatched and out of harmony with one another.",
+    "source": "Merriam-Webster, “incongruous”, https://www.merriam-webster.com/dictionary/incongruous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-012",
+    "anchor": "denizens",
+    "layer": "vocab",
+    "note": "Denizens: inhabitants or occupants living inside a place.",
+    "source": "Merriam-Webster, “denizen”, https://www.merriam-webster.com/dictionary/denizen",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-013",
+    "anchor": "extraneous",
+    "layer": "vocab",
+    "note": "Extraneous: coming from outside; not truly belonging to oneself.",
+    "source": "Merriam-Webster, “extraneous”, https://www.merriam-webster.com/dictionary/extraneous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-014",
+    "anchor": "fagots",
+    "layer": "vocab",
+    "note": "Fagots: bundles of sticks or twigs bound tightly together.",
+    "source": "Merriam-Webster, “fagot”, https://www.merriam-webster.com/dictionary/fagot",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-015",
+    "anchor": "dissociated",
+    "layer": "vocab",
+    "note": "Dissociated: split apart and separated from each other.",
+    "source": "Merriam-Webster, “dissociate”, https://www.merriam-webster.com/dictionary/dissociate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-016",
+    "anchor": "transience",
+    "layer": "vocab",
+    "note": "Transience: temporary, fleeting quality that passes quickly.",
+    "source": "Merriam-Webster, “transience”, https://www.merriam-webster.com/dictionary/transience",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-017",
+    "anchor": "fleshly vestment",
+    "layer": "vocab",
+    "note": "Vestment: outer garment or robe; here, the physical body.",
+    "source": "Merriam-Webster, “vestment”, https://www.merriam-webster.com/dictionary/vestment",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-018",
+    "anchor": "pavilion",
+    "layer": "vocab",
+    "note": "Pavilion: a large canvas tent hung with curtains.",
+    "source": "Merriam-Webster, “pavilion”, https://www.merriam-webster.com/dictionary/pavilion",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-019",
+    "anchor": "aura and effulgence",
+    "layer": "vocab",
+    "note": "Aura: subtle surrounding glow; effulgence: radiant brightness.",
+    "source": "Merriam-Webster, “effulgence”, https://www.merriam-webster.com/dictionary/effulgence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-020",
+    "anchor": "least scruple",
+    "layer": "history",
+    "note": "In traditional apothecaries’ weight, a scruple is a tiny measure equal to 20 grains (about 1.3 grams), playing here on both dosage and caution.",
+    "source": "Wikipedia, “Scruple (unit)”, https://en.wikipedia.org/wiki/Scruple_(unit)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-021",
+    "anchor": "inopportunity",
+    "layer": "vocab",
+    "note": "Inopportunity: bad timing; an unsuitable moment.",
+    "source": "Merriam-Webster, “inopportune”, https://www.merriam-webster.com/dictionary/inopportune",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-022",
+    "anchor": "moment of exhibition",
+    "layer": "vocab",
+    "note": "Exhibition: in medical usage, the administering of a drug or remedy.",
+    "source": "Merriam-Webster, “exhibition”, https://www.merriam-webster.com/dictionary/exhibition",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-023",
+    "anchor": "immaterial tabernacle",
+    "layer": "allusion",
+    "note": "Echoes 2 Peter 1:13–14 and 2 Corinthians 5:1–4 in the King James Bible, where the mortal body is called a temporary “tabernacle” or tent for the soul.",
+    "source": "Merriam-Webster, “tabernacle”, https://www.merriam-webster.com/dictionary/tabernacle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-024",
+    "anchor": "mill-race",
+    "layer": "vocab",
+    "note": "Mill-race: a fast, rushing channel of water driving a waterwheel.",
+    "source": "Merriam-Webster, “millrace”, https://www.merriam-webster.com/dictionary/millrace",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-025",
+    "anchor": "sold a slave",
+    "layer": "allusion",
+    "note": "Echoes 1 Kings 21:20 (“thou hast sold thyself to work evil”) and Romans 7:14 (“sold under sin”) in the King James Bible.",
+    "source": "Wikipedia, “Romans 7”, https://en.wikipedia.org/wiki/Romans_7",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-026",
+    "anchor": "braced and delighted",
+    "layer": "vocab",
+    "note": "Braced: energized, refreshed, and strengthened.",
+    "source": "Merriam-Webster, “brace”, https://www.merriam-webster.com/dictionary/brace",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-027",
+    "anchor": "rigorous",
+    "layer": "vocab",
+    "note": "Rigorous: deep, strict, and unbroken.",
+    "source": "Merriam-Webster, “rigorous”, https://www.merriam-webster.com/dictionary/rigorous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-028",
+    "anchor": "stamping efficacy",
+    "layer": "vocab",
+    "note": "Efficacy: power to produce a decisive effect.",
+    "source": "Merriam-Webster, “efficacy”, https://www.merriam-webster.com/dictionary/efficacy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-029",
+    "anchor": "just deposed",
+    "layer": "vocab",
+    "note": "Deposed: removed from power or dethroned.",
+    "source": "Merriam-Webster, “depose”, https://www.merriam-webster.com/dictionary/depose",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-030",
+    "anchor": "ugly idol",
+    "layer": "vocab",
+    "note": "Idol: an image or figure looked upon with strange devotion.",
+    "source": "Merriam-Webster, “idol”, https://www.merriam-webster.com/dictionary/idol",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-031",
+    "anchor": "commingled",
+    "layer": "vocab",
+    "note": "Commingled: blended and mixed closely together.",
+    "source": "Merriam-Webster, “commingle”, https://www.merriam-webster.com/dictionary/commingle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-032",
+    "anchor": "diabolical",
+    "layer": "vocab",
+    "note": "Diabolical: devilish, fiendish, or wicked.",
+    "source": "Merriam-Webster, “diabolical”, https://www.merriam-webster.com/dictionary/diabolical",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-033",
+    "anchor": "prison-house",
+    "layer": "vocab",
+    "note": "Prison-house: a place of confinement holding something locked inside.",
+    "source": "Merriam-Webster, “prison house”, https://www.merriam-webster.com/dictionary/prison%20house",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-034",
+    "anchor": "captives of Philippi",
+    "layer": "allusion",
+    "note": "In Acts 16:25–26, an earthquake shook the prison at Philippi where Paul and Silas were jailed, flinging open every door and loosening the prisoners’ chains.",
+    "source": "Wikipedia, “Acts 16”, https://en.wikipedia.org/wiki/Acts_16",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-035",
+    "anchor": "to doff",
+    "layer": "vocab",
+    "note": "Doff: to take off or cast aside (clothes or a body).",
+    "source": "Merriam-Webster, “doff”, https://www.merriam-webster.com/dictionary/doff",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-036",
+    "anchor": "studious care",
+    "layer": "vocab",
+    "note": "Studious: deliberate, careful, and painstaking.",
+    "source": "Merriam-Webster, “studious”, https://www.merriam-webster.com/dictionary/studious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-037",
+    "anchor": "unscrupulous",
+    "layer": "vocab",
+    "note": "Unscrupulous: having no moral principles; willing to do anything.",
+    "source": "Merriam-Webster, “unscrupulous”, https://www.merriam-webster.com/dictionary/unscrupulous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-038",
+    "anchor": "parry mishaps",
+    "layer": "vocab",
+    "note": "Parry: to ward off or prevent trouble ahead of time.",
+    "source": "Merriam-Webster, “parry”, https://www.merriam-webster.com/dictionary/parry",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-039",
+    "anchor": "pecuniary loss",
+    "layer": "vocab",
+    "note": "Pecuniary: relating to money or financial value.",
+    "source": "Merriam-Webster, “pecuniary”, https://www.merriam-webster.com/dictionary/pecuniary",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-040",
+    "anchor": "fortified",
+    "layer": "vocab",
+    "note": "Fortified: protected and strengthened on every side.",
+    "source": "Merriam-Webster, “fortify”, https://www.merriam-webster.com/dictionary/fortify",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-041",
+    "anchor": "immunities",
+    "layer": "vocab",
+    "note": "Immunities: exemptions from punishment, suspicion, or consequences.",
+    "source": "Merriam-Webster, “immunity”, https://www.merriam-webster.com/dictionary/immunity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-042",
+    "anchor": "hired bravos",
+    "layer": "vocab",
+    "note": "Bravos: hired assassins or reckless thugs.",
+    "source": "Merriam-Webster, “bravo”, https://www.merriam-webster.com/dictionary/bravo",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-043",
+    "anchor": "plod in the public eye",
+    "layer": "vocab",
+    "note": "Plod: to work steadily and soberly along a respectable path.",
+    "source": "Merriam-Webster, “plod”, https://www.merriam-webster.com/dictionary/plod",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-044",
+    "anchor": "strip off these lendings",
+    "layer": "allusion",
+    "note": "Echoes Shakespeare’s King Lear (3.4.108), where Lear tears off his clothes crying, “Off, off, you lendings!”—outer trappings borrowed from society.",
+    "source": "Wikipedia, “King Lear”, https://en.wikipedia.org/wiki/King_Lear",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-045",
+    "anchor": "trimming the midnight lamp",
+    "layer": "history",
+    "note": "Oil lamps needed their charred cotton wicks regularly snipped (“trimmed”) so the flame burned clear and steady during late-night study.",
+    "source": "Wikipedia, “Oil lamp”, https://en.wikipedia.org/wiki/Oil_lamp",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-046",
+    "anchor": "vicarious depravity",
+    "layer": "vocab",
+    "note": "Vicarious: experienced through another; depravity: moral corruption.",
+    "source": "Merriam-Webster, “vicarious”, https://www.merriam-webster.com/dictionary/vicarious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-047",
+    "anchor": "This familiar",
+    "layer": "history",
+    "note": "In European folklore and demonology, a familiar spirit was a minor demon believed to wait on and carry out the wishes of a sorcerer or witch.",
+    "source": "Wikipedia, “Familiar”, https://en.wikipedia.org/wiki/Familiar",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-048",
+    "anchor": "malign",
+    "layer": "vocab",
+    "note": "Malign: actively evil, spiteful, and harmful.",
+    "source": "Merriam-Webster, “malign”, https://www.merriam-webster.com/dictionary/malign",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-049",
+    "anchor": "bestial avidity",
+    "layer": "vocab",
+    "note": "Bestial: beastlike; avidity: fierce, greedy eagerness.",
+    "source": "Merriam-Webster, “avidity”, https://www.merriam-webster.com/dictionary/avidity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-050",
+    "anchor": "insidiously",
+    "layer": "vocab",
+    "note": "Insidiously: gradually and subtly in a harmful, deceptive way.",
+    "source": "Merriam-Webster, “insidious”, https://www.merriam-webster.com/dictionary/insidious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-051",
+    "anchor": "unimpaired",
+    "layer": "vocab",
+    "note": "Unimpaired: undamaged and undiminished in strength.",
+    "source": "Merriam-Webster, “unimpaired”, https://www.merriam-webster.com/dictionary/unimpaired",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-052",
+    "anchor": "thus connived",
+    "layer": "vocab",
+    "note": "Connived: secretly cooperated in or tolerated wrongdoing.",
+    "source": "Merriam-Webster, “connive”, https://www.merriam-webster.com/dictionary/connive",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-053",
+    "anchor": "chastisement",
+    "layer": "vocab",
+    "note": "Chastisement: severe punishment or discipline.",
+    "source": "Merriam-Webster, “chastisement”, https://www.merriam-webster.com/dictionary/chastisement",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-054",
+    "anchor": "lean, corded, knuckly",
+    "layer": "vocab",
+    "note": "Corded: showing thick, ropelike veins and tendons.",
+    "source": "Merriam-Webster, “corded”, https://www.merriam-webster.com/dictionary/corded",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-055",
+    "anchor": "swart",
+    "layer": "vocab",
+    "note": "Swart: dark-colored or dusky in shade.",
+    "source": "Merriam-Webster, “swart”, https://www.merriam-webster.com/dictionary/swart",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-056",
+    "anchor": "stupidity of wonder",
+    "layer": "vocab",
+    "note": "Stupidity: here, stunned numbness or daze, rather than foolishness.",
+    "source": "Merriam-Webster, “stupidity”, https://www.merriam-webster.com/dictionary/stupidity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-057",
+    "anchor": "exquisitely thin",
+    "layer": "vocab",
+    "note": "Exquisitely: intensely, acutely, or sharply felt.",
+    "source": "Merriam-Webster, “exquisitely”, https://www.merriam-webster.com/dictionary/exquisitely",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-058",
+    "anchor": "two pairs of stairs",
+    "layer": "history",
+    "note": "In British usage, “up two pairs of stairs” means on the third floor—two full flights above the ground floor—where townhouses placed main bedrooms.",
+    "source": "Wikipedia, “Storey”, https://en.wikipedia.org/wiki/Storey",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-059",
+    "anchor": "consign me",
+    "layer": "vocab",
+    "note": "Consign: to hand over to custody or doom.",
+    "source": "Merriam-Webster, “consign”, https://www.merriam-webster.com/dictionary/consign",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-060",
+    "anchor": "rifle the study",
+    "layer": "vocab",
+    "note": "Rifle: to search and loot hurriedly.",
+    "source": "Merriam-Webster, “rifle”, https://www.merriam-webster.com/dictionary/rifle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-061",
+    "anchor": "make a feint",
+    "layer": "vocab",
+    "note": "Feint: a pretend show or false appearance.",
+    "source": "Merriam-Webster, “feint”, https://www.merriam-webster.com/dictionary/feint",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-062",
+    "anchor": "Babylonian finger on the wall",
+    "layer": "allusion",
+    "note": "In Daniel 5, at King Belshazzar’s feast in Babylon, a disembodied hand wrote a doom-laden prophecy on the palace wall, interpreted by Daniel.",
+    "source": "Wikipedia, “Belshazzar's feast”, https://en.wikipedia.org/wiki/Belshazzar%27s_feast",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-063",
+    "anchor": "forfeited",
+    "layer": "vocab",
+    "note": "Forfeited: lost permanently as a penalty.",
+    "source": "Merriam-Webster, “forfeit”, https://www.merriam-webster.com/dictionary/forfeit",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-064",
+    "anchor": "irrevocably",
+    "layer": "vocab",
+    "note": "Irrevocably: permanently, in a way that cannot be undone.",
+    "source": "Merriam-Webster, “irrevocable”, https://www.merriam-webster.com/dictionary/irrevocable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-065",
+    "anchor": "incorporated",
+    "layer": "vocab",
+    "note": "Incorporated: absorbed and merged completely into one body.",
+    "source": "Merriam-Webster, “incorporate”, https://www.merriam-webster.com/dictionary/incorporate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-066",
+    "anchor": "greedy gusto",
+    "layer": "vocab",
+    "note": "Gusto: enthusiastic, hearty relish and enjoyment.",
+    "source": "Merriam-Webster, “gusto”, https://www.merriam-webster.com/dictionary/gusto",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-067",
+    "anchor": "pamper",
+    "layer": "vocab",
+    "note": "Pamper: to indulge and gratify every desire.",
+    "source": "Merriam-Webster, “pamper”, https://www.merriam-webster.com/dictionary/pamper",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-068",
+    "anchor": "smartingly",
+    "layer": "vocab",
+    "note": "Smartingly: sharply, keenly, and painfully felt.",
+    "source": "Merriam-Webster, “smarting”, https://www.merriam-webster.com/dictionary/smarting",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-069",
+    "anchor": "abstinence",
+    "layer": "vocab",
+    "note": "Abstinence: holding back completely from indulging desires.",
+    "source": "Merriam-Webster, “abstinence”, https://www.merriam-webster.com/dictionary/abstinence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-070",
+    "anchor": "cast the die",
+    "layer": "allusion",
+    "note": "Echoes Julius Caesar’s famous words alea iacta est (“the die is cast”) upon crossing the Rubicon in 49 BC, taking an irreversible step.",
+    "source": "Wikipedia, “Alea iacta est”, https://en.wikipedia.org/wiki/Alea_iacta_est",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-071",
+    "anchor": "chose the better part",
+    "layer": "allusion",
+    "note": "Echoes Luke 10:42 in the King James Bible, where Jesus commends Mary because she “hath chosen that good part.”",
+    "source": "Wikipedia, “Jesus at the home of Martha and Mary”, https://en.wikipedia.org/wiki/Jesus_at_the_home_of_Martha_and_Mary",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-072",
+    "anchor": "obliterate",
+    "layer": "vocab",
+    "note": "Obliterate: to blot out or erase completely from memory.",
+    "source": "Merriam-Webster, “obliterate”, https://www.merriam-webster.com/dictionary/obliterate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-073",
+    "anchor": "throes and longings",
+    "layer": "vocab",
+    "note": "Throes: violent pangs, spasms, or painful struggles.",
+    "source": "Merriam-Webster, “throe”, https://www.merriam-webster.com/dictionary/throe",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-074",
+    "anchor": "moral insensibility",
+    "layer": "vocab",
+    "note": "Insensibility: numbness; total lack of feeling or conscience.",
+    "source": "Merriam-Webster, “insensibility”, https://www.merriam-webster.com/dictionary/insensibility",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-075",
+    "anchor": "unbridled",
+    "layer": "vocab",
+    "note": "Unbridled: completely unrestrained and out of control.",
+    "source": "Merriam-Webster, “unbridled”, https://www.merriam-webster.com/dictionary/unbridled",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-076",
+    "anchor": "propensity",
+    "layer": "vocab",
+    "note": "Propensity: a strong natural urge or inclination.",
+    "source": "Merriam-Webster, “propensity”, https://www.merriam-webster.com/dictionary/propensity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-077",
+    "anchor": "provocation",
+    "layer": "vocab",
+    "note": "Provocation: an act that deliberately stirs someone to anger.",
+    "source": "Merriam-Webster, “provocation”, https://www.merriam-webster.com/dictionary/provocation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-078",
+    "anchor": "delirium",
+    "layer": "vocab",
+    "note": "Delirium: a frenzied, feverish state of wild excitement.",
+    "source": "Merriam-Webster, “delirium”, https://www.merriam-webster.com/dictionary/delirium",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-079",
+    "anchor": "life to be forfeit",
+    "layer": "vocab",
+    "note": "Forfeit: subject to loss or execution as punishment.",
+    "source": "Merriam-Webster, “forfeit”, https://www.merriam-webster.com/dictionary/forfeit",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-080",
+    "anchor": "assurance doubly sure",
+    "layer": "allusion",
+    "note": "Echoes Shakespeare’s Macbeth (4.1.83), where Macbeth vows, “I’ll make assurance double sure,” seeking total safety after the witches’ prophecies.",
+    "source": "Wikipedia, “Macbeth”, https://en.wikipedia.org/wiki/Macbeth",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-081",
+    "anchor": "hearkening",
+    "layer": "vocab",
+    "note": "Hearkening: listening carefully and tensely.",
+    "source": "Merriam-Webster, “hearken”, https://www.merriam-webster.com/dictionary/hearken",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-082",
+    "anchor": "pledged the dead man",
+    "layer": "vocab",
+    "note": "Pledged: drank a toast in someone’s honor—here in mocking triumph.",
+    "source": "Merriam-Webster, “pledge”, https://www.merriam-webster.com/dictionary/pledge",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-083",
+    "anchor": "veil of self-indulgence was rent",
+    "layer": "allusion",
+    "note": "Echoes the Gospel accounts (Matthew 27:51, Mark 15:38) of the Temple veil being “rent in twain from the top to the bottom” at Christ’s crucifixion.",
+    "source": "Wikipedia, “Veil of the Temple”, https://en.wikipedia.org/wiki/Veil_of_the_Temple",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-084",
+    "anchor": "patent to the world",
+    "layer": "vocab",
+    "note": "Patent: open, plain, and unmistakable to everyone.",
+    "source": "Merriam-Webster, “patent”, https://www.merriam-webster.com/dictionary/patent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-085",
+    "anchor": "buttressed",
+    "layer": "vocab",
+    "note": "Buttressed: braced, reinforced, and propped up.",
+    "source": "Merriam-Webster, “buttress”, https://www.merriam-webster.com/dictionary/buttress",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-086",
+    "anchor": "terrors of the scaffold",
+    "layer": "history",
+    "note": "A raised platform used for hanging criminals; after 1868, British executions moved behind prison walls rather than taking place before public crowds.",
+    "source": "Wikipedia, “Capital punishment in the United Kingdom”, https://en.wikipedia.org/wiki/Capital_punishment_in_the_United_Kingdom",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-087",
+    "anchor": "city of refuge",
+    "layer": "allusion",
+    "note": "In the Old Testament (Numbers 35, Joshua 20), six designated towns gave sanctuary to someone fleeing an avenger after an accidental killing.",
+    "source": "Wikipedia, “Cities of refuge”, https://en.wikipedia.org/wiki/Cities_of_refuge",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-088",
+    "anchor": "beneficent",
+    "layer": "vocab",
+    "note": "Beneficent: doing active good and helping others.",
+    "source": "Merriam-Webster, “beneficent”, https://www.merriam-webster.com/dictionary/beneficent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-089",
+    "anchor": "resuscitating",
+    "layer": "vocab",
+    "note": "Resuscitating: bringing back to life or reviving again.",
+    "source": "Merriam-Webster, “resuscitate”, https://www.merriam-webster.com/dictionary/resuscitate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-090",
+    "anchor": "capacious",
+    "layer": "vocab",
+    "note": "Capacious: roomy and able to hold a great deal.",
+    "source": "Merriam-Webster, “capacious”, https://www.merriam-webster.com/dictionary/capacious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-091",
+    "anchor": "condescension",
+    "layer": "vocab",
+    "note": "Condescension: here, stooping down willingly to lower or unworthy acts.",
+    "source": "Merriam-Webster, “condescension”, https://www.merriam-webster.com/dictionary/condescension",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-092",
+    "anchor": "Regent’s Park",
+    "layer": "place",
+    "note": "One of London’s Royal Parks, laid out in the early nineteenth century by architect John Nash in north-west central London with wide lawns, paths, and trees.",
+    "source": "Wikipedia, “Regent's Park”, https://en.wikipedia.org/wiki/Regent%27s_Park",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-093",
+    "anchor": "licking the chops",
+    "layer": "vocab",
+    "note": "Chops: an animal’s jaws or mouth; eagerly relishing remembered pleasures.",
+    "source": "Merriam-Webster, “chop”, https://www.merriam-webster.com/dictionary/chop",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-094",
+    "anchor": "vain-glorious",
+    "layer": "vocab",
+    "note": "Vain-glorious: boastfully proud and puffed up with vanity.",
+    "source": "Merriam-Webster, “vainglorious”, https://www.merriam-webster.com/dictionary/vainglorious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-095",
+    "anchor": "common quarry",
+    "layer": "vocab",
+    "note": "Quarry: prey hunted down by everyone.",
+    "source": "Merriam-Webster, “quarry”, https://www.merriam-webster.com/dictionary/quarry",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-096",
+    "anchor": "thrall",
+    "layer": "vocab",
+    "note": "Thrall: a captive, slave, or person bound under someone’s power.",
+    "source": "Merriam-Webster, “thrall”, https://www.merriam-webster.com/dictionary/thrall",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-097",
+    "anchor": "Portland Street",
+    "layer": "place",
+    "note": "Great Portland Street in Marylebone, central London, running north toward Regent’s Park near Cavendish Square and lined with shops, lodgings, and small hotels.",
+    "source": "Wikipedia, “Great Portland Street”, https://en.wikipedia.org/wiki/Great_Portland_Street",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-098",
+    "anchor": "mirth",
+    "layer": "vocab",
+    "note": "Mirth: amused laughter or gaiety.",
+    "source": "Merriam-Webster, “mirth”, https://www.merriam-webster.com/dictionary/mirth",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-099",
+    "anchor": "obsequiously",
+    "layer": "vocab",
+    "note": "Obsequiously: with eager, submissive politeness.",
+    "source": "Merriam-Webster, “obsequious”, https://www.merriam-webster.com/dictionary/obsequious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-100",
+    "anchor": "wherewithal",
+    "layer": "vocab",
+    "note": "Wherewithal: the supplies or means needed (here, pen, ink, and paper).",
+    "source": "Merriam-Webster, “wherewithal”, https://www.merriam-webster.com/dictionary/wherewithal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-101",
+    "anchor": "astute",
+    "layer": "vocab",
+    "note": "Astute: sharp-witted, shrewd, and quick to see an advantage.",
+    "source": "Merriam-Webster, “astute”, https://www.merriam-webster.com/dictionary/astute",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-102",
+    "anchor": "quailing",
+    "layer": "vocab",
+    "note": "Quailing: shrinking back in fear.",
+    "source": "Merriam-Webster, “quail”, https://www.merriam-webster.com/dictionary/quail",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-103",
+    "anchor": "closed cab",
+    "layer": "history",
+    "note": "A four-wheeled enclosed hackney carriage (nicknamed a “growler”), hiding its passenger inside unlike an open-fronted hansom cab.",
+    "source": "Wikipedia, “Clarence (carriage)”, https://en.wikipedia.org/wiki/Clarence_(carriage)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-104",
+    "anchor": "skulking",
+    "layer": "vocab",
+    "note": "Skulking: sneaking furtively through shadows out of sight.",
+    "source": "Merriam-Webster, “skulk”, https://www.merriam-webster.com/dictionary/skulk",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-105",
+    "anchor": "box of lights",
+    "layer": "history",
+    "note": "A small box of friction matches (“lucifers”), commonly hawked on Victorian London streets at night by poor women and children.",
+    "source": "Wikipedia, “Match”, https://en.wikipedia.org/wiki/Match",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-106",
+    "anchor": "abhorrence",
+    "layer": "vocab",
+    "note": "Abhorrence: intense disgust and loathing.",
+    "source": "Merriam-Webster, “abhorrence”, https://www.merriam-webster.com/dictionary/abhorrence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-107",
+    "anchor": "prostration",
+    "layer": "vocab",
+    "note": "Prostration: total physical and mental exhaustion.",
+    "source": "Merriam-Webster, “prostration”, https://www.merriam-webster.com/dictionary/prostration",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-108",
+    "anchor": "stringent and profound",
+    "layer": "vocab",
+    "note": "Stringent: here, tight, compelling, and irresistible.",
+    "source": "Merriam-Webster, “stringent”, https://www.merriam-webster.com/dictionary/stringent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-109",
+    "anchor": "premonitory",
+    "layer": "vocab",
+    "note": "Premonitory: giving an advance warning of what is coming.",
+    "source": "Merriam-Webster, “premonitory”, https://www.merriam-webster.com/dictionary/premonitory",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-110",
+    "anchor": "languidly",
+    "layer": "vocab",
+    "note": "Languidly: sluggishly, feebly, and without energy.",
+    "source": "Merriam-Webster, “languid”, https://www.merriam-webster.com/dictionary/languid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-111",
+    "anchor": "poignant",
+    "layer": "vocab",
+    "note": "Poignant: keenly painful and piercing to the feelings.",
+    "source": "Merriam-Webster, “poignant”, https://www.merriam-webster.com/dictionary/poignant",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-112",
+    "anchor": "inorganic",
+    "layer": "vocab",
+    "note": "Inorganic: lifeless; lacking living structure or soul.",
+    "source": "Merriam-Webster, “inorganic”, https://www.merriam-webster.com/dictionary/inorganic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-113",
+    "anchor": "amorphous",
+    "layer": "vocab",
+    "note": "Amorphous: shapeless and without definite form.",
+    "source": "Merriam-Webster, “amorphous”, https://www.merriam-webster.com/dictionary/amorphous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-114",
+    "anchor": "usurp",
+    "layer": "vocab",
+    "note": "Usurp: to seize and take over without right.",
+    "source": "Merriam-Webster, “usurp”, https://www.merriam-webster.com/dictionary/usurp",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-115",
+    "anchor": "insurgent",
+    "layer": "vocab",
+    "note": "Insurgent: rebelling and rising up from within.",
+    "source": "Merriam-Webster, “insurgent”, https://www.merriam-webster.com/dictionary/insurgent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-116",
+    "anchor": "abjection",
+    "layer": "vocab",
+    "note": "Abjection: miserable, degraded, and wretched helplessness.",
+    "source": "Merriam-Webster, “abjection”, https://www.merriam-webster.com/dictionary/abjection",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-117",
+    "anchor": "callousness",
+    "layer": "vocab",
+    "note": "Callousness: hardened emotional numbness and indifference.",
+    "source": "Merriam-Webster, “callous”, https://www.merriam-webster.com/dictionary/callous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-118",
+    "anchor": "acquiescence",
+    "layer": "vocab",
+    "note": "Acquiescence: quiet, passive acceptance without protest.",
+    "source": "Merriam-Webster, “acquiescence”, https://www.merriam-webster.com/dictionary/acquiescence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-119",
+    "anchor": "great prudence",
+    "layer": "vocab",
+    "note": "Prudence: careful foresight and good judgment.",
+    "source": "Merriam-Webster, “prudence”, https://www.merriam-webster.com/dictionary/prudence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-120",
+    "anchor": "Circumscription",
+    "layer": "vocab",
+    "note": "Circumscription: narrowing or confining attention to one narrow limit.",
+    "source": "Merriam-Webster, “circumscription”, https://www.merriam-webster.com/dictionary/circumscription",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-121",
+    "anchor": "re-indue",
+    "layer": "vocab",
+    "note": "Re-indue: to put on or clothe oneself in again (from indue).",
+    "source": "Merriam-Webster, “indue”, https://www.merriam-webster.com/dictionary/indue",
+    "status": "draft",
+    "checker": null
+  }
+]

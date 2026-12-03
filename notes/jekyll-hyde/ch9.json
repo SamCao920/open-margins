@@ -1,0 +1,533 @@
+[
+  {
+    "id": "ch9-001",
+    "anchor": "registered envelope",
+    "layer": "history",
+    "note": "Introduced in Britain in 1841, registered mail logged a letter at each step of transit for a fee to guarantee safe delivery of urgent or valuable papers.",
+    "source": "Wikipedia, “Registered mail”, https://en.wikipedia.org/wiki/Registered_mail",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-002",
+    "anchor": "in our intercourse",
+    "layer": "vocab",
+    "note": "Intercourse: here, ordinary social contact, conversation, or dealings.",
+    "source": "Merriam-Webster, “intercourse”, https://www.merriam-webster.com/dictionary/intercourse",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-003",
+    "anchor": "consultation",
+    "layer": "vocab",
+    "note": "Consultation: here, for reference or checking when instructing Poole.",
+    "source": "Merriam-Webster, “consultation”, https://www.merriam-webster.com/dictionary/consultation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-004",
+    "anchor": "distress of wind",
+    "layer": "history",
+    "note": "Printed as “wind” in early editions—widely noted by editors as a likely typesetter’s misprint for “mind,” though “wind” can also mean breathlessness.",
+    "source": "Wikipedia, “Strange Case of Dr Jekyll and Mr Hyde”, https://en.wikipedia.org/wiki/Strange_Case_of_Dr_Jekyll_and_Mr_Hyde",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-005",
+    "anchor": "morbid fear",
+    "layer": "vocab",
+    "note": "Morbid: unhealthy, obsessive, and gloomy.",
+    "source": "Merriam-Webster, “morbid”, https://www.merriam-webster.com/dictionary/morbid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-006",
+    "anchor": "a phial and a paper book",
+    "layer": "vocab",
+    "note": "Phial: a small glass bottle for holding liquid medicines or chemicals.",
+    "source": "Merriam-Webster, “phial”, https://www.merriam-webster.com/dictionary/phial",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-007",
+    "anchor": "amount of margin",
+    "layer": "vocab",
+    "note": "Margin: here, extra spare time allowed in case of delay.",
+    "source": "Merriam-Webster, “margin”, https://www.merriam-webster.com/dictionary/margin",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-008",
+    "anchor": "your consulting-room",
+    "layer": "history",
+    "note": "The private ground-floor room in a Victorian physician’s house where patients were examined and confidential medical records kept.",
+    "source": "Merriam-Webster, “consulting room”, https://www.merriam-webster.com/dictionary/consulting%20room",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-009",
+    "anchor": "capital importance",
+    "layer": "vocab",
+    "note": "Capital: here, foremost, crucial, or of life-and-death importance.",
+    "source": "Merriam-Webster, “capital”, https://www.merriam-webster.com/dictionary/capital",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-010",
+    "anchor": "trifle with",
+    "layer": "vocab",
+    "note": "Trifle with: to treat carelessly or lightly.",
+    "source": "Merriam-Webster, “trifle”, https://www.merriam-webster.com/dictionary/trifle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-011",
+    "anchor": "punctually",
+    "layer": "vocab",
+    "note": "Punctually: promptly and exactly at the appointed time.",
+    "source": "Merriam-Webster, “punctual”, https://www.merriam-webster.com/dictionary/punctual",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-012",
+    "anchor": "story that is told",
+    "layer": "allusion",
+    "note": "Echoes Psalm 90:9 in the King James Bible (“we spend our years as a tale that is told”), evoking how swiftly human troubles pass.",
+    "source": "Wikipedia, “Psalm 90”, https://en.wikipedia.org/wiki/Psalm_90",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-013",
+    "anchor": "farrago",
+    "layer": "vocab",
+    "note": "Farrago: a confused, jumbled mixture of things.",
+    "source": "Merriam-Webster, “farrago”, https://www.merriam-webster.com/dictionary/farrago",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-014",
+    "anchor": "got into a hansom",
+    "layer": "history",
+    "note": "A light two-wheeled horse-drawn cab patented by Joseph Hansom in 1834, with the driver perched high behind the roof—the standard Victorian London taxi.",
+    "source": "Wikipedia, “Hansom cab”, https://en.wikipedia.org/wiki/Hansom_cab",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-015",
+    "anchor": "dispensing chemist",
+    "layer": "history",
+    "note": "A licensed retail pharmacist trained to measure and compound prescriptions accurately, in contrast to someone preparing compounds in a private laboratory.",
+    "source": "Wikipedia, “Pharmacist”, https://en.wikipedia.org/wiki/Pharmacist",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-016",
+    "anchor": "pungent",
+    "layer": "vocab",
+    "note": "Pungent: sharp, stinging, and overpowering to the nose.",
+    "source": "Merriam-Webster, “pungent”, https://www.merriam-webster.com/dictionary/pungent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-017",
+    "anchor": "phosphorus",
+    "layer": "vocab",
+    "note": "Phosphorus: a reactive chemical element that glows faintly and smells sharply.",
+    "source": "Merriam-Webster, “phosphorus”, https://www.merriam-webster.com/dictionary/phosphorus",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-018",
+    "anchor": "volatile ether",
+    "layer": "history",
+    "note": "Diethyl ether, a fast-evaporating, pungent, highly flammable liquid widely used in nineteenth-century chemistry as a solvent and in medicine as an anesthetic.",
+    "source": "Wikipedia, “Diethyl ether”, https://en.wikipedia.org/wiki/Diethyl_ether",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-019",
+    "anchor": "version-book",
+    "layer": "history",
+    "note": "In Scottish schools, a ruled notebook used for writing Latin or Greek translation exercises (“versions”), which Jekyll repurposed as his experiment log.",
+    "source": "Wikipedia, “Exercise book”, https://en.wikipedia.org/wiki/Exercise_book",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-020",
+    "anchor": "whetted",
+    "layer": "vocab",
+    "note": "Whetted: sharpened or made more eager.",
+    "source": "Merriam-Webster, “whet”, https://www.merriam-webster.com/dictionary/whet",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-021",
+    "anchor": "some tincture",
+    "layer": "vocab",
+    "note": "Tincture: a medicinal or chemical solution dissolved in alcohol.",
+    "source": "Merriam-Webster, “tincture”, https://www.merriam-webster.com/dictionary/tincture",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-022",
+    "anchor": "impediment",
+    "layer": "vocab",
+    "note": "Impediment: an obstacle or barrier blocking progress.",
+    "source": "Merriam-Webster, “impediment”, https://www.merriam-webster.com/dictionary/impediment",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-023",
+    "anchor": "flighty",
+    "layer": "vocab",
+    "note": "Flighty: erratic, fanciful, and lacking steady judgment.",
+    "source": "Merriam-Webster, “flighty”, https://www.merriam-webster.com/dictionary/flighty",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-024",
+    "anchor": "cerebral disease",
+    "layer": "vocab",
+    "note": "Cerebral: relating to the brain and mental faculties.",
+    "source": "Merriam-Webster, “cerebral”, https://www.merriam-webster.com/dictionary/cerebral",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-025",
+    "anchor": "old revolver",
+    "layer": "history",
+    "note": "Multi-shot percussion revolvers became common in Britain from the 1850s; before gun-licensing laws of 1903 and 1920, gentlemen could freely keep one at home for defense.",
+    "source": "Wikipedia, “Gun control in the United Kingdom”, https://en.wikipedia.org/wiki/Gun_control_in_the_United_Kingdom",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-026",
+    "anchor": "ere the knocker sounded",
+    "layer": "vocab",
+    "note": "Ere: older literary word meaning “before.”",
+    "source": "Merriam-Webster, “ere”, https://www.merriam-webster.com/dictionary/ere",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-027",
+    "anchor": "portico",
+    "layer": "vocab",
+    "note": "Portico: a roofed entrance porch supported by classical columns.",
+    "source": "Merriam-Webster, “portico”, https://www.merriam-webster.com/dictionary/portico",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-028",
+    "anchor": "constrained gesture",
+    "layer": "vocab",
+    "note": "Constrained: stiff, forced, and unnatural.",
+    "source": "Merriam-Webster, “constrained”, https://www.merriam-webster.com/dictionary/constrained",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-029",
+    "anchor": "bull’s eye open",
+    "layer": "history",
+    "note": "A police dark lantern fitted with a thick rounded glass lens (“bull’s-eye”) and a sliding shutter that allowed a constable to hide or shine the beam.",
+    "source": "Wikipedia, “Dark lantern”, https://en.wikipedia.org/wiki/Dark_lantern",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-030",
+    "anchor": "debility",
+    "layer": "vocab",
+    "note": "Debility: physical weakness and frailty of body.",
+    "source": "Merriam-Webster, “debility”, https://www.merriam-webster.com/dictionary/debility",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-031",
+    "anchor": "incipient rigour",
+    "layer": "vocab",
+    "note": "Incipient: just beginning; rigour: a sudden shivering chill before fever.",
+    "source": "Merriam-Webster, “incipient”, https://www.merriam-webster.com/dictionary/incipient",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-032",
+    "anchor": "idiosyncratic",
+    "layer": "vocab",
+    "note": "Idiosyncratic: peculiar to one individual’s personal reactions.",
+    "source": "Merriam-Webster, “idiosyncratic”, https://www.merriam-webster.com/dictionary/idiosyncratic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-033",
+    "anchor": "acuteness",
+    "layer": "vocab",
+    "note": "Acuteness: keen sharpness and painful intensity.",
+    "source": "Merriam-Webster, “acute”, https://www.merriam-webster.com/dictionary/acute",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-034",
+    "anchor": "disgustful",
+    "layer": "vocab",
+    "note": "Disgustful: sickening and arousing deep loathing.",
+    "source": "Merriam-Webster, “disgustful”, https://www.merriam-webster.com/dictionary/disgustful",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-035",
+    "anchor": "haunches",
+    "layer": "vocab",
+    "note": "Haunches: the hips and upper thighs.",
+    "source": "Merriam-Webster, “haunch”, https://www.merriam-webster.com/dictionary/haunch",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-036",
+    "anchor": "accoutrement",
+    "layer": "vocab",
+    "note": "Accoutrement: dress, outfit, or outward trappings.",
+    "source": "Merriam-Webster, “accoutrement”, https://www.merriam-webster.com/dictionary/accoutrement",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-037",
+    "anchor": "misbegotten",
+    "layer": "vocab",
+    "note": "Misbegotten: deformed, unnatural, or wrongly made.",
+    "source": "Merriam-Webster, “misbegotten”, https://www.merriam-webster.com/dictionary/misbegotten",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-038",
+    "anchor": "disparity",
+    "layer": "vocab",
+    "note": "Disparity: a stark mismatch or unevenness.",
+    "source": "Merriam-Webster, “disparity”, https://www.merriam-webster.com/dictionary/disparity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-039",
+    "anchor": "civilly",
+    "layer": "vocab",
+    "note": "Civilly: politely and with formal courtesy.",
+    "source": "Merriam-Webster, “civil”, https://www.merriam-webster.com/dictionary/civil",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-040",
+    "anchor": "at the instance of",
+    "layer": "vocab",
+    "note": "At the instance of: at the urgent request or prompting of.",
+    "source": "Merriam-Webster, “instance”, https://www.merriam-webster.com/dictionary/instance",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-041",
+    "anchor": "of some moment",
+    "layer": "vocab",
+    "note": "Of moment: of great importance or consequence.",
+    "source": "Merriam-Webster, “moment”, https://www.merriam-webster.com/dictionary/moment",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-042",
+    "anchor": "approaches of the hysteria",
+    "layer": "vocab",
+    "note": "Hysteria: an uncontrollable outburst of panic or nervous distress.",
+    "source": "Merriam-Webster, “hysteria”, https://www.merriam-webster.com/dictionary/hysteria",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-043",
+    "anchor": "petrified",
+    "layer": "vocab",
+    "note": "Petrified: frozen stiff with shock, as if turned to stone.",
+    "source": "Merriam-Webster, “petrified”, https://www.merriam-webster.com/dictionary/petrified",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-044",
+    "anchor": "graduated glass",
+    "layer": "vocab",
+    "note": "Graduated glass: a measuring beaker marked with lines for fluid doses.",
+    "source": "Merriam-Webster, “graduated”, https://www.merriam-webster.com/dictionary/graduated",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-045",
+    "anchor": "few minims",
+    "layer": "history",
+    "note": "In traditional apothecaries’ fluid measure, a minim was the smallest unit—roughly one drop, or 1/60th of a fluid dram (about 0.06 milliliters).",
+    "source": "Wikipedia, “Minim (unit)”, https://en.wikipedia.org/wiki/Minim_(unit)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-046",
+    "anchor": "effervesce",
+    "layer": "vocab",
+    "note": "Effervesce: to bubble and fizz briskly as gas escapes.",
+    "source": "Merriam-Webster, “effervesce”, https://www.merriam-webster.com/dictionary/effervesce",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-047",
+    "anchor": "ebullition",
+    "layer": "vocab",
+    "note": "Ebullition: vigorous boiling or foaming up of liquid.",
+    "source": "Merriam-Webster, “ebullition”, https://www.merriam-webster.com/dictionary/ebullition",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-048",
+    "anchor": "metamorphoses",
+    "layer": "vocab",
+    "note": "Metamorphoses: striking transformations in color or form.",
+    "source": "Merriam-Webster, “metamorphosis”, https://www.merriam-webster.com/dictionary/metamorphosis",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-049",
+    "anchor": "air of scrutiny",
+    "layer": "vocab",
+    "note": "Scrutiny: close, careful, and searching inspection.",
+    "source": "Merriam-Webster, “scrutiny”, https://www.merriam-webster.com/dictionary/scrutiny",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-050",
+    "anchor": "further parley",
+    "layer": "vocab",
+    "note": "Parley: discussion or back-and-forth talk.",
+    "source": "Merriam-Webster, “parley”, https://www.merriam-webster.com/dictionary/parley",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-051",
+    "anchor": "a prodigy",
+    "layer": "vocab",
+    "note": "Prodigy: an astonishing miracle or unnatural marvel.",
+    "source": "Merriam-Webster, “prodigy”, https://www.merriam-webster.com/dictionary/prodigy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-052",
+    "anchor": "speak enigmas",
+    "layer": "vocab",
+    "note": "Enigmas: puzzling riddles or cryptic mysteries.",
+    "source": "Merriam-Webster, “enigma”, https://www.merriam-webster.com/dictionary/enigma",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-053",
+    "anchor": "remember your vows",
+    "layer": "history",
+    "note": "The Hippocratic Oath and professional medical codes bound Victorian physicians to strict confidentiality regarding everything revealed in confidence by a patient or colleague.",
+    "source": "Wikipedia, “Hippocratic Oath”, https://en.wikipedia.org/wiki/Hippocratic_Oath",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-054",
+    "anchor": "transcendental medicine",
+    "layer": "history",
+    "note": "Speculative nineteenth-century medical and philosophical currents—influenced by German Romantic nature-philosophy and mesmerism—that investigated forces beyond purely material chemistry.",
+    "source": "Wikipedia, “Transcendentalism”, https://en.wikipedia.org/wiki/Transcendentalism",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-055",
+    "anchor": "derided",
+    "layer": "vocab",
+    "note": "Derided: mocked or laughed at with contempt.",
+    "source": "Merriam-Webster, “deride”, https://www.merriam-webster.com/dictionary/deride",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-056",
+    "anchor": "injected eyes",
+    "layer": "vocab",
+    "note": "Injected: bloodshot, reddened by swollen blood vessels.",
+    "source": "Merriam-Webster, “injected”, https://www.merriam-webster.com/dictionary/injected",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-057",
+    "anchor": "incredulous",
+    "layer": "vocab",
+    "note": "Incredulous: unable or unwilling to believe what has happened.",
+    "source": "Merriam-Webster, “incredulous”, https://www.merriam-webster.com/dictionary/incredulous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-058",
+    "anchor": "moral turpitude",
+    "layer": "vocab",
+    "note": "Turpitude: extreme baseness, vileness, or depravity of character.",
+    "source": "Merriam-Webster, “turpitude”, https://www.merriam-webster.com/dictionary/turpitude",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-059",
+    "anchor": "penitence",
+    "layer": "vocab",
+    "note": "Penitence: deep sorrow and regret for wrongdoing.",
+    "source": "Merriam-Webster, “penitence”, https://www.merriam-webster.com/dictionary/penitence",
+    "status": "draft",
+    "checker": null
+  }
+]

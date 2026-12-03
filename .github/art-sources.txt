@@ -12,3 +12,4 @@ shelley|search:Joseph Severn Shelley Composing Prometheus Unbound
 pocock|search:Nicholas Pocock Glorious First of June
 plaza|Julien Alden Weir - The Plaza, Nocturne (1911).jpg
 summernight|Winslow Homer - Summer Night, 1890.jpg
+westminster|Reflections on the Thames, Westminster - Grimshaw, John Atkinson.jpg

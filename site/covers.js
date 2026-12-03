@@ -218,5 +218,41 @@ window.OMCOVERS = (function () {
       P('M0 105 C28 96 72 96 100 105 V112 H0 Z', '#0e242a')) };
   })();
 
+  // DR. JEKYLL AND MR. HYDE: a London gas lamp in Soho fog, the blistered door, and a double shadow.
+  (function () {
+    let halo = '';
+    for (let i = 0; i < 6; i++) halo += C(30, 32, 6 + i * 5.2, 'none', ' stroke="#f2ba49" stroke-width="' + f(.9 - i * .1) + '" opacity="' + f(.78 - i * .11) + '"');
+    let cobbles = '';
+    for (let r = 0; r < 5; r++) {
+      const y = 78 + r * 6.5;
+      const off = r % 2 ? 5 : 0;
+      for (let x = -4; x < 104; x += 12) cobbles += R(f(x + off), f(y), 10, 4.5, r % 2 ? '#291116' : '#230e13', ' rx="1"');
+    }
+    let fog = '';
+    for (let y = 52; y <= 72; y += 5) {
+      fog += P('M-4 ' + y + ' Q25 ' + (y - 3) + ' 50 ' + y + ' T104 ' + y, 'none', ' stroke="#d8c3a5" stroke-width="1.2" opacity="' + f(.18 + (y - 52) * .008) + '"');
+    }
+    out['jekyll-hyde'] = { paper: '#efe3c3', ink: '#3a141c', svg: svg('jh',
+      R(0, 0, 100, 112, '#34151c') +
+      '<g mask="url(#ma-jh)"><rect width="100" height="76" fill="url(#dt-jh)" style="color:#5c2531" opacity=".7"/></g>' +
+      P('M0 76 V34 H16 V24 L26 20 L36 24 V38 H50 V28 H96 V76 Z', '#1b0b0f') +
+      P('M52 76 V34 H96 V76 Z', '#261015') +
+      P('M62 76 V50 a12 12 0 0 1 24 0 V76 Z', '#efe3c3') +
+      P('M64.5 76 V51 a9.5 9.5 0 0 1 19 0 V76 Z', '#14080b') +
+      L('M74 41.5 V76 M64.5 57 H83.5 M64.5 66 H83.5', '#2a1217', .7) +
+      R(59, 75, 30, 3, '#c8b490') +
+      fog +
+      R(0, 76, 100, 36, '#1a0a0e') + cobbles +
+      P('M45 82 L66 112 H44 Z', '#0e0507', ' opacity=".78"') +
+      P('M45 82 L84 112 H66 Z', '#0e0507', ' opacity=".5"') +
+      C(45, 67, 3.1, '#0e0507') + P('M41 71 C42 69 48 69 49 71 L51 82 H39 Z', '#0e0507') +
+      L('M30 78 V36', '#110709', 2.2) + L('M25 38 H35', '#110709', 1.4) +
+      halo +
+      P('M26 36 L25 29 H35 L34 36 Z', '#f6c453') +
+      P('M24 29 L30 24 L36 29 Z', '#110709') +
+      C(30, 32.5, 2.4, '#fff1bd') +
+      R(27, 84, 6, 1.5, '#f2ba49', ' opacity=".55"') + R(25, 92, 10, 1.5, '#f2ba49', ' opacity=".4"') + R(23, 100, 14, 1.5, '#f2ba49', ' opacity=".28"')) };
+  })();
+
   return out;
 })();
