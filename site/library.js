@@ -4,14 +4,29 @@
   const BOOKS = window.OMBOOKS;
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
+  function bookDepth(b) {
+    return (1.45 + Math.min(b.notes || 400, 3000) / 3000 * 1.05).toFixed(2) + 'em';
+  }
+
   function coverHTML(b, id) {
     const cls = b.coverClass ? ' ' + b.coverClass : b.title.length > 20 ? ' xlong' : b.title.length > 10 ? ' long' : '';
     const title = '<span class="cover-title' + cls + '">' + (b.coverTitle || esc(b.title).replace(/ of /, ' of<br>')) + '</span>';
     const plate = id && window.OMCOVERS && window.OMCOVERS[id];
-    if (plate) return '<span class="cover-frame plate" style="--paper:' + plate.paper + ';--ink2:' + plate.ink + '"><span class="cover-art">' + plate.svg + '</span>' +
-      '<span class="plate-band">' + title + '<span class="plate-by">' + esc(b.author.replace(', ed.', '')) + ' \u00b7 ' + b.year + '</span></span></span>';
-    return '<span class="cover-frame">' + title + '<span class="cover-rule"></span><span class="cover-sub">' + esc(b.sub) + '</span><span class="cover-author">' + esc(b.author) +
-      '</span><span class="logo"></span></span>';
+    const frontBody = plate
+      ? '<span class="cover-frame plate" style="--paper:' + plate.paper + ';--ink2:' + plate.ink + '"><span class="cover-art">' + plate.svg + '</span>' +
+        '<span class="plate-band">' + title + '<span class="plate-by">' + esc(b.author.replace(', ed.', '')) + ' \u00b7 ' + b.year + '</span></span></span>'
+      : '<span class="cover-frame">' + title + '<span class="cover-rule"></span><span class="cover-sub">' + esc(b.sub) + '</span><span class="cover-author">' + esc(b.author) +
+        '</span><span class="logo"></span></span>';
+    const spine = '<span class="cover-face cover-spine" aria-hidden="true"><span class="spine-band"></span><span class="cover-spine-title">' +
+      esc(b.title.split(',')[0]) + '</span><span class="spine-band"></span><span class="cover-spine-author">' +
+      esc(b.author.replace(', ed.', '')) + '</span></span>';
+    return '<span class="cover-face cover-back" aria-hidden="true"></span>' +
+      '<span class="cover-face cover-back-inner" aria-hidden="true"></span>' +
+      '<span class="cover-face cover-bottom" aria-hidden="true"></span>' +
+      '<span class="cover-face cover-top" aria-hidden="true"></span>' +
+      spine +
+      '<span class="cover-face cover-pages" aria-hidden="true"></span>' +
+      '<span class="cover-face cover-front">' + frontBody + '</span>';
   }
 
   // Last place read, written by reader.js.
@@ -33,7 +48,7 @@
     el.innerHTML = ids.map(id => {
       const b = BOOKS[id];
       return '<li class="lib-item"><a class="lib-link" href="book.html?book=' + id + '">' +
-        '<span class="cover" style="--cloth:' + b.cloth + '" aria-hidden="true">' + coverHTML(b, id) + '</span>' +
+        '<span class="cover" style="--cloth:' + b.cloth + ';--depth:' + bookDepth(b) + '" aria-hidden="true">' + coverHTML(b, id) + '</span>' +
         '<span class="lib-name">' + esc(b.title) + '</span>' +
         '<span class="lib-by">' + esc(b.author) + ', ' + b.year + '</span>' +
         '<span class="lib-meta">' + esc(b.form) + ' · ' + b.chapters + ' ' + b.unit.toLowerCase() + 's · ' + b.notes.toLocaleString('en-US') + ' notes</span>' +
@@ -53,13 +68,13 @@
     }).join('');
   }
 
-  // Coverflow: covers on a scroll-snap track, tilted and scaled by distance
+  // Coverflow: 3D volumes on a scroll-snap track, turned and scaled by distance
   // from the centre so the row reads as a turning drum.
   function renderFlow(root) {
     const ids = Object.keys(BOOKS);
     const track = root.querySelector('.flow-track');
     const cap = root.querySelector('.flow-caption');
-    track.innerHTML = ids.map(id => '<li class="flow-item" data-id="' + id + '"><a class="cover flow-cover" href="book.html?book=' + id + '" style="--cloth:' + BOOKS[id].cloth + '" aria-label="' + esc(BOOKS[id].title) + '">' + coverHTML(BOOKS[id], id) + '</a></li>').join('');
+    track.innerHTML = ids.map(id => '<li class="flow-item" data-id="' + id + '"><a class="cover flow-cover" href="book.html?book=' + id + '" style="--cloth:' + BOOKS[id].cloth + ';--depth:' + bookDepth(BOOKS[id]) + '" aria-label="' + esc(BOOKS[id].title) + '">' + coverHTML(BOOKS[id], id) + '</a></li>').join('');
     const items = Array.from(track.children);
     if (!items.length) return;
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -68,14 +83,24 @@
     function update() {
       raf = 0;
       const mid = track.scrollLeft + track.clientWidth / 2;
+      const step = items.length > 1 ? Math.abs(items[1].offsetLeft - items[0].offsetLeft) || (items[0].offsetWidth || 1) : (items[0].offsetWidth || 1);
       let best = 0, bestD = Infinity;
       items.forEach((it, i) => {
         const w = it.offsetWidth || 1;
-        const d = (it.offsetLeft + w / 2 - mid) / w;
-        const c = Math.max(-3, Math.min(3, d));
-        it.style.setProperty('--d', c.toFixed(3));
-        it.style.setProperty('--a', Math.abs(c).toFixed(3));
-        if (Math.abs(d) < bestD) { bestD = Math.abs(d); best = i; }
+        const d = (it.offsetLeft + w / 2 - mid) / step;
+        const a = Math.abs(d);
+        const dim = Math.min(3.2, a);
+        const rot = -64 * Math.tanh(d * 0.78);
+        const tx = -d * 1.85 + Math.sign(d) * Math.min(a, 1.5) * 0.75;
+        const tz = -Math.min(a, 4.5) * 3.2;
+        const sc = 1 - Math.min(a, 4) * 0.05;
+        it.style.setProperty('--a', dim.toFixed(3));
+        it.style.setProperty('--tx', tx.toFixed(3) + 'em');
+        it.style.setProperty('--tz', tz.toFixed(3) + 'em');
+        it.style.setProperty('--r', rot.toFixed(2) + 'deg');
+        it.style.setProperty('--sc', sc.toFixed(3));
+        it.style.setProperty('--z', String(Math.max(1, Math.round(40 - a * 5))));
+        if (a < bestD) { bestD = a; best = i; }
       });
       const prevBtn = root.querySelector('.flow-prev');
       const nextBtn = root.querySelector('.flow-next');
@@ -92,6 +117,7 @@
     }
     const queue = () => { if (!raf) raf = requestAnimationFrame(update); };
     track.addEventListener('scroll', queue, { passive: true });
+    track.addEventListener('scrollend', update, { passive: true });
     window.addEventListener('resize', queue);
 
     function goTo(i) {
@@ -132,5 +158,5 @@
     requestAnimationFrame(() => { track.scrollLeft = items[start].offsetLeft + items[start].offsetWidth / 2 - track.clientWidth / 2; update(); });
   }
 
-  window.OMLIB = { coverHTML, lastRead, renderGrid, renderShelf, renderFlow };
+  window.OMLIB = { bookDepth, coverHTML, lastRead, renderGrid, renderShelf, renderFlow };
 })();

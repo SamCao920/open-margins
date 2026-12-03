@@ -124,6 +124,7 @@
   document.getElementById('crumb-book').textContent = b.title;
   const cover = document.getElementById('cover');
   cover.style.setProperty('--cloth', b.cloth);
+  cover.style.setProperty('--depth', OMLIB.bookDepth(b));
   cover.innerHTML = OMLIB.coverHTML(b, bookId);
   document.getElementById('book-title').textContent = b.title;
   document.getElementById('book-by').innerHTML = b.sub + ' \u00b7 by <em>' + b.author + '</em> \u00b7 ' + b.year;
