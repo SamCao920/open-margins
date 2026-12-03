@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ch19-001",
+    "anchor": "bracken",
+    "layer": "vocab",
+    "note": "Bracken: coarse, tall wild woodland ferns turning russet-brown in winter.",
+    "source": "Merriam-Webster, “bracken”, https://www.merriam-webster.com/dictionary/bracken",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-002",
+    "anchor": "of the beaters",
+    "layer": "history",
+    "note": "Workers hired on English country estates to walk through woods beating undergrowth with sticks to flush pheasants and hares toward waiting shooters.",
+    "source": "Wikipedia, “Driven grouse shooting”, https://en.wikipedia.org/wiki/Driven_grouse_shooting",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-003",
+    "anchor": "pepper beaters",
+    "layer": "vocab",
+    "note": "Pepper: British shooting slang meaning to accidentally spray someone with scattered birdshot pellets.",
+    "source": "Wiktionary, “pepper”, https://en.wiktionary.org/wiki/pepper",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-004",
+    "anchor": "Artemis",
+    "layer": "allusion",
+    "note": "Ancient Greek virgin goddess of wild forests, animals, archery, and the silver hunt (Roman goddess Diana).",
+    "source": "Wikipedia, “Artemis”, https://en.wikipedia.org/wiki/Artemis",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-005",
+    "anchor": "strawberry leaves",
+    "layer": "history",
+    "note": "Heraldic motif of eight carved strawberry leaves ringing the golden rim of a British duke’s or duchess’s rank coronet.",
+    "source": "Wikipedia, “Coronet”, https://en.wikipedia.org/wiki/Coronet",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-006",
+    "anchor": "button from your foil",
+    "layer": "history",
+    "note": "In fencing, the leather or metal safety cap (“button”) covering a blunted foil tip during polite bouts—suggesting Gladys has dropped her guard.",
+    "source": "Wikipedia, “Foil (fencing)”, https://en.wikipedia.org/wiki/Foil_(fencing)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-007",
+    "anchor": "in the Home Farm,",
+    "layer": "history",
+    "note": "The principal agricultural estate farm directly run to supply provisions, horses, and dairy to an English country manor house.",
+    "source": "Wikipedia, “Home farm”, https://en.wikipedia.org/wiki/Home_farm",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-008",
+    "anchor": "six-shooter",
+    "layer": "vocab",
+    "note": "Six-shooter: a revolving handgun holding six cartridges in a rotating cylinder.",
+    "source": "Merriam-Webster, “six-shooter”, https://www.merriam-webster.com/dictionary/six-shooter",
+    "status": "draft",
+    "checker": null
+  }
+]

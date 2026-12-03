@@ -1,0 +1,218 @@
+[
+  {
+    "id": "ch5-001",
+    "anchor": "wainscoting",
+    "layer": "vocab",
+    "note": "Wainscoting: wooden paneling lining the lower half of an interior wall.",
+    "source": "Merriam-Webster, “wainscoting”, https://www.merriam-webster.com/dictionary/wainscoting",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-002",
+    "anchor": "Clodion",
+    "layer": "history",
+    "note": "French Rococo sculptor Claude Michel, known as Clodion (1738–1814), renowned for small, lively terracotta sculptures of nymphs and satyrs.",
+    "source": "Wikipedia, “Clodion”, https://en.wikipedia.org/wiki/Clodion",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-003",
+    "anchor": "Les Cent Nouvelles",
+    "layer": "history",
+    "note": "Cent Nouvelles nouvelles (c. 1462), Burgundian collection of witty tales, here in a sixteenth-century royal binding powdered with gilt daisies (marguerites) made for Marguerite de Valois by Clovis Eve.",
+    "source": "Wikipedia, “Marguerite de Valois”, https://en.wikipedia.org/wiki/Marguerite_de_Valois",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-004",
+    "anchor": "Manon Lescaut",
+    "layer": "allusion",
+    "note": "Abbé Prévost’s 1731 French tragic novel telling how young chevalier Des Grieux loses honor and fortune through obsession with the courtesan Manon.",
+    "source": "Wikipedia, “Manon Lescaut”, https://en.wikipedia.org/wiki/Manon_Lescaut",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-005",
+    "anchor": "Louis Quatorze",
+    "layer": "history",
+    "note": "Grand baroque French decorative style of the long reign of King Louis XIV (1643–1715), marked by gilded scrollwork.",
+    "source": "Wikipedia, “Louis XIV style”, https://en.wikipedia.org/wiki/Louis_XIV_style",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-006",
+    "anchor": "at Lohengrin",
+    "layer": "allusion",
+    "note": "Richard Wagner’s 1850 Romantic opera telling of the swan knight Lohengrin, whose lush loud orchestration society guests could talk over.",
+    "source": "Wikipedia, “Lohengrin (opera)”, https://en.wikipedia.org/wiki/Lohengrin_(opera)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-007",
+    "anchor": "Wardour Street",
+    "layer": "place",
+    "note": "Street in London’s Soho known throughout the nineteenth century for curiosity shops selling antique brocades, armor, and carved furniture.",
+    "source": "Wikipedia, “Wardour Street”, https://en.wikipedia.org/wiki/Wardour_Street",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-008",
+    "anchor": "frangipanni",
+    "layer": "vocab",
+    "note": "Frangipanni: sweet tropical floral perfume originally blended in honor of the Italian Frangipani noble family.",
+    "source": "Wiktionary, “frangipani”, https://en.wiktionary.org/wiki/frangipani",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-009",
+    "anchor": "début",
+    "layer": "vocab",
+    "note": "Début: a person’s first public appearance in society or on stage.",
+    "source": "Merriam-Webster, “debut”, https://www.merriam-webster.com/dictionary/debut",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-010",
+    "anchor": "abstruse",
+    "layer": "vocab",
+    "note": "Abstruse: hard to understand; tangled in subtle theory.",
+    "source": "Merriam-Webster, “abstruse”, https://www.merriam-webster.com/dictionary/abstruse",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-011",
+    "anchor": "Rouge and esprit",
+    "layer": "vocab",
+    "note": "French terms for red cheek makeup (rouge) and sparkling intellectual wit (esprit).",
+    "source": "Wiktionary, “esprit”, https://en.wiktionary.org/wiki/esprit",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-012",
+    "anchor": "whole guinea",
+    "layer": "history",
+    "note": "A British gold unit worth twenty-one shillings (£1 1s), long used for gentlemen’s luxury purchases, tailoring, and theatre boxes.",
+    "source": "Wikipedia, “Guinea (coin)”, https://en.wikipedia.org/wiki/Guinea_(coin)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-013",
+    "anchor": "grande passion",
+    "layer": "vocab",
+    "note": "Grande passion: French expression for an intense, sweeping, all-consuming love affair.",
+    "source": "Wiktionary, “grande passion”, https://en.wiktionary.org/wiki/grande_passion",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-014",
+    "anchor": "dress-circle",
+    "layer": "history",
+    "note": "The lowest curved balcony seating above ground-floor stalls in a nineteenth-century theatre, where evening dress was expected.",
+    "source": "Wikipedia, “Parts of a theatre”, https://en.wikipedia.org/wiki/Parts_of_a_theatre",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-015",
+    "anchor": "les grandpères ont toujours tort",
+    "layer": "vocab",
+    "note": "French saying meaning “grandfathers are always wrong”—mocking uncritical respect for older generations.",
+    "source": "Wiktionary, “tort”, https://en.wiktionary.org/wiki/tort",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-016",
+    "anchor": "hautboy",
+    "layer": "vocab",
+    "note": "Hautboy: older English name for the double-reed woodwind instrument now called the oboe.",
+    "source": "Wiktionary, “hautboy”, https://en.wiktionary.org/wiki/hautboy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-017",
+    "anchor": "playing Rosalind.",
+    "layer": "allusion",
+    "note": "The witty cross-dressing heroine of Shakespeare’s pastoral comedy As You Like It, who hides disguised as a young shepherd in the Forest of Arden.",
+    "source": "Wikipedia, “Rosalind (As You Like It)”, https://en.wikipedia.org/wiki/Rosalind_(As_You_Like_It)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-018",
+    "anchor": "hose and doublet",
+    "layer": "history",
+    "note": "Close-fitting tights (hose) paired with a fitted, padded short jacket (doublet), standard Renaissance men’s attire on stage.",
+    "source": "Wikipedia, “Doublet (clothing)”, https://en.wikipedia.org/wiki/Doublet_(clothing)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-019",
+    "anchor": "given him rue",
+    "layer": "allusion",
+    "note": "Alludes to mad Ophelia handing bitter herbs—rue, fennel, and columbines—to King Claudius in Shakespeare’s Hamlet (Act IV, Scene 5).",
+    "source": "Wikipedia, “Ophelia”, https://en.wikipedia.org/wiki/Ophelia",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-020",
+    "anchor": "Verona",
+    "layer": "place",
+    "note": "Northern Italian city where Shakespeare’s Romeo and Juliet takes place, ending in the Capulet vault.",
+    "source": "Wikipedia, “Verona”, https://en.wikipedia.org/wiki/Verona",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-021",
+    "anchor": "greenroom",
+    "layer": "history",
+    "note": "Traditional backstage lounge in British theatres where performers wait between stage entrances and meet visitors.",
+    "source": "Wikipedia, “Green room”, https://en.wikipedia.org/wiki/Green_room",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-022",
+    "anchor": "West End",
+    "layer": "place",
+    "note": "London’s fashionable western district encompassing major theatres around Piccadilly and Leicester Square, clubs, and wealthy Mayfair homes.",
+    "source": "Wikipedia, “West End of London”, https://en.wikipedia.org/wiki/West_End_of_London",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-023",
+    "anchor": "Philistine",
+    "layer": "vocab",
+    "note": "Philistine: a smugly materialistic person indifferent or hostile to art and ideas.",
+    "source": "Merriam-Webster, “Philistine”, https://www.merriam-webster.com/dictionary/Philistine",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-024",
+    "anchor": "Giordano Bruno",
+    "layer": "history",
+    "note": "Italian philosopher and Dominican friar (1548–1600) burned at the stake in Rome for heresy; he envisioned a living cosmos unified by a World Soul.",
+    "source": "Wikipedia, “Giordano Bruno”, https://en.wikipedia.org/wiki/Giordano_Bruno",
+    "status": "draft",
+    "checker": null
+  }
+]

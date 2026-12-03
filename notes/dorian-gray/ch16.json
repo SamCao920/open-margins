@@ -1,0 +1,164 @@
+[
+  {
+    "id": "ch16-001",
+    "anchor": "Parma violets",
+    "layer": "vocab",
+    "note": "Parma violets: double-petaled sweet-scented purple violets prized for Victorian gentlemen’s lapel buttonholes.",
+    "source": "Wikipedia, “Parma violet”, https://en.wikipedia.org/wiki/Parma_violet",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-002",
+    "anchor": "mausoleum",
+    "layer": "vocab",
+    "note": "Mausoleum: a grand, freestanding architectural tomb built above ground.",
+    "source": "Merriam-Webster, “mausoleum”, https://www.merriam-webster.com/dictionary/mausoleum",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-003",
+    "anchor": "Homburg",
+    "layer": "place",
+    "note": "Bad Homburg vor der Höhe, fashionable German spa town near Frankfurt frequented by British royalty and aristocracy.",
+    "source": "Wikipedia, “Bad Homburg vor der Höhe”, https://en.wikipedia.org/wiki/Bad_Homburg_vor_der_H%C3%B6he",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-004",
+    "anchor": "ormolu",
+    "layer": "vocab",
+    "note": "Ormolu: finely gilded bronze ornament applied to French clocks and luxury furniture.",
+    "source": "Merriam-Webster, “ormolu”, https://www.merriam-webster.com/dictionary/ormolu",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-005",
+    "anchor": "chaud-froid",
+    "layer": "vocab",
+    "note": "Chaud-froid: French dish cooked hot, chilled cold, and coated in glossy jellied sauce.",
+    "source": "Wiktionary, “chaud-froid”, https://en.wiktionary.org/wiki/chaud-froid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-006",
+    "anchor": "how décolletée",
+    "layer": "vocab",
+    "note": "Décolletée: cut low across the neck and shoulders in women’s evening fashion.",
+    "source": "Merriam-Webster, “decollete”, https://www.merriam-webster.com/dictionary/decollete",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-007",
+    "anchor": "édition de luxe",
+    "layer": "vocab",
+    "note": "Édition de luxe: a lavishly printed and expensively bound collector’s edition of a book.",
+    "source": "Wiktionary, “luxe”, https://en.wiktionary.org/wiki/luxe",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-008",
+    "anchor": "Marguerite de Navarre",
+    "layer": "allusion",
+    "note": "Wilde echoes the romantic legend popularized by Dumas’s La Reine Margot that Marguerite de Valois (first wife of Henry of Navarre) kept embalmed relics of dead lovers.",
+    "source": "Wikipedia, “Marguerite de Valois”, https://en.wikipedia.org/wiki/Marguerite_de_Valois",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-009",
+    "anchor": "trop de zêle",
+    "layer": "vocab",
+    "note": "French phrase meaning “excess of zeal” (famously warned against by diplomat Talleyrand).",
+    "source": "Wiktionary, “zèle”, https://en.wiktionary.org/wiki/z%C3%A8le",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-010",
+    "anchor": "Trop d’audace",
+    "layer": "vocab",
+    "note": "Trop d’audace: French expression meaning “too much boldness” or “sheer audacity.”",
+    "source": "Wiktionary, “audace”, https://en.wiktionary.org/wiki/audace",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-011",
+    "anchor": "Fin de siêcle",
+    "layer": "history",
+    "note": "French phrase (“end of the century”) denoting 1890s weary sophistication, decadence, and artistic world-weariness; Lady Narborough replies “end of the world.”",
+    "source": "Wikipedia, “Fin de siècle”, https://en.wikipedia.org/wiki/Fin_de_si%C3%A8cle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-012",
+    "anchor": "Debrett",
+    "layer": "history",
+    "note": "Debrett’s Peerage and Baronetage, authoritative British reference directory listing hereditary noble families, titles, and marriages since 1769.",
+    "source": "Wikipedia, “Debrett’s”, https://en.wikipedia.org/wiki/Debrett%27s",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-013",
+    "anchor": "Morning Post",
+    "layer": "history",
+    "note": "Conservative London daily newspaper (1772–1937) especially famed for society engagements, weddings, and fashionable court gossip.",
+    "source": "Wikipedia, “The Morning Post”, https://en.wikipedia.org/wiki/The_Morning_Post",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-014",
+    "anchor": "doctrinaire",
+    "layer": "vocab",
+    "note": "Doctrinaire: rigidly committed to abstract theory at the expense of common practicality.",
+    "source": "Merriam-Webster, “doctrinaire”, https://www.merriam-webster.com/dictionary/doctrinaire",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-015",
+    "anchor": "Monte Carlo",
+    "layer": "place",
+    "note": "Wealthy casino and coastal resort quarter of tiny Monaco overlooking the Mediterranean Sea along the French Riviera.",
+    "source": "Wikipedia, “Monte Carlo”, https://en.wikipedia.org/wiki/Monte_Carlo",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-016",
+    "anchor": "Algerian pastilles",
+    "layer": "vocab",
+    "note": "Pastilles: small cone-shaped aromatic incense pellets burned to perfume stale rooms.",
+    "source": "Merriam-Webster, “pastille”, https://www.merriam-webster.com/dictionary/pastille",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-017",
+    "anchor": "gold-dust lacquer",
+    "layer": "history",
+    "note": "Japanese maki-e (“sprinkled picture”) lacquerware coated with fine metallic gold dust dusted onto wet urushi lacquer.",
+    "source": "Wikipedia, “Maki-e”, https://en.wikipedia.org/wiki/Maki-e",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-018",
+    "anchor": "sovereign",
+    "layer": "history",
+    "note": "British twenty-shilling (£1) solid gold coin, substantial tipping money for a single cab ride across London.",
+    "source": "Wikipedia, “Sovereign (British coin)”, https://en.wikipedia.org/wiki/Sovereign_(British_coin)",
+    "status": "draft",
+    "checker": null
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ch13-001",
+    "anchor": "grey ulster",
+    "layer": "vocab",
+    "note": "Ulster: a long, loose-fitting rough overcoat with a belt or half-belt, named after Ulster, Ireland.",
+    "source": "Wiktionary, “ulster”, https://en.wiktionary.org/wiki/ulster",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch13-002",
+    "anchor": "Gladstone bag",
+    "layer": "history",
+    "note": "Rigid leather travel suitcase hinged along the bottom to open flat into two compartments, named in honor of Prime Minister William Gladstone.",
+    "source": "Wikipedia, “Gladstone bag”, https://en.wikipedia.org/wiki/Gladstone_bag",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch13-003",
+    "anchor": "marqueterie",
+    "layer": "vocab",
+    "note": "Marqueterie: decorative woodwork inlaying contrasting veneers, ivory, or tortoiseshell patterns onto furniture.",
+    "source": "Merriam-Webster, “marquetry”, https://www.merriam-webster.com/dictionary/marquetry",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch13-004",
+    "anchor": "Anglomanie",
+    "layer": "vocab",
+    "note": "Anglomanie: French term for enthusiastic admiration and imitation of English fashions and habits.",
+    "source": "Wiktionary, “anglomanie”, https://en.wiktionary.org/wiki/anglomanie",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch13-005",
+    "anchor": "take hock-and-seltzer",
+    "layer": "history",
+    "note": "Crisp Victorian tall drink mixing dry German Rhine white wine (“hock”) with fizzy Selters mineral water (“seltzer”).",
+    "source": "Wikipedia, “Hock (wine)”, https://en.wikipedia.org/wiki/Hock_(wine)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch13-006",
+    "anchor": "Dudley",
+    "layer": "place",
+    "note": "The Dudley Gallery inside Piccadilly’s Egyptian Hall, London, famed in the late nineteenth century for watercolor and independent art shows.",
+    "source": "Wikipedia, “Egyptian Hall”, https://en.wikipedia.org/wiki/Egyptian_Hall",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch13-007",
+    "anchor": "Guards",
+    "layer": "history",
+    "note": "The Household Division’s elite British cavalry and Foot Guards regiments, whose officers largely came from aristocratic families.",
+    "source": "Wikipedia, “Guards Division”, https://en.wikipedia.org/wiki/Guards_Division",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch13-008",
+    "anchor": "his keeper",
+    "layer": "allusion",
+    "note": "Echoes Cain’s defiant reply to God in Genesis 4:9 after murdering Abel: “Am I my brother’s keeper?”",
+    "source": "Wikipedia, “Cain and Abel”, https://en.wikipedia.org/wiki/Cain_and_Abel",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch13-009",
+    "anchor": "Mentone",
+    "layer": "place",
+    "note": "Menton, mild sunny resort town on the French Riviera near the Italian border, frequented by wealthy Victorians seeking winter cures.",
+    "source": "Wikipedia, “Menton”, https://en.wikipedia.org/wiki/Menton",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch13-010",
+    "anchor": "tithe",
+    "layer": "vocab",
+    "note": "Tithe: literally one-tenth; here meaning even the smallest fraction.",
+    "source": "Merriam-Webster, “tithe”, https://www.merriam-webster.com/dictionary/tithe",
+    "status": "draft",
+    "checker": null
+  }
+]

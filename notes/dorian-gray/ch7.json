@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch7-001",
+    "anchor": "the Bristol",
+    "layer": "place",
+    "note": "The Bristol Hotel and Restaurant in Burlington Gardens, Mayfair, a fashionable nineteenth-century London dining venue near Piccadilly.",
+    "source": "Wikipedia, “Burlington Gardens”, https://en.wikipedia.org/wiki/Burlington_Gardens",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-002",
+    "anchor": "whitewashing",
+    "layer": "vocab",
+    "note": "Whitewashing: covering over ugly moral faults under a respectable appearance (with a painter’s pun).",
+    "source": "Merriam-Webster, “whitewash”, https://www.merriam-webster.com/dictionary/whitewash",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-003",
+    "anchor": "vermouth",
+    "layer": "vocab",
+    "note": "Vermouth: dry or sweet fortified wine infused with wormwood and aromatic herbs.",
+    "source": "Merriam-Webster, “vermouth”, https://www.merriam-webster.com/dictionary/vermouth",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-004",
+    "anchor": "Messalina",
+    "layer": "history",
+    "note": "Valeria Messalina (c. 17–48 CE), third wife of Roman Emperor Claudius, notorious in Roman histories for promiscuity, political intrigue, and a sham bigamous marriage.",
+    "source": "Wikipedia, “Messalina”, https://en.wikipedia.org/wiki/Messalina",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-005",
+    "anchor": "Rupert Street",
+    "layer": "place",
+    "note": "Short central London street in Soho linking Shaftesbury Avenue and Coventry Street, long noted for small continental cafés and restaurants.",
+    "source": "Wikipedia, “Soho”, https://en.wikipedia.org/wiki/Soho",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-006",
+    "anchor": "Orlando",
+    "layer": "allusion",
+    "note": "The ardent young gentleman in love with disguised Rosalind in Shakespeare’s comedy As You Like It.",
+    "source": "Wikipedia, “As You Like It”, https://en.wikipedia.org/wiki/As_You_Like_It",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-007",
+    "anchor": "Tanagra figurine",
+    "layer": "history",
+    "note": "Graceful Greek Hellenistic painted terracotta figurines excavated at Tanagra in Boeotia in the 1870s and avidly collected by Victorian aesthetes.",
+    "source": "Wikipedia, “Tanagra figurine”, https://en.wikipedia.org/wiki/Tanagra_figurine",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-008",
+    "anchor": "white narcissus",
+    "layer": "vocab",
+    "note": "Narcissus: fragrant spring-blooming flower related to daffodils, namesake of the Greek myth.",
+    "source": "Merriam-Webster, “narcissus”, https://www.merriam-webster.com/dictionary/narcissus",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-009",
+    "anchor": "individualism",
+    "layer": "vocab",
+    "note": "Individualism: moral or social outlook placing personal self-expression above group conformity.",
+    "source": "Merriam-Webster, “individualism”, https://www.merriam-webster.com/dictionary/individualism",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-010",
+    "anchor": "Puritan",
+    "layer": "vocab",
+    "note": "Puritan: someone strictly moralistic and hostile toward sensory pleasure.",
+    "source": "Merriam-Webster, “puritan”, https://www.merriam-webster.com/dictionary/puritan",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-011",
+    "anchor": "fine-champagne",
+    "layer": "vocab",
+    "note": "Fine champagne: top-grade French cognac distilled exclusively from grapes of the Grande and Petite Champagne districts.",
+    "source": "Wiktionary, “fine champagne”, https://en.wiktionary.org/wiki/fine_champagne",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-012",
+    "anchor": "in the brougham.",
+    "layer": "history",
+    "note": "A sleek enclosed four-wheeled one-horse carriage seating two, invented for Lord Brougham in 1838 for smart London evening travel.",
+    "source": "Wikipedia, “Brougham (carriage)”, https://en.wikipedia.org/wiki/Brougham_(carriage)",
+    "status": "draft",
+    "checker": null
+  }
+]

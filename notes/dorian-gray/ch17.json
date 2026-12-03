@@ -1,0 +1,65 @@
+[
+  {
+    "id": "ch17-001",
+    "anchor": "up the trap",
+    "layer": "vocab",
+    "note": "Trap: small hinged roof door inside a hansom cab used to address the driver perched behind.",
+    "source": "Wiktionary, “hansom cab”, https://en.wiktionary.org/wiki/hansom_cab",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-002",
+    "anchor": "kilns",
+    "layer": "vocab",
+    "note": "Kilns: tall brick ovens used near East London clay fields to fire building bricks.",
+    "source": "Merriam-Webster, “kiln”, https://www.merriam-webster.com/dictionary/kiln",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-003",
+    "anchor": "direction of the quay",
+    "layer": "vocab",
+    "note": "Quay: stone or timber wharf alongside dockland water where ships load cargo.",
+    "source": "Merriam-Webster, “quay”, https://www.merriam-webster.com/dictionary/quay",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-004",
+    "anchor": "merchantman",
+    "layer": "vocab",
+    "note": "Merchantman: a commercial cargo-carrying sailing or steam vessel.",
+    "source": "Merriam-Webster, “merchantman”, https://www.merriam-webster.com/dictionary/merchantman",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-005",
+    "anchor": "mackintosh",
+    "layer": "history",
+    "note": "A waterproof rubberized cloth raincoat patented by Scottish chemist Charles Macintosh in Britain in 1823.",
+    "source": "Wikipedia, “Mackintosh”, https://en.wikipedia.org/wiki/Mackintosh",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-006",
+    "anchor": "Malays",
+    "layer": "history",
+    "note": "Southeast Asian sailors arriving in London’s East End docks on British merchant ships, often frequenting Limehouse and Shadwell opium houses.",
+    "source": "Wikipedia, “British Malays”, https://en.wikipedia.org/wiki/Lascars",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-007",
+    "anchor": "Malay crease",
+    "layer": "history",
+    "note": "A kris (anglicized in Britain as “crease”), an asymmetrical wavy-bladed Southeast Asian dagger or ceremonial short sword.",
+    "source": "Wikipedia, “Kris”, https://en.wikipedia.org/wiki/Kris",
+    "status": "draft",
+    "checker": null
+  }
+]

@@ -1,0 +1,209 @@
+[
+  {
+    "id": "ch4-001",
+    "anchor": "the Albany",
+    "layer": "place",
+    "note": "Prestigious bachelor apartments on Piccadilly in central London, converted in 1802 from Melbourne House and famous for wealthy literary and political tenants.",
+    "source": "Wikipedia, “Albany, London”, https://en.wikipedia.org/wiki/Albany,_London",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-002",
+    "anchor": "Isabella",
+    "layer": "history",
+    "note": "Queen Isabella II of Spain (r. 1833–1868), deposed in a revolution led by Spanish general Juan Prim—dating Lord Fermor’s father’s Madrid posting to the 1830s–1840s.",
+    "source": "Wikipedia, “Isabella II of Spain”, https://en.wikipedia.org/wiki/Isabella_II_of_Spain",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-003",
+    "anchor": "collieries",
+    "layer": "vocab",
+    "note": "Collieries: coal mines together with their surrounding shafts and pit equipment.",
+    "source": "Merriam-Webster, “colliery”, https://www.merriam-webster.com/dictionary/colliery",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-004",
+    "anchor": "Radicals",
+    "layer": "history",
+    "note": "Progressive wing of nineteenth-century British politics advocating broader voting rights, disestablishment, and democratic reforms stronger than moderate Whiggery.",
+    "source": "Wikipedia, “Radicalism (historical)”, https://en.wikipedia.org/wiki/Radicalism_(historical)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-005",
+    "anchor": "cheroot",
+    "layer": "vocab",
+    "note": "Cheroot: a slim, open-ended cigar cut square at both ends.",
+    "source": "Merriam-Webster, “cheroot”, https://www.merriam-webster.com/dictionary/cheroot",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-006",
+    "anchor": "English Blue Book",
+    "layer": "history",
+    "note": "Official British Parliamentary reports, diplomatic correspondence, and statistics issued bound in distinctive dark-blue paper wrappers.",
+    "source": "Wikipedia, “Blue book”, https://en.wikipedia.org/wiki/Blue_book",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-007",
+    "anchor": "subaltern",
+    "layer": "vocab",
+    "note": "Subaltern: a junior commissioned British army officer ranked below captain.",
+    "source": "Merriam-Webster, “subaltern”, https://www.merriam-webster.com/dictionary/subaltern",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-008",
+    "anchor": "at Spa",
+    "layer": "place",
+    "note": "Thermal mineral-spring resort town in eastern Belgium, famed since the eighteenth century across Europe for aristocratic gambling and duels.",
+    "source": "Wikipedia, “Spa, Belgium”, https://en.wikipedia.org/wiki/Spa,_Belgium",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-009",
+    "anchor": "spitted",
+    "layer": "vocab",
+    "note": "Spitted: ran a sword or rapier straight through someone like meat on a spit.",
+    "source": "Merriam-Webster, “spit”, https://www.merriam-webster.com/dictionary/spit",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-010",
+    "anchor": "jarvies",
+    "layer": "vocab",
+    "note": "Jarvies: old British slang for hackney-carriage and cab drivers.",
+    "source": "Wiktionary, “jarvey”, https://en.wiktionary.org/wiki/jarvey",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-011",
+    "anchor": "steeplechase",
+    "layer": "vocab",
+    "note": "Steeplechase: a fast horse race over ditches and fences; figuratively, a reckless dash.",
+    "source": "Merriam-Webster, “steeplechase”, https://www.merriam-webster.com/dictionary/steeplechase",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-012",
+    "anchor": "protégé",
+    "layer": "vocab",
+    "note": "Protégé: a promising younger person guided, promoted, and championed by a patron.",
+    "source": "Merriam-Webster, “protege”, https://www.merriam-webster.com/dictionary/protege",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-013",
+    "anchor": "Berkeley Square",
+    "layer": "place",
+    "note": "Grand tree-lined landscaped square in the heart of London’s Mayfair, surrounded by tall Georgian and Victorian aristocratic townhouses.",
+    "source": "Wikipedia, “Berkeley Square”, https://en.wikipedia.org/wiki/Berkeley_Square",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-014",
+    "anchor": "Dryadlike",
+    "layer": "allusion",
+    "note": "Resembling a dryad—in Greek myth, a tree nymph whose spirit inhabited and lived inside forest oaks and groves.",
+    "source": "Wikipedia, “Dryad”, https://en.wikipedia.org/wiki/Dryad",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-015",
+    "anchor": "Buonarotti",
+    "layer": "allusion",
+    "note": "Italian Renaissance master Michelangelo Buonarroti (1475–1564), celebrated both for marble sculptures like David and for passionate Neoplatonic love sonnets.",
+    "source": "Wikipedia, “Michelangelo”, https://en.wikipedia.org/wiki/Michelangelo",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-016",
+    "anchor": "House of Commons",
+    "layer": "history",
+    "note": "The elected lower legislative chamber of the British Parliament meeting inside the Palace of Westminster.",
+    "source": "Wikipedia, “House of Commons of the United Kingdom”, https://en.wikipedia.org/wiki/House_of_Commons_of_the_United_Kingdom",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-017",
+    "anchor": "dry-goods store",
+    "layer": "history",
+    "note": "Nineteenth-century North American shop selling textiles, ready-to-wear garments, and notions—which Wilde puns on with British dry books.",
+    "source": "Wikipedia, “Dry goods”, https://en.wikipedia.org/wiki/Dry_goods",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-018",
+    "anchor": "verities",
+    "layer": "vocab",
+    "note": "Verities: enduring truths or fundamental principles.",
+    "source": "Merriam-Webster, “verity”, https://www.merriam-webster.com/dictionary/verity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-019",
+    "anchor": "Bacchante",
+    "layer": "allusion",
+    "note": "Female follower of Bacchus (Dionysus), Roman/Greek god of wine, wearing ivy crowns in ecstatic revels.",
+    "source": "Wikipedia, “Maenad”, https://en.wikipedia.org/wiki/Maenad",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-020",
+    "anchor": "Silenus",
+    "layer": "allusion",
+    "note": "Plump, jolly, chronically intoxicated old satyr and tutor of the wine god Dionysus in Greek myth.",
+    "source": "Wikipedia, “Silenus”, https://en.wikipedia.org/wiki/Silenus",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-021",
+    "anchor": "wise Omar",
+    "layer": "allusion",
+    "note": "Persian poet-astronomer Omar Khayyám (1048–1131), celebrated in Victorian England via Edward FitzGerald’s Rubáiyát for praising wine over dreary piety.",
+    "source": "Wikipedia, “Omar Khayyam”, https://en.wikipedia.org/wiki/Omar_Khayyam",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-022",
+    "anchor": "Willis’s Rooms",
+    "layer": "place",
+    "note": "Fashionable St. James’s assembly and concert hall on King Street (formerly Almack’s), hosting lectures and charity meetings until 1890.",
+    "source": "Wikipedia, “Almack’s”, https://en.wikipedia.org/wiki/Almack%27s",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-023",
+    "anchor": "Athenaeum",
+    "layer": "history",
+    "note": "The Athenaeum Club in Pall Mall, London (founded 1824), exclusive retreat for leading writers, bishops, judges, and scientists—here joked about as forty sleeping Academy chairs.",
+    "source": "Wikipedia, “Athenaeum Club, London”, https://en.wikipedia.org/wiki/Athenaeum_Club,_London",
+    "status": "draft",
+    "checker": null
+  }
+]

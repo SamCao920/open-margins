@@ -1,0 +1,209 @@
+[
+  {
+    "id": "ch2-001",
+    "anchor": "divan of Persian",
+    "layer": "vocab",
+    "note": "Divan: a long low couch piled with cushions against a wall.",
+    "source": "Merriam-Webster, “divan”, https://www.merriam-webster.com/dictionary/divan",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-002",
+    "anchor": "laburnum",
+    "layer": "vocab",
+    "note": "Laburnum: a small ornamental tree bearing drooping clusters of bright yellow flowers.",
+    "source": "Merriam-Webster, “laburnum”, https://www.merriam-webster.com/dictionary/laburnum",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-003",
+    "anchor": "tussore-silk",
+    "layer": "vocab",
+    "note": "Tussore-silk: coarse, slightly brownish wild silk woven in India from tussah moth cocoons.",
+    "source": "Wiktionary, “tussore”, https://en.wiktionary.org/wiki/tussore",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-004",
+    "anchor": "bourdon",
+    "layer": "vocab",
+    "note": "Bourdon: a continuous low bass drone, like the lowest pipe of an organ.",
+    "source": "Wiktionary, “bourdon”, https://en.wiktionary.org/wiki/bourdon",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-005",
+    "anchor": "languidly",
+    "layer": "vocab",
+    "note": "Languidly: in a relaxed, listless, unhurried manner showing little energy.",
+    "source": "Merriam-Webster, “languid”, https://www.merriam-webster.com/dictionary/languid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-006",
+    "anchor": "to the Grosvenor.",
+    "layer": "history",
+    "note": "London’s Grosvenor Gallery (1877–1890) on New Bond Street championed Aesthetic Movement painters such as Whistler and Burne-Jones as an avant-garde rival to the Royal Academy.",
+    "source": "Wikipedia, “Grosvenor Gallery”, https://en.wikipedia.org/wiki/Grosvenor_Gallery",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-007",
+    "anchor": "Academy",
+    "layer": "history",
+    "note": "The Royal Academy of Arts, founded in London in 1768, held Britain’s largest, most traditional annual summer art exhibition at Burlington House.",
+    "source": "Wikipedia, “Royal Academy of Arts”, https://en.wikipedia.org/wiki/Royal_Academy_of_Arts",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-008",
+    "anchor": "Adonis",
+    "layer": "allusion",
+    "note": "In Greek myth, Adonis was an exceptionally handsome mortal youth loved by Aphrodite and mourned across the ancient world after his early death.",
+    "source": "Wikipedia, “Adonis”, https://en.wikipedia.org/wiki/Adonis",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-009",
+    "anchor": "Narcissus",
+    "layer": "allusion",
+    "note": "In Greek myth, Narcissus was a beautiful youth who rejected all suitors, fell fatally in love with his own reflection in a pool, and became a flower.",
+    "source": "Wikipedia, “Narcissus (mythology)”, https://en.wikipedia.org/wiki/Narcissus_(mythology)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-010",
+    "anchor": "disquiet",
+    "layer": "vocab",
+    "note": "Disquiet: anxious uneasiness or disturbance of mind.",
+    "source": "Merriam-Webster, “disquiet”, https://www.merriam-webster.com/dictionary/disquiet",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-011",
+    "anchor": "ensconced",
+    "layer": "vocab",
+    "note": "Ensconced: settled comfortably and securely into a sheltered seat.",
+    "source": "Merriam-Webster, “ensconce”, https://www.merriam-webster.com/dictionary/ensconce",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-012",
+    "anchor": "a crush",
+    "layer": "vocab",
+    "note": "Crush: nineteenth-century British slang for a packed, noisy evening social reception.",
+    "source": "Wiktionary, “crush”, https://en.wiktionary.org/wiki/crush",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-013",
+    "anchor": "stars and garters",
+    "layer": "history",
+    "note": "Jeweled star badges and ribboned insignia worn on evening dress by knights of prestigious British chivalric orders like the Order of the Garter.",
+    "source": "Wikipedia, “Order of the Garter”, https://en.wikipedia.org/wiki/Order_of_the_Garter",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-014",
+    "anchor": "lionize",
+    "layer": "vocab",
+    "note": "Lionize: treat someone publicly as an admired celebrity to impress guests.",
+    "source": "Merriam-Webster, “lionize”, https://www.merriam-webster.com/dictionary/lionize",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-015",
+    "anchor": "précis",
+    "layer": "vocab",
+    "note": "Précis: a brisk, condensed summary sketching the key points of a subject.",
+    "source": "Merriam-Webster, “precis”, https://www.merriam-webster.com/dictionary/precis",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-016",
+    "anchor": "truculent",
+    "layer": "vocab",
+    "note": "Truculent: fiercely defiant, aggressive, or ready to pick a fight.",
+    "source": "Merriam-Webster, “truculent”, https://www.merriam-webster.com/dictionary/truculent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-017",
+    "anchor": "salon",
+    "layer": "history",
+    "note": "A conversational gathering of writers, artists, and fashionable wits hosted in a private drawing-room, modeled on seventeenth- and eighteenth-century Paris.",
+    "source": "Wikipedia, “Salon (gathering)”, https://en.wikipedia.org/wiki/Salon_(gathering)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-018",
+    "anchor": "proletariat",
+    "layer": "vocab",
+    "note": "Proletariat: the wage-earning laboring class owning no inherited wealth or capital.",
+    "source": "Merriam-Webster, “proletariat”, https://www.merriam-webster.com/dictionary/proletariat",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-019",
+    "anchor": "Antinous",
+    "layer": "history",
+    "note": "A Bithynian Greek youth favored by Roman Emperor Hadrian; after his drowning in the Nile in 130 CE, Hadrian deified him and filled the empire with his statues.",
+    "source": "Wikipedia, “Antinous”, https://en.wikipedia.org/wiki/Antinous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-020",
+    "anchor": "dream of form in days of thought",
+    "layer": "allusion",
+    "note": "Quotes the closing stanza of English poet Austin Dobson’s 1875 poem “To a Greek Girl,” imagining an idealized classical beauty returning to modern London.",
+    "source": "Wikipedia, “Austin Dobson”, https://en.wikipedia.org/wiki/Austin_Dobson",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-021",
+    "anchor": "Agnew",
+    "layer": "history",
+    "note": "Thomas Agnew & Sons (founded 1817), prominent London art dealers on Old Bond Street handling Old Masters and major Victorian British painters.",
+    "source": "Wikipedia, “Thomas Agnew & Sons”, https://en.wikipedia.org/wiki/Thomas_Agnew_%26_Sons",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-022",
+    "anchor": "bric-à-brac",
+    "layer": "vocab",
+    "note": "Bric-à-brac: small collectible curiosities, ornaments, and miscellaneous antiques.",
+    "source": "Merriam-Webster, “bric-a-brac”, https://www.merriam-webster.com/dictionary/bric-a-brac",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-023",
+    "anchor": "East End",
+    "layer": "place",
+    "note": "London’s poorer industrial, dockland, and tenement districts east of the historic City, often visited by aristocratic Victorian philanthropists.",
+    "source": "Wikipedia, “East End of London”, https://en.wikipedia.org/wiki/East_End_of_London",
+    "status": "draft",
+    "checker": null
+  }
+]
