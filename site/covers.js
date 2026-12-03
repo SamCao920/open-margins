@@ -192,124 +192,124 @@ window.OMCOVERS = (function () {
       halo + C(74, 58, 4.6, '#2eb872') + C(74, 58, 2.4, '#b8ffd6')) };
   })();
 
-  // THE AWAKENING: a full moon rising low over the Gulf, lateen sail and calm waves.
+  // THE AWAKENING: warm Gulf morning through a Creole gallery arch, the caged parrot, and Grand Isle bathhouses.
   (function () {
-    let sh = '';
-    for (let y = 66; y <= 102; y += 6) {
-      const w = 22 - (y - 66) * .42;
-      sh += R(f(50 - w / 2), y, f(w), 1.6, '#d9a45b', ' opacity="' + f(.68 - (y - 66) * .014) + '"');
-    }
-    out['awakening'] = { paper: '#ede3cf', ink: '#17323a', svg: svg('aw',
-      R(0, 0, 100, 112, '#1f4f58') +
-      '<g mask="url(#ma-aw)"><rect width="100" height="66" fill="url(#dt-aw)" style="color:#2e6f7a" opacity=".65"/></g>' +
-      C(50, 42, 24, 'none', ' stroke="#d9a45b" stroke-width=".6" opacity=".32"') +
-      C(50, 42, 16, 'none', ' stroke="#d9a45b" stroke-width=".8" opacity=".5"') +
-      C(50, 42, 10.5, '#d9a45b') +
-      C(50, 42, 8.2, '#f2d9aa', ' opacity=".7"') +
-      P('M16 56 L26 24 L31 54 Z', '#ede3cf') +
-      P('M28 54 L36 33 L39 53 Z', '#d9c8a9', ' opacity=".9"') +
-      P('M12 58 Q26 63 42 57 L38 62 H16 Z', '#10252b') +
-      sea(61, 2.1, 14, 1, '#26616c', '#ede3cf') +
-      sea(70, 2.3, 16, -2, '#1d4d57', '#ede3cf') +
-      sea(80, 2.6, 18, 3, '#173d46', '#ede3cf') +
-      sea(91, 2.9, 20, -1, '#102c33', '#ede3cf') +
-      sh +
-      C(80, 72, 1.8, '#efe4cc') +
-      P('M0 105 C28 96 72 96 100 105 V112 H0 Z', '#0e242a')) };
+    let spindles = '';
+    for (let x = 6; x <= 96; x += 8) spindles += L('M' + x + ' 92 V112', '#13282d', 1.2);
+    out['awakening'] = { paper: '#f3e7cb', ink: '#1f4f58', svg: svg('aw',
+      R(0, 0, 100, 112, '#e3a857') +
+      '<g mask="url(#ma-aw)"><rect width="100" height="68" fill="url(#hx-aw)" style="color:#c96e3b" opacity=".28"/></g>' +
+      C(68, 35, 17, '#e57644', ' opacity=".85"') +
+      C(68, 35, 11.5, '#f4c76c') +
+      R(0, 66, 100, 22, '#1f5e66') +
+      L('M0 66 H100', '#f3e7cb', .9) +
+      P('M80 66 L85 50 L88 66 Z', '#f3e7cb', ' opacity=".9"') +
+      P('M89 66 L93 55 L95 66 Z', '#d9c9a6', ' opacity=".85"') +
+      P('M0 84 Q45 79 100 86 V112 H0 Z', '#e2c996') +
+      P('M0 84 Q45 79 100 86', 'none', ' stroke="#f3e7cb" stroke-width="1.2" opacity=".8"') +
+      P('M56 85 L69 71 L82 85 Z', '#f3e7cb') +
+      R(59, 85, 20, 10, '#c8603c') +
+      R(65, 87, 3.5, 6, '#13282d') + R(71, 87, 3.5, 6, '#13282d') +
+      P('M0 0 H45 V112 H37 V32 a15 15 0 0 0 -30 0 V112 H0 Z', '#1a383f') +
+      L('M22 17 V34', '#d9a45b', 1.1) +
+      C(22, 48, 10, '#f3e7cb', ' opacity=".18"') +
+      P('M12 60 V43 a10 10 0 0 1 20 0 V60 Z', 'none', ' stroke="#d9a45b" stroke-width="1.2"') +
+      L('M17 34 V60 M22 33 V60 M27 34 V60 M12 49 H32', '#d9a45b', .65, ' opacity=".75"') +
+      R(10, 59, 24, 3.5, '#d9a45b', ' rx="1"') +
+      P('M18 54 C18 46 23.5 44 26.5 48 C25.5 53.5 22 57 18 59 Z', '#4ea854') +
+      P('M19.5 53 C21 49 23.5 49 24 52 C22.5 55 20.5 56 19.5 53 Z', '#38853e') +
+      C(24.2, 47.2, 1.9, '#f2c14e') +
+      C(24.9, 46.9, .65, '#13282d') +
+      P('M26.2 46.8 L29.4 47.8 L26.2 49 Z', '#c8603c') +
+      R(0, 91, 100, 2.5, '#13282d') + R(0, 109, 100, 3, '#13282d') + spindles) };
   })();
 
-  // DR. JEKYLL AND MR. HYDE: a London gas lamp in Soho fog, the blistered door, and a double shadow.
+  // DR. JEKYLL AND MR. HYDE: a smoking elixir phial, wax-sealed document, key, and Hyde’s looming shadow.
   (function () {
-    let halo = '';
-    for (let i = 0; i < 6; i++) halo += C(30, 32, 6 + i * 5.2, 'none', ' stroke="#f2ba49" stroke-width="' + f(.9 - i * .1) + '" opacity="' + f(.78 - i * .11) + '"');
-    let cobbles = '';
-    for (let r = 0; r < 5; r++) {
-      const y = 78 + r * 6.5;
-      const off = r % 2 ? 5 : 0;
-      for (let x = -4; x < 104; x += 12) cobbles += R(f(x + off), f(y), 10, 4.5, r % 2 ? '#291116' : '#230e13', ' rx="1"');
-    }
-    let fog = '';
-    for (let y = 52; y <= 72; y += 5) {
-      fog += P('M-4 ' + y + ' Q25 ' + (y - 3) + ' 50 ' + y + ' T104 ' + y, 'none', ' stroke="#d8c3a5" stroke-width="1.2" opacity="' + f(.18 + (y - 52) * .008) + '"');
-    }
     out['jekyll-hyde'] = { paper: '#efe3c3', ink: '#3a141c', svg: svg('jh',
-      R(0, 0, 100, 112, '#34151c') +
-      '<g mask="url(#ma-jh)"><rect width="100" height="76" fill="url(#dt-jh)" style="color:#5c2531" opacity=".7"/></g>' +
-      P('M0 76 V34 H16 V24 L26 20 L36 24 V38 H50 V28 H96 V76 Z', '#1b0b0f') +
-      P('M52 76 V34 H96 V76 Z', '#261015') +
-      P('M62 76 V50 a12 12 0 0 1 24 0 V76 Z', '#efe3c3') +
-      P('M64.5 76 V51 a9.5 9.5 0 0 1 19 0 V76 Z', '#14080b') +
-      L('M74 41.5 V76 M64.5 57 H83.5 M64.5 66 H83.5', '#2a1217', .7) +
-      R(59, 75, 30, 3, '#c8b490') +
-      fog +
-      R(0, 76, 100, 36, '#1a0a0e') + cobbles +
-      P('M45 82 L66 112 H44 Z', '#0e0507', ' opacity=".78"') +
-      P('M45 82 L84 112 H66 Z', '#0e0507', ' opacity=".5"') +
-      C(45, 67, 3.1, '#0e0507') + P('M41 71 C42 69 48 69 49 71 L51 82 H39 Z', '#0e0507') +
-      L('M30 78 V36', '#110709', 2.2) + L('M25 38 H35', '#110709', 1.4) +
-      halo +
-      P('M26 36 L25 29 H35 L34 36 Z', '#f6c453') +
-      P('M24 29 L30 24 L36 29 Z', '#110709') +
-      C(30, 32.5, 2.4, '#fff1bd') +
-      R(27, 84, 6, 1.5, '#f2ba49', ' opacity=".55"') + R(25, 92, 10, 1.5, '#f2ba49', ' opacity=".4"') + R(23, 100, 14, 1.5, '#f2ba49', ' opacity=".28"')) };
+      R(0, 0, 100, 112, '#3d1720') +
+      R(6, 7, 38, 54, '#301017', ' stroke="#5c2633" stroke-width=".9"') +
+      R(52, 7, 42, 54, '#301017', ' stroke="#5c2633" stroke-width=".9"') +
+      R(0, 64, 100, 18, '#280d13') +
+      L('M0 64 H100', '#5c2633', .9) +
+      '<g mask="url(#mb-jh)"><rect width="100" height="82" fill="url(#hx-jh)" style="color:#160609" opacity=".68"/></g>' +
+      P('M46 82 L53 48 C52 38 60 32 66 34 C64 28 67 21 73 22 C79 23 80 29 78 35 C85 40 90 50 88 64 L93 82 Z', '#130508', ' opacity=".86"') +
+      L('M88 82 L95 48', '#130508', 2.1) +
+      R(0, 82, 100, 20, '#5a3122') + R(0, 102, 100, 10, '#240b10') +
+      L('M0 82 H100 M0 102 H100', '#c9a66b', 1) +
+      '<ellipse cx="32" cy="88" rx="10" ry="2" fill="#240b10" opacity=".55"/>' +
+      P('M32 54 C25 44 39 36 29 24 C22 15 32 9 26 2', 'none', ' stroke="#efe3c3" stroke-width="2.4" opacity=".68" stroke-linecap="round"') +
+      P('M32 54 C38 45 27 37 36 27 C42 20 35 12 40 6', 'none', ' stroke="#78c96e" stroke-width="1.2" opacity=".6" stroke-linecap="round"') +
+      C(32, 76, 11.5, '#efe3c3', ' opacity=".22"') +
+      P('M22 77 Q32 72 42 77 A11 11 0 0 1 22 77 Z', '#6bbd62') +
+      P('M25 78 Q31 74.5 37 77', 'none', ' stroke="#d4ff9e" stroke-width="1.2"') +
+      C(32, 76, 11.5, 'none', ' stroke="#efe3c3" stroke-width="1.3"') +
+      R(28.5, 55, 7, 11, '#efe3c3', ' opacity=".28"') +
+      L('M28.5 55 V66 M35.5 55 V66', '#efe3c3', 1.2) +
+      R(26.5, 53.5, 11, 2.5, '#efe3c3', ' rx=".8"') +
+      P('M50 96 L83 86 L94 96 L61 106 Z', '#efe3c3') +
+      L('M58 96 L76 91 M61 99 L79 94', '#5c2633', .7, ' opacity=".7"') +
+      C(73, 96, 3.4, '#b8292f') +
+      C(14, 95, 4, 'none', ' stroke="#eab54d" stroke-width="1.8"') +
+      L('M18 95 H34 M29 95 V100 M33 95 V99', '#eab54d', 1.5)) };
   })();
 
-  // FREDERICK DOUGLASS: the North Star and Big Dipper above Maryland pines and white sails on the Chesapeake.
+  // FREDERICK DOUGLASS: snapped iron shackle links bursting open beneath a radiant North Star and an open book.
   (function () {
-    let rings = '', shimmer = '';
-    for (let i = 0; i < 4; i++) rings += C(50, 26, 9 + i * 5.5, 'none', ' stroke="#e8be5a" stroke-width="' + f(.75 - i * .12) + '" opacity="' + f(.55 - i * .11) + '"');
-    const dipper = [[14, 48], [21, 52], [25, 45], [32, 43], [38, 39], [42, 33], [36, 34]];
-    let stars = P('M14 48 L21 52 L25 45 L32 43 L38 39 L42 33 L36 34 L38 39', 'none', ' stroke="#f2dca1" stroke-width=".45" opacity=".32"') +
-      L('M42 33 L49 26.8', '#f2ca66', .55, ' stroke-dasharray="1.4 1.6" opacity=".48"');
-    for (const [x, y] of dipper) stars += C(x, y, 1.25, '#f4e3b8') + C(x, y, 2.5, '#e8be5a', ' opacity=".22"');
-    stars += C(74, 18, .9, '#efe3c3', ' opacity=".75"') + C(84, 30, 1.1, '#efe3c3', ' opacity=".85"') + C(18, 22, .9, '#efe3c3', ' opacity=".7"') + C(64, 14, .8, '#efe3c3', ' opacity=".65"');
-    for (let y = 74; y <= 104; y += 6) {
-      const w = 18 - (y - 74) * .35;
-      shimmer += R(f(50 - w / 2), y, f(w), 1.5, '#e8be5a', ' opacity="' + f(.64 - (y - 74) * .014) + '"');
+    let rays = '';
+    for (let i = 0; i < 16; i++) {
+      const a = i * Math.PI / 8, r1 = 5.5, r2 = i % 2 ? 12.5 : 18;
+      rays += L('M' + f(50 + Math.cos(a) * r1) + ' ' + f(24 + Math.sin(a) * r1) + ' L' + f(50 + Math.cos(a) * r2) + ' ' + f(24 + Math.sin(a) * r2), '#f2ca66', i % 2 ? .7 : 1.1, ' opacity=".85"');
     }
-    const pine = (cx, topY, baseW) => P('M' + cx + ' ' + topY + ' L' + (cx - baseW * .45) + ' ' + (topY + 9) + ' H' + (cx - baseW * .2) + ' L' + (cx - baseW * .75) + ' ' + (topY + 18) + ' H' + (cx - baseW * .3) + ' L' + (cx - baseW) + ' 70 H' + (cx + baseW) + ' L' + (cx + baseW * .3) + ' ' + (topY + 18) + ' H' + (cx + baseW * .75) + ' L' + (cx + baseW * .2) + ' ' + (topY + 9) + ' H' + (cx + baseW * .45) + ' Z', '#130f1c');
+    const spark = [[44, 57, 38, 51], [56, 57, 62, 51], [43, 66, 36, 67], [57, 66, 64, 67], [46, 73, 41, 79], [54, 73, 59, 79]];
+    let sparks = '';
+    for (const [x1, y1, x2, y2] of spark) sparks += L('M' + x1 + ' ' + y1 + ' L' + x2 + ' ' + y2, '#fff2c9', 1.1);
     out['frederick-douglass'] = { paper: '#efe3c3', ink: '#221c2e', svg: svg('fd',
-      R(0, 0, 100, 112, '#201a2e') +
-      '<g mask="url(#ma-fd)"><rect width="100" height="70" fill="url(#dt-fd)" style="color:#3d3254" opacity=".68"/></g>' +
-      rings +
-      star(50, 26, 7.6, '#f2ca66') +
-      star(50, 26, 4.2, '#fff2c9') +
-      C(50, 26, 2.0, '#fff7dc') +
-      stars +
-      P('M0 70 V63 Q18 59 36 65 Q52 68 68 63 Q84 58 100 64 V70 Z', '#191424') +
-      pine(8, 43, 8) + pine(20, 48, 7) + pine(90, 45, 8) +
-      P('M71 68 L74 52 L77 68 Z', '#efe3c3', ' opacity=".9"') +
-      P('M78 68 L80 56 L82 68 Z', '#d8cbb0', ' opacity=".82"') +
-      sea(70, 2.1, 14, 0, '#29223b', '#efe3c3') +
-      sea(79, 2.4, 16, 2, '#1f192f', '#efe3c3') +
-      sea(89, 2.6, 18, -2, '#171224', '#efe3c3') +
-      sea(99, 2.8, 20, 1, '#110d1b', '#efe3c3') +
-      shimmer +
-      P('M0 106 C28 98 72 98 100 106 V112 H0 Z', '#0e0b16')) };
+      R(0, 0, 100, 112, '#261f33') +
+      '<g mask="url(#ma-fd)"><rect width="100" height="84" fill="url(#hx-fd)" style="color:#45385c" opacity=".68"/></g>' +
+      rays +
+      star(50, 24, 8.2, '#f2ca66') +
+      star(50, 24, 4.4, '#fff2c9') +
+      C(18, 18, 1.1, '#efe3c3') + C(28, 28, 1, '#efe3c3') + C(82, 16, 1.2, '#efe3c3') + C(74, 34, .9, '#efe3c3') +
+      P('M0 84 Q24 79 50 83 Q76 86 100 81 V112 H0 Z', '#161121') +
+      R(0, 88, 100, 24, '#120d1b') +
+      P('M-2 72 L16 66 L19 74 L-2 80 Z', '#8f99a8') +
+      '<g fill="none" stroke="#b5bfd1" stroke-width="3" stroke-linecap="round">' +
+      '<ellipse cx="22" cy="68" rx="8" ry="4.6" transform="rotate(-14 22 68)"/>' +
+      '<ellipse cx="36" cy="64" rx="7.5" ry="4.4" transform="rotate(-20 36 64)"/>' +
+      '<path d="M40 60 C46 58 47 64 44 67" stroke="#f2ca66" stroke-width="2.6"/>' +
+      '</g>' +
+      P('M102 72 L84 66 L81 74 L102 80 Z', '#8f99a8') +
+      '<g fill="none" stroke="#b5bfd1" stroke-width="3" stroke-linecap="round">' +
+      '<ellipse cx="78" cy="68" rx="8" ry="4.6" transform="rotate(14 78 68)"/>' +
+      '<ellipse cx="64" cy="64" rx="7.5" ry="4.4" transform="rotate(20 64 64)"/>' +
+      '<path d="M60 60 C54 58 53 64 56 67" stroke="#f2ca66" stroke-width="2.6"/>' +
+      '</g>' +
+      sparks +
+      P('M29 92 Q40 87 50 92 Q60 87 71 92 V104 Q60 99 50 104 Q40 99 29 104 Z', '#efe3c3') +
+      L('M50 92 V104 M34 95 H46 M34 98.5 H46 M54 95 H66 M54 98.5 H66', '#221c2e', .9, ' opacity=".75"')) };
   })();
 
-  // FRANKENSTEIN: Alpine aiguilles above a sea of mist, crescent moon, and forked lightning.
+  // FRANKENSTEIN: forked lightning cleaving an ancient oak tree before snow-faced Alpine spires.
   (function () {
-    let halo = '';
-    for (let i = 0; i < 4; i++) halo += C(24, 24, 8 + i * 5, 'none', ' stroke="#efe6cc" stroke-width="' + f(.65 - i * .12) + '" opacity="' + f(.32 - i * .07) + '"');
+    let sky = '';
+    for (let y = 5; y < 74; y += 4) sky += '<path d="M0 ' + y + ' H100" stroke="#426163" stroke-width="' + f(.4 + (y / 74) * .85) + '"/>';
     out['frankenstein'] = { paper: '#ece4d0', ink: '#1a2627', svg: svg('fr',
-      R(0, 0, 100, 112, '#1d2b2d') +
-      '<g mask="url(#ma-fr)"><rect width="100" height="74" fill="url(#dt-fr)" style="color:#365052" opacity=".64"/></g>' +
-      halo +
-      C(24, 24, 5.2, '#efe6cc') +
-      C(26.6, 22.8, 4.6, '#1d2b2d') +
-      P('M73 5 L62 24 L69 25 L56 49 L61 50 L49 69 L65 48 L59 47 L73 23 L66 22 Z', '#f2cf66') +
-      L('M72 7 L64 23 L69.5 24.5 L57.5 48.5', '#fff4cc', .85, ' opacity=".9"') +
-      P('M0 78 L16 54 L27 61 L42 36 L55 56 L66 44 L80 58 L92 48 L100 56 V80 H0 Z', '#131e1f') +
-      P('M42 36 L47 47 L43 56 L55 56 Z', '#c8d3cf', ' opacity=".75"') +
-      P('M66 44 L71 53 L68 62 L80 58 Z', '#ece4d0', ' opacity=".65"') +
-      P('M16 54 L20 63 L27 61 Z', '#91a4a2', ' opacity=".55"') +
-      P('M-4 76 Q18 68 40 75 T80 73 T104 77 V112 H-4 Z', '#8ea19f', ' opacity=".85"') +
-      P('M-4 83 Q22 76 48 82 T92 80 T104 84 V112 H-4 Z', '#d6d2c4', ' opacity=".78"') +
-      P('M-4 91 Q28 84 56 90 T104 88 V112 H-4 Z', '#3e5354') +
-      P('M-4 99 Q26 93 58 98 T104 96 V112 H-4 Z', '#213133') +
-      P('M0 101 L15 80 L25 91 L35 84 L46 112 H0 Z', '#0e1617') +
-      P('M76 112 L89 87 L100 94 V112 Z', '#0e1617')) };
+      R(0, 0, 100, 112, '#243738') + sky +
+      P('M0 14 Q20 5 42 12 Q64 3 84 11 Q93 8 100 12 V0 H0 Z', '#142021') +
+      P('M0 78 L16 50 L25 56 L35 28 L49 54 L61 42 L75 62 L89 48 L100 62 V84 H0 Z', '#192829') +
+      P('M35 28 L39 42 L36 52 L49 54 Z', '#ece4d0', ' opacity=".88"') +
+      P('M16 50 L20 58 L25 56 Z M61 42 L67 54 L75 62 Z M89 48 L94 58 L100 62 Z', '#c4cfcb', ' opacity=".7"') +
+      P('M0 78 Q28 70 54 74 Q78 78 100 71 V90 H0 Z', '#557070', ' opacity=".78"') +
+      P('M0 86 Q45 78 100 88 V112 H0 Z', '#0e1718') +
+      P('M55 92 Q59 76 59 54 L41 34 L59 47 L62 56 L63 92 Z', '#10191a') +
+      P('M67 92 L67.5 56 L70 47 L88 33 L72 54 Q71 75 75 92 Z', '#10191a') +
+      L('M47 40 L33 38 M54 45 L46 31 M78 45 L92 42 M81 40 L89 27', '#10191a', 1.35) +
+      P('M61.5 53 L65 89 L68.5 53 L65 56 Z', '#d9622b') +
+      P('M63 54 L65 81 L67 54 L65 56 Z', '#f5cc58') +
+      P('M41 0 L52 19 L45 21 L61 40 L55 42 L65 59 L63 42 L69 40 L53 20 L59 18 L48 0 Z', '#f2cf66') +
+      L('M43 1 L55 19 L49 21 L64 40 L60 42 L65 57', '#fff6d8', 1.05) +
+      L('M55 24 L72 30 M58 41 L42 48', '#f2cf66', 1.05)) };
   })();
 
   return out;
