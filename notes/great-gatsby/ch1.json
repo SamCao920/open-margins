@@ -1,0 +1,1037 @@
+[
+  {
+    "id": "ch1-001",
+    "anchor": "vulnerable years",
+    "layer": "vocab",
+    "note": "Vulnerable: open to being hurt, shaped, or easily influenced.",
+    "source": "Merriam-Webster, “vulnerable”, https://www.merriam-webster.com/dictionary/vulnerable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-002",
+    "anchor": "unusually communicative in a reserved way",
+    "layer": "vocab",
+    "note": "Communicative: willing to talk and share thoughts; reserved: quiet and holding back.",
+    "source": "Merriam-Webster, “communicative”, https://www.merriam-webster.com/dictionary/communicative",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-003",
+    "anchor": "In consequence",
+    "layer": "vocab",
+    "note": "In consequence: as a result; therefore.",
+    "source": "Merriam-Webster, “consequence”, https://www.merriam-webster.com/dictionary/consequence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-004",
+    "anchor": "privy to the secret griefs",
+    "layer": "vocab",
+    "note": "Privy: allowed to share in something secret or private.",
+    "source": "Merriam-Webster, “privy”, https://www.merriam-webster.com/dictionary/privy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-005",
+    "anchor": "feigned sleep",
+    "layer": "vocab",
+    "note": "Feigned: pretended or faked to avoid talking.",
+    "source": "Merriam-Webster, “feign”, https://www.merriam-webster.com/dictionary/feign",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-006",
+    "anchor": "preoccupation",
+    "layer": "vocab",
+    "note": "Preoccupation: being absorbed in thought, paying attention to something else.",
+    "source": "Merriam-Webster, “preoccupation”, https://www.merriam-webster.com/dictionary/preoccupation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-007",
+    "anchor": "hostile levity",
+    "layer": "vocab",
+    "note": "Levity: light or joking behavior used to keep someone at a distance.",
+    "source": "Merriam-Webster, “levity”, https://www.merriam-webster.com/dictionary/levity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-008",
+    "anchor": "plagiaristic",
+    "layer": "vocab",
+    "note": "Plagiaristic: copied from other writers or speakers rather than original.",
+    "source": "Merriam-Webster, “plagiaristic”, https://www.merriam-webster.com/dictionary/plagiaristic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-009",
+    "anchor": "marred by obvious suppressions",
+    "layer": "vocab",
+    "note": "Marred: spoiled or damaged; suppressions: details deliberately left out.",
+    "source": "Merriam-Webster, “mar”, https://www.merriam-webster.com/dictionary/mar",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-010",
+    "anchor": "parcelled out",
+    "layer": "vocab",
+    "note": "Parcelled out: divided into shares and handed out.",
+    "source": "Merriam-Webster, “parcel”, https://www.merriam-webster.com/dictionary/parcel",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-011",
+    "anchor": "riotous excursions",
+    "layer": "vocab",
+    "note": "Riotous: wild, noisy, and uncontrolled; excursions: brief trips or outings.",
+    "source": "Merriam-Webster, “riotous”, https://www.merriam-webster.com/dictionary/riotous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-012",
+    "anchor": "exempt from my reaction",
+    "layer": "vocab",
+    "note": "Exempt: spared from a rule or judgment that applies to everyone else.",
+    "source": "Merriam-Webster, “exempt”, https://www.merriam-webster.com/dictionary/exempt",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-013",
+    "anchor": "unaffected scorn",
+    "layer": "vocab",
+    "note": "Unaffected: genuine, not put on; scorn: open contempt.",
+    "source": "Merriam-Webster, “unaffected”, https://www.merriam-webster.com/dictionary/unaffected",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-014",
+    "anchor": "flabby impressionability",
+    "layer": "vocab",
+    "note": "Impressionability: weak readiness to be swept away by feelings.",
+    "source": "Merriam-Webster, “impressionability”, https://www.merriam-webster.com/dictionary/impressionability",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-015",
+    "anchor": "abortive sorrows",
+    "layer": "vocab",
+    "note": "Abortive: cut short and coming to nothing.",
+    "source": "Merriam-Webster, “abortive”, https://www.merriam-webster.com/dictionary/abortive",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-016",
+    "anchor": "short-winded elations",
+    "layer": "vocab",
+    "note": "Elations: sudden bursts of high spirits or excitement.",
+    "source": "Merriam-Webster, “elation”, https://www.merriam-webster.com/dictionary/elation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-017",
+    "anchor": "prominent",
+    "layer": "vocab",
+    "note": "Prominent: well known, respected, and leading in a community.",
+    "source": "Merriam-Webster, “prominent”, https://www.merriam-webster.com/dictionary/prominent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-018",
+    "anchor": "Middle Western city",
+    "layer": "place",
+    "note": "The Middle West is the older name for the American Midwest, the north-central states where Nick grew up.",
+    "source": "Merriam-Webster, “Middle West”, https://www.merriam-webster.com/dictionary/Middle%20West",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-019",
+    "anchor": "Dukes of Buccleuch",
+    "layer": "allusion",
+    "note": "A prestigious Scottish noble title created in 1663; Nick notes the Carraway family’s claim to it is doubtful pride.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Buccleuch, Dukes of”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Buccleuch%2C_Dukes_of",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-020",
+    "anchor": "sent a substitute to the Civil War",
+    "layer": "history",
+    "note": "Under the Union Enrollment Act of 1863, a drafted man could pay $300 or hire a substitute to serve in his place.",
+    "source": "Wikipedia, “Enrollment Act (1863)”, https://en.wikipedia.org/wiki/Enrollment_Act",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-021",
+    "anchor": "hard-boiled painting",
+    "layer": "vocab",
+    "note": "Hard-boiled: tough, stern, and unsentimental.",
+    "source": "Merriam-Webster, “hard-boiled”, https://www.merriam-webster.com/dictionary/hard-boiled",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-022",
+    "anchor": "graduated from New Haven",
+    "layer": "place",
+    "note": "New Haven, Connecticut, home of Yale University, founded in 1701; both Nick and his father attended Yale.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “New Haven”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_Haven",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-023",
+    "anchor": "Teutonic migration known as the Great War",
+    "layer": "history",
+    "note": "World War I, fought from 1914 to 1918. Teutonic refers to Germanic peoples, Nick’s ironic phrase for Germany’s advance.",
+    "source": "Encyclopædia Britannica, 12th ed. (1922), “World War, The”, https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/World_War%2C_The",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-024",
+    "anchor": "learn the bond business",
+    "layer": "history",
+    "note": "After wartime Liberty Loans drew ordinary Americans into buying bonds, New York brokerage firms expanded rapidly in the 1920s.",
+    "source": "Wikipedia, “Liberty bond”, https://en.wikipedia.org/wiki/Liberty_bond",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-025",
+    "anchor": "cardboard bungalow",
+    "layer": "vocab",
+    "note": "Bungalow: a small one-story house, here built of thin, cheap materials.",
+    "source": "Merriam-Webster, “bungalow”, https://www.merriam-webster.com/dictionary/bungalow",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-026",
+    "anchor": "casually conferred on me",
+    "layer": "vocab",
+    "note": "Conferred: granted or bestowed as an honor.",
+    "source": "Merriam-Webster, “confer”, https://www.merriam-webster.com/dictionary/confer",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-027",
+    "anchor": "the mint",
+    "layer": "vocab",
+    "note": "Mint: a government workshop where official coins are stamped and issued.",
+    "source": "Merriam-Webster, “mint”, https://www.merriam-webster.com/dictionary/mint",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-028",
+    "anchor": "Midas and Morgan and Maecenas",
+    "layer": "allusion",
+    "note": "Midas was a mythical king whose touch turned things to gold; J. P. Morgan was a leading American banker; Maecenas was a wealthy Roman patron of poets.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Midas”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Midas",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-029",
+    "anchor": "very solemn and obvious",
+    "layer": "vocab",
+    "note": "Solemn: serious, stiff, and deeply earnest.",
+    "source": "Merriam-Webster, “solemn”, https://www.merriam-webster.com/dictionary/solemn",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-030",
+    "anchor": "just an epigram",
+    "layer": "vocab",
+    "note": "Epigram: a short, pointed, clever saying.",
+    "source": "Merriam-Webster, “epigram”, https://www.merriam-webster.com/dictionary/epigram",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-031",
+    "anchor": "riotous island",
+    "layer": "vocab",
+    "note": "Riotous: lively, crowded, and overflowing with energy.",
+    "source": "Merriam-Webster, “riotous”, https://www.merriam-webster.com/dictionary/riotous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-032",
+    "anchor": "identical in contour",
+    "layer": "vocab",
+    "note": "Contour: the outline or outer shape of a landform.",
+    "source": "Merriam-Webster, “contour”, https://www.merriam-webster.com/dictionary/contour",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-033",
+    "anchor": "Long Island Sound",
+    "layer": "place",
+    "note": "A tidal sound of the Atlantic Ocean lying between Connecticut to the north and Long Island, New York, to the south.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Long Island”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Long_Island",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-034",
+    "anchor": "the egg in the Columbus story",
+    "layer": "allusion",
+    "note": "A famous anecdote tells of Christopher Columbus standing an egg upright by tapping one end flat against the table to silence critics.",
+    "source": "Wikipedia, “Egg of Columbus”, https://en.wikipedia.org/wiki/Egg_of_Columbus",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-035",
+    "anchor": "perpetual wonder",
+    "layer": "vocab",
+    "note": "Perpetual: continuing forever without stopping.",
+    "source": "Merriam-Webster, “perpetual”, https://www.merriam-webster.com/dictionary/perpetual",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-036",
+    "anchor": "their dissimilarity",
+    "layer": "vocab",
+    "note": "Dissimilarity: the state of being unlike or different.",
+    "source": "Merriam-Webster, “dissimilarity”, https://www.merriam-webster.com/dictionary/dissimilarity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-037",
+    "anchor": "I lived at West Egg",
+    "layer": "place",
+    "note": "Fictional Long Island peninsula about twenty miles east of Manhattan, modeled on Great Neck and settled by newly wealthy residents.",
+    "source": "Wikipedia, “Great Neck, New York”, https://en.wikipedia.org/wiki/Great_Neck,_New_York",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-038",
+    "anchor": "superficial tag",
+    "layer": "vocab",
+    "note": "Superficial: concerned only with surface appearances; shallow.",
+    "source": "Merriam-Webster, “superficial”, https://www.merriam-webster.com/dictionary/superficial",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-039",
+    "anchor": "a colossal affair",
+    "layer": "vocab",
+    "note": "Colossal: enormous; on a huge scale.",
+    "source": "Merriam-Webster, “colossal”, https://www.merriam-webster.com/dictionary/colossal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-040",
+    "anchor": "factual imitation",
+    "layer": "vocab",
+    "note": "Factual: literal and exact, copying every physical detail.",
+    "source": "Merriam-Webster, “factual”, https://www.merriam-webster.com/dictionary/factual",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-041",
+    "anchor": "Hôtel de Ville",
+    "layer": "vocab",
+    "note": "Hôtel de Ville: French for a town hall or city hall.",
+    "source": "Merriam-Webster, “hôtel de ville”, https://www.merriam-webster.com/dictionary/h%C3%B4tel%20de%20ville",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-042",
+    "anchor": "Normandy",
+    "layer": "place",
+    "note": "Historic coastal region in northern France on the English Channel, known for stone civic buildings and chateaus.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Normandy”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Normandy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-043",
+    "anchor": "consoling proximity",
+    "layer": "vocab",
+    "note": "Proximity: nearness in distance or place.",
+    "source": "Merriam-Webster, “proximity”, https://www.merriam-webster.com/dictionary/proximity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-044",
+    "anchor": "fashionable East Egg",
+    "layer": "place",
+    "note": "Fictional Long Island peninsula across the bay from West Egg, modeled on Sands Point, home to older wealthy families.",
+    "source": "Wikipedia, “Sands Point, New York”, https://en.wikipedia.org/wiki/Sands_Point,_New_York",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-045",
+    "anchor": "savours of anticlimax",
+    "layer": "vocab",
+    "note": "Savours of: hints or tastes of; anticlimax: a dull letdown after high achievement.",
+    "source": "Merriam-Webster, “savor”, https://www.merriam-webster.com/dictionary/savor",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-046",
+    "anchor": "a matter for reproach",
+    "layer": "vocab",
+    "note": "Reproach: strong blame or disapproval.",
+    "source": "Merriam-Webster, “reproach”, https://www.merriam-webster.com/dictionary/reproach",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-047",
+    "anchor": "Lake Forest",
+    "layer": "place",
+    "note": "Wealthy lakeside suburb north of Chicago along Lake Michigan, noted for country estates and polo grounds.",
+    "source": "Wikipedia, “Lake Forest, Illinois”, https://en.wikipedia.org/wiki/Lake_Forest,_Illinois",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-048",
+    "anchor": "a little wistfully",
+    "layer": "vocab",
+    "note": "Wistfully: with quiet, sad longing for something lost.",
+    "source": "Merriam-Webster, “wistful”, https://www.merriam-webster.com/dictionary/wistful",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-049",
+    "anchor": "dramatic turbulence",
+    "layer": "vocab",
+    "note": "Turbulence: wild disorder or violent commotion.",
+    "source": "Merriam-Webster, “turbulence”, https://www.merriam-webster.com/dictionary/turbulence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-050",
+    "anchor": "irrecoverable",
+    "layer": "vocab",
+    "note": "Irrecoverable: impossible to get back again.",
+    "source": "Merriam-Webster, “irrecoverable”, https://www.merriam-webster.com/dictionary/irrecoverable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-051",
+    "anchor": "Georgian Colonial mansion",
+    "layer": "history",
+    "note": "American architectural style popular in the 1700s and revived for early twentieth-century estates, marked by red brick, white trim, and symmetry.",
+    "source": "Merriam-Webster, “Georgian”, https://www.merriam-webster.com/dictionary/Georgian",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-052",
+    "anchor": "supercilious manner",
+    "layer": "vocab",
+    "note": "Supercilious: coolly arrogant and looking down on others.",
+    "source": "Merriam-Webster, “supercilious”, https://www.merriam-webster.com/dictionary/supercilious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-053",
+    "anchor": "effeminate swank",
+    "layer": "vocab",
+    "note": "Effeminate: delicate or unmanly; swank: showy, stylish display.",
+    "source": "Merriam-Webster, “effeminate”, https://www.merriam-webster.com/dictionary/effeminate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-054",
+    "anchor": "fractiousness",
+    "layer": "vocab",
+    "note": "Fractiousness: irritable, touchy, quarrelsome behavior.",
+    "source": "Merriam-Webster, “fractious”, https://www.merriam-webster.com/dictionary/fractious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-055",
+    "anchor": "paternal contempt",
+    "layer": "vocab",
+    "note": "Paternal: fatherly; here, condescending as if toward a child.",
+    "source": "Merriam-Webster, “paternal”, https://www.merriam-webster.com/dictionary/paternal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-056",
+    "anchor": "same senior society",
+    "layer": "history",
+    "note": "At Yale, exclusive senior societies such as Skull and Bones, Scroll and Key, and Wolf’s Head elected fifteen seniors each year.",
+    "source": "Wikipedia, “Skull and Bones”, https://en.wikipedia.org/wiki/Skull_and_Bones",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-057",
+    "anchor": "defiant wistfulness",
+    "layer": "vocab",
+    "note": "Defiant: boldly resisting; wistfulness: quiet, aching longing.",
+    "source": "Merriam-Webster, “defiant”, https://www.merriam-webster.com/dictionary/defiant",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-058",
+    "anchor": "front vista",
+    "layer": "vocab",
+    "note": "Vista: a wide, open view along an avenue or lawn.",
+    "source": "Merriam-Webster, “vista”, https://www.merriam-webster.com/dictionary/vista",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-059",
+    "anchor": "pungent roses",
+    "layer": "vocab",
+    "note": "Pungent: having a sharp, piercing scent.",
+    "source": "Merriam-Webster, “pungent”, https://www.merriam-webster.com/dictionary/pungent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-060",
+    "anchor": "buoyed up",
+    "layer": "vocab",
+    "note": "Buoyed up: held afloat or lifted lightly.",
+    "source": "Merriam-Webster, “buoy”, https://www.merriam-webster.com/dictionary/buoy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-061",
+    "anchor": "her end of the divan",
+    "layer": "vocab",
+    "note": "Divan: a long, low couch without arms or a back.",
+    "source": "Merriam-Webster, “divan”, https://www.merriam-webster.com/dictionary/divan",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-062",
+    "anchor": "conscientious expression",
+    "layer": "vocab",
+    "note": "Conscientious: careful and dutiful, trying to do the right thing.",
+    "source": "Merriam-Webster, “conscientious”, https://www.merriam-webster.com/dictionary/conscientious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-063",
+    "anchor": "nodded at me almost imperceptibly",
+    "layer": "vocab",
+    "note": "Imperceptibly: too slightly to be noticed.",
+    "source": "Merriam-Webster, “imperceptible”, https://www.merriam-webster.com/dictionary/imperceptible",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-064",
+    "anchor": "complete self-sufficiency",
+    "layer": "vocab",
+    "note": "Self-sufficiency: needing no help, notice, or approval from anyone else.",
+    "source": "Merriam-Webster, “self-sufficiency”, https://www.merriam-webster.com/dictionary/self-sufficiency",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-065",
+    "anchor": "a singing compulsion",
+    "layer": "vocab",
+    "note": "Compulsion: an irresistible urge that draws others in.",
+    "source": "Merriam-Webster, “compulsion”, https://www.merriam-webster.com/dictionary/compulsion",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-066",
+    "anchor": "done gay, exciting things",
+    "layer": "vocab",
+    "note": "Gay: lively, bright, and carefree.",
+    "source": "Merriam-Webster, “gay”, https://www.merriam-webster.com/dictionary/gay",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-067",
+    "anchor": "cried ecstatically",
+    "layer": "vocab",
+    "note": "Ecstatically: with sudden, overwhelming delight.",
+    "source": "Merriam-Webster, “ecstatic”, https://www.merriam-webster.com/dictionary/ecstatic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-068",
+    "anchor": "whole town is desolate",
+    "layer": "vocab",
+    "note": "Desolate: lonely, empty, and cheerless.",
+    "source": "Merriam-Webster, “desolate”, https://www.merriam-webster.com/dictionary/desolate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-069",
+    "anchor": "added irrelevantly",
+    "layer": "vocab",
+    "note": "Irrelevantly: off the subject; unrelated to what came before.",
+    "source": "Merriam-Webster, “irrelevant”, https://www.merriam-webster.com/dictionary/irrelevant",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-070",
+    "anchor": "rapid, deft movements",
+    "layer": "vocab",
+    "note": "Deft: quick, neat, and skillful.",
+    "source": "Merriam-Webster, “deft”, https://www.merriam-webster.com/dictionary/deft",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-071",
+    "anchor": "looked at her incredulously",
+    "layer": "vocab",
+    "note": "Incredulously: with an expression of clear disbelief.",
+    "source": "Merriam-Webster, “incredulous”, https://www.merriam-webster.com/dictionary/incredulous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-072",
+    "anchor": "which she accentuated",
+    "layer": "vocab",
+    "note": "Accentuated: made sharper or more noticeable.",
+    "source": "Merriam-Webster, “accentuate”, https://www.merriam-webster.com/dictionary/accentuate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-073",
+    "anchor": "reciprocal curiosity",
+    "layer": "vocab",
+    "note": "Reciprocal: shared or returned equally on both sides.",
+    "source": "Merriam-Webster, “reciprocal”, https://www.merriam-webster.com/dictionary/reciprocal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-074",
+    "anchor": "a wan, charming, discontented face",
+    "layer": "vocab",
+    "note": "Wan: pale, drawn, and tired-looking.",
+    "source": "Merriam-Webster, “wan”, https://www.merriam-webster.com/dictionary/wan",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-075",
+    "anchor": "remarked contemptuously",
+    "layer": "vocab",
+    "note": "Contemptuously: with open scorn or disdain.",
+    "source": "Merriam-Webster, “contemptuous”, https://www.merriam-webster.com/dictionary/contemptuous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-076",
+    "anchor": "imperatively under mine",
+    "layer": "vocab",
+    "note": "Imperatively: in a commanding, urgent manner.",
+    "source": "Merriam-Webster, “imperative”, https://www.merriam-webster.com/dictionary/imperative",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-077",
+    "anchor": "Slenderly, languidly",
+    "layer": "vocab",
+    "note": "Languidly: slowly and lazily, without hurry.",
+    "source": "Merriam-Webster, “languid”, https://www.merriam-webster.com/dictionary/languid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-078",
+    "anchor": "diminished wind",
+    "layer": "vocab",
+    "note": "Diminished: grown weaker or smaller.",
+    "source": "Merriam-Webster, “diminish”, https://www.merriam-webster.com/dictionary/diminish",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-079",
+    "anchor": "talked at once, unobtrusively",
+    "layer": "vocab",
+    "note": "Unobtrusively: quietly, without forcing attention.",
+    "source": "Merriam-Webster, “unobtrusive”, https://www.merriam-webster.com/dictionary/unobtrusive",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-080",
+    "anchor": "bantering inconsequence",
+    "layer": "vocab",
+    "note": "Bantering: playful teasing; inconsequence: light talk of no serious weight.",
+    "source": "Merriam-Webster, “inconsequence”, https://www.merriam-webster.com/dictionary/inconsequence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-081",
+    "anchor": "corky but rather impressive claret",
+    "layer": "vocab",
+    "note": "Corky: tasting of a spoiled cork; claret: a dry red Bordeaux wine.",
+    "source": "Merriam-Webster, “claret”, https://www.merriam-webster.com/dictionary/claret",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-082",
+    "anchor": "The Rise of the Coloured Empires by this man Goddard",
+    "layer": "allusion",
+    "note": "Fictional book blending Lothrop Stoddard’s 1920 white-supremacist tract The Rising Tide of Color with psychologist Henry Goddard.",
+    "source": "Wikipedia, “Lothrop Stoddard”, https://en.wikipedia.org/wiki/Lothrop_Stoddard",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-083",
+    "anchor": "utterly submerged",
+    "layer": "vocab",
+    "note": "Submerged: sunk out of sight or overwhelmed.",
+    "source": "Merriam-Webster, “submerge”, https://www.merriam-webster.com/dictionary/submerge",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-084",
+    "anchor": "an infinitesimal hesitation",
+    "layer": "vocab",
+    "note": "Infinitesimal: unimaginably small or brief.",
+    "source": "Merriam-Webster, “infinitesimal”, https://www.merriam-webster.com/dictionary/infinitesimal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-085",
+    "anchor": "his complacency",
+    "layer": "vocab",
+    "note": "Complacency: smug satisfaction with oneself.",
+    "source": "Merriam-Webster, “complacency”, https://www.merriam-webster.com/dictionary/complacency",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-086",
+    "anchor": "only extemporizing",
+    "layer": "vocab",
+    "note": "Extemporizing: speaking or inventing on the spur of the moment.",
+    "source": "Merriam-Webster, “extemporize”, https://www.merriam-webster.com/dictionary/extemporize",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-087",
+    "anchor": "devoid of meaning",
+    "layer": "vocab",
+    "note": "Devoid: completely empty or lacking.",
+    "source": "Merriam-Webster, “devoid”, https://www.merriam-webster.com/dictionary/devoid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-088",
+    "anchor": "impassioned murmur",
+    "layer": "vocab",
+    "note": "Impassioned: filled with strong, heated feeling.",
+    "source": "Merriam-Webster, “impassioned”, https://www.merriam-webster.com/dictionary/impassioned",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-089",
+    "anchor": "verge of coherence",
+    "layer": "vocab",
+    "note": "Coherence: clear, connected, intelligible meaning.",
+    "source": "Merriam-Webster, “coherence”, https://www.merriam-webster.com/dictionary/coherence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-090",
+    "anchor": "tense gaiety",
+    "layer": "vocab",
+    "note": "Gaiety: a bright, cheerful outward manner.",
+    "source": "Merriam-Webster, “gaiety”, https://www.merriam-webster.com/dictionary/gaiety",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-091",
+    "anchor": "Cunard or White Star Line",
+    "layer": "history",
+    "note": "The two leading British shipping companies operating luxury transatlantic passenger liners between Britain and New York.",
+    "source": "Wikipedia, “Cunard Line”, https://en.wikipedia.org/wiki/Cunard_Line",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-092",
+    "anchor": "hardy scepticism",
+    "layer": "vocab",
+    "note": "Scepticism: habit of doubting claims and motives.",
+    "source": "Merriam-Webster, “skepticism”, https://www.merriam-webster.com/dictionary/skepticism",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-093",
+    "anchor": "to a vigil beside",
+    "layer": "vocab",
+    "note": "Vigil: a quiet watch kept beside a body or dying person.",
+    "source": "Merriam-Webster, “vigil”, https://www.merriam-webster.com/dictionary/vigil",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-094",
+    "anchor": "tangible body",
+    "layer": "vocab",
+    "note": "Tangible: solid enough to be touched.",
+    "source": "Merriam-Webster, “tangible”, https://www.merriam-webster.com/dictionary/tangible",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-095",
+    "anchor": "turbulent emotions",
+    "layer": "vocab",
+    "note": "Turbulent: violently stirred up and unsettled.",
+    "source": "Merriam-Webster, “turbulent”, https://www.merriam-webster.com/dictionary/turbulent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-096",
+    "anchor": "sedative questions",
+    "layer": "vocab",
+    "note": "Sedative: meant to calm or soothe agitated feelings.",
+    "source": "Merriam-Webster, “sedative”, https://www.merriam-webster.com/dictionary/sedative",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-097",
+    "anchor": "pretty cynical",
+    "layer": "vocab",
+    "note": "Cynical: doubting people’s goodness or sincerity.",
+    "source": "Merriam-Webster, “cynical”, https://www.merriam-webster.com/dictionary/cynical",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-098",
+    "anchor": "out of the ether",
+    "layer": "vocab",
+    "note": "Ether: a liquid inhaled in surgery as an anesthetic.",
+    "source": "Merriam-Webster, “ether”, https://www.merriam-webster.com/dictionary/ether",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-099",
+    "anchor": "exact a contributory emotion",
+    "layer": "vocab",
+    "note": "Exact: to force or draw out a response.",
+    "source": "Merriam-Webster, “exact”, https://www.merriam-webster.com/dictionary/exact",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-100",
+    "anchor": "Saturday Evening Post",
+    "layer": "allusion",
+    "note": "Mass-circulation weekly American magazine founded in 1821, famous in the 1920s for popular fiction and Norman Rockwell covers.",
+    "source": "Wikipedia, “The Saturday Evening Post”, https://en.wikipedia.org/wiki/The_Saturday_Evening_Post",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-101",
+    "anchor": "murmurous and uninflected",
+    "layer": "vocab",
+    "note": "Uninflected: flat and even in tone, without dramatic rise or fall.",
+    "source": "Merriam-Webster, “uninflected”, https://www.merriam-webster.com/dictionary/uninflected",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-102",
+    "anchor": "over at Westchester",
+    "layer": "place",
+    "note": "Westchester County, a suburban county directly north of New York City known for country clubs and golf courses.",
+    "source": "Wikipedia, “Westchester County, New York”, https://en.wikipedia.org/wiki/Westchester_County,_New_York",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-103",
+    "anchor": "rotogravure pictures",
+    "layer": "vocab",
+    "note": "Rotogravure: a glossy brown-toned Sunday newspaper picture section.",
+    "source": "Merriam-Webster, “rotogravure”, https://www.merriam-webster.com/dictionary/rotogravure",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-104",
+    "anchor": "Asheville and Hot Springs and Palm Beach",
+    "layer": "place",
+    "note": "Fashionable resort towns in North Carolina, Virginia or Arkansas, and Florida where wealthy Americans wintered and played golf.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Palm Beach”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Palm_Beach",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-105",
+    "anchor": "See you anon",
+    "layer": "vocab",
+    "note": "Anon: soon; before long (old-fashioned).",
+    "source": "Merriam-Webster, “anon”, https://www.merriam-webster.com/dictionary/anon",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-106",
+    "anchor": "From Louisville",
+    "layer": "place",
+    "note": "Kentucky’s largest city, on the Ohio River, known for horse racing and society clubs; Daisy and Jordan grew up there.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Louisville”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Louisville",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-107",
+    "anchor": "Daisy peremptorily called",
+    "layer": "vocab",
+    "note": "Peremptorily: in a commanding tone expecting instant obedience.",
+    "source": "Merriam-Webster, “peremptorily”, https://www.merriam-webster.com/dictionary/peremptorily",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-108",
+    "anchor": "corroborated Tom kindly",
+    "layer": "vocab",
+    "note": "Corroborated: backed up or confirmed another person’s statement.",
+    "source": "Merriam-Webster, “corroborate”, https://www.merriam-webster.com/dictionary/corroborate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-109",
+    "anchor": "It’s a libel",
+    "layer": "vocab",
+    "note": "Libel: a false statement that harms someone’s reputation.",
+    "source": "Merriam-Webster, “libel”, https://www.merriam-webster.com/dictionary/libel",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-110",
+    "anchor": "published the banns",
+    "layer": "vocab",
+    "note": "Banns: a public church announcement of an upcoming marriage.",
+    "source": "Merriam-Webster, “banns”, https://www.merriam-webster.com/dictionary/banns",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-111",
+    "anchor": "peremptory heart",
+    "layer": "vocab",
+    "note": "Peremptory: insistent and accustomed to getting its own way.",
+    "source": "Merriam-Webster, “peremptory”, https://www.merriam-webster.com/dictionary/peremptory",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-112",
+    "anchor": "roadhouse roofs",
+    "layer": "history",
+    "note": "Taverns or nightclubs along highways outside town limits, common gathering spots for drinking and dancing during Prohibition.",
+    "source": "Merriam-Webster, “roadhouse”, https://www.merriam-webster.com/dictionary/roadhouse",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-113",
+    "anchor": "petrol-pumps",
+    "layer": "vocab",
+    "note": "Petrol: British word for gasoline.",
+    "source": "Merriam-Webster, “petrol”, https://www.merriam-webster.com/dictionary/petrol",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-114",
+    "anchor": "a sudden intimation",
+    "layer": "vocab",
+    "note": "Intimation: a subtle hint or signal.",
+    "source": "Merriam-Webster, “intimation”, https://www.merriam-webster.com/dictionary/intimation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-115",
+    "anchor": "distinguished nothing",
+    "layer": "vocab",
+    "note": "Distinguished: made out clearly with the eyes.",
+    "source": "Merriam-Webster, “distinguish”, https://www.merriam-webster.com/dictionary/distinguish",
+    "status": "draft",
+    "checker": null
+  }
+]

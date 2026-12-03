@@ -1,0 +1,731 @@
+[
+  {
+    "id": "ch8-001",
+    "anchor": "a foghorn",
+    "layer": "vocab",
+    "note": "Foghorn: a loud horn blown in thick fog to warn ships near shore.",
+    "source": "Merriam-Webster, “foghorn”, https://www.merriam-webster.com/dictionary/foghorn",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-002",
+    "anchor": "dejection or sleep",
+    "layer": "vocab",
+    "note": "Dejection: low, heavy sadness and discouragement.",
+    "source": "Merriam-Webster, “dejection”, https://www.merriam-webster.com/dictionary/dejection",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-003",
+    "anchor": "said wanly",
+    "layer": "vocab",
+    "note": "Wanly: faintly, palely, and without strength.",
+    "source": "Merriam-Webster, “wanly”, https://www.merriam-webster.com/dictionary/wanly",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-004",
+    "anchor": "like pavilions",
+    "layer": "vocab",
+    "note": "Pavilions: large tent-like canopies or draped structures.",
+    "source": "Merriam-Webster, “pavilion”, https://www.merriam-webster.com/dictionary/pavilion",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-005",
+    "anchor": "inexplicable amount",
+    "layer": "vocab",
+    "note": "Inexplicable: impossible to account for or explain.",
+    "source": "Merriam-Webster, “inexplicable”, https://www.merriam-webster.com/dictionary/inexplicable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-006",
+    "anchor": "the humidor",
+    "layer": "vocab",
+    "note": "Humidor: an airtight box lined to keep cigars and tobacco moist.",
+    "source": "Merriam-Webster, “humidor”, https://www.merriam-webster.com/dictionary/humidor",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-007",
+    "anchor": "Go to Atlantic City",
+    "layer": "place",
+    "note": "Popular New Jersey seaside boardwalk and hotel resort on the Atlantic coast south of New York.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Atlantic City”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Atlantic_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-008",
+    "anchor": "up to Montreal",
+    "layer": "place",
+    "note": "Largest city in Quebec, Canada, on the St. Lawrence River; outside United States Prohibition laws.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Montreal”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montreal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-009",
+    "anchor": "Tom’s hard malice",
+    "layer": "vocab",
+    "note": "Malice: deliberate ill will and wish to harm.",
+    "source": "Merriam-Webster, “malice”, https://www.merriam-webster.com/dictionary/malice",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-010",
+    "anchor": "secret extravaganza",
+    "layer": "vocab",
+    "note": "Extravaganza: an elaborate, showy, unreal production or fantasy.",
+    "source": "Merriam-Webster, “extravaganza”, https://www.merriam-webster.com/dictionary/extravaganza",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-011",
+    "anchor": "indiscernible barbed wire",
+    "layer": "vocab",
+    "note": "Indiscernible: impossible to see or make out clearly.",
+    "source": "Merriam-Webster, “indiscernible”, https://www.merriam-webster.com/dictionary/indiscernible",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-012",
+    "anchor": "redolent of this year’s",
+    "layer": "vocab",
+    "note": "Redolent: strongly scented with or bringing strongly to mind.",
+    "source": "Merriam-Webster, “redolent”, https://www.merriam-webster.com/dictionary/redolent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-013",
+    "anchor": "vibrant emotions",
+    "layer": "vocab",
+    "note": "Vibrant: pulsing with lively, trembling energy.",
+    "source": "Merriam-Webster, “vibrant”, https://www.merriam-webster.com/dictionary/vibrant",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-014",
+    "anchor": "ravenously and unscrupulously",
+    "layer": "vocab",
+    "note": "Ravenously: hungrily; unscrupulously: without moral restraint or fairness.",
+    "source": "Merriam-Webster, “unscrupulous”, https://www.merriam-webster.com/dictionary/unscrupulous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-015",
+    "anchor": "false pretences",
+    "layer": "vocab",
+    "note": "False pretences: misleading claims used to win trust or gain.",
+    "source": "Merriam-Webster, “false pretenses”, https://www.merriam-webster.com/dictionary/false%20pretenses",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-016",
+    "anchor": "same strata",
+    "layer": "vocab",
+    "note": "Strata: levels or ranks within society.",
+    "source": "Merriam-Webster, “stratum”, https://www.merriam-webster.com/dictionary/stratum",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-017",
+    "anchor": "following of a grail",
+    "layer": "allusion",
+    "note": "In Arthurian legend, the Holy Grail was the sacred cup of the Last Supper sought by noble knights on a pure quest.",
+    "source": "Wikipedia, “Holy Grail”, https://en.wikipedia.org/wiki/Holy_Grail",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-018",
+    "anchor": "bought luxury",
+    "layer": "vocab",
+    "note": "Luxury: costly indulgence and comfort.",
+    "source": "Merriam-Webster, “luxury”, https://www.merriam-webster.com/dictionary/luxury",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-019",
+    "anchor": "made them tranquil",
+    "layer": "vocab",
+    "note": "Tranquil: calm, peaceful, and undisturbed.",
+    "source": "Merriam-Webster, “tranquil”, https://www.merriam-webster.com/dictionary/tranquil",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-020",
+    "anchor": "the Argonne battles",
+    "layer": "history",
+    "note": "The Meuse-Argonne offensive of September to November 1918, the largest American battle of World War I.",
+    "source": "Encyclopædia Britannica, 13th ed. (1926), “Argonne”, https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Argonne",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-021",
+    "anchor": "got his majority",
+    "layer": "vocab",
+    "note": "Majority: promotion to the military rank of major.",
+    "source": "Merriam-Webster, “majority”, https://www.merriam-webster.com/dictionary/majority",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-022",
+    "anchor": "sent him to Oxford instead",
+    "layer": "history",
+    "note": "After the 1918 armistice, the U.S. Army sent selected officers to short courses at British and French universities while awaiting ships home.",
+    "source": "Wikipedia, “American Expeditionary Forces”, https://en.wikipedia.org/wiki/American_Expeditionary_Forces",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-023",
+    "anchor": "“Beale Street Blues”",
+    "layer": "allusion",
+    "note": "Popular 1916 blues song by W. C. Handy named after Beale Street, the hub of Black music in Memphis, Tennessee.",
+    "source": "Wikipedia, “Beale Street Blues”, https://en.wikipedia.org/wiki/Beale_Street_Blues",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-024",
+    "anchor": "unquestionable practicality",
+    "layer": "vocab",
+    "note": "Practicality: solid, hard-headed concern with what works in real life.",
+    "source": "Merriam-Webster, “practicality”, https://www.merriam-webster.com/dictionary/practicality",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-025",
+    "anchor": "cheap sharper",
+    "layer": "vocab",
+    "note": "Sharper: a swindler or crooked card cheat.",
+    "source": "Merriam-Webster, “sharper”, https://www.merriam-webster.com/dictionary/sharper",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-026",
+    "anchor": "melancholy beauty",
+    "layer": "vocab",
+    "note": "Melancholy: gentle, lingering, bittersweet sadness.",
+    "source": "Merriam-Webster, “melancholy”, https://www.merriam-webster.com/dictionary/melancholy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-027",
+    "anchor": "the open vestibule",
+    "layer": "vocab",
+    "note": "Vestibule: the enclosed entrance platform at the end of a railway passenger car.",
+    "source": "Merriam-Webster, “vestibule”, https://www.merriam-webster.com/dictionary/vestibule",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-028",
+    "anchor": "spread itself in benediction",
+    "layer": "vocab",
+    "note": "Benediction: a solemn, peaceful blessing.",
+    "source": "Merriam-Webster, “benediction”, https://www.merriam-webster.com/dictionary/benediction",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-029",
+    "anchor": "ecstatic cahoots",
+    "layer": "vocab",
+    "note": "Cahoots: slang for secret partnership or agreement.",
+    "source": "Merriam-Webster, “cahoots”, https://www.merriam-webster.com/dictionary/cahoots",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-030",
+    "anchor": "his ancestral home",
+    "layer": "vocab",
+    "note": "Ancestral: handed down through generations of a family; Nick uses it ironically.",
+    "source": "Merriam-Webster, “ancestral”, https://www.merriam-webster.com/dictionary/ancestral",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-031",
+    "anchor": "incorruptible dream",
+    "layer": "vocab",
+    "note": "Incorruptible: impossible to spoil, bribe, or ruin.",
+    "source": "Merriam-Webster, “incorruptible”, https://www.merriam-webster.com/dictionary/incorruptible",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-032",
+    "anchor": "a divot from a green golf-links",
+    "layer": "vocab",
+    "note": "Divot: a chunk of turf torn up by a golf club; links: a grassy golf course.",
+    "source": "Merriam-Webster, “divot”, https://www.merriam-webster.com/dictionary/divot",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-033",
+    "anchor": "at Hempstead",
+    "layer": "place",
+    "note": "Large town in Nassau County on Long Island, south of West Egg and east of Queens.",
+    "source": "Wikipedia, “Hempstead (town), New York”, https://en.wikipedia.org/wiki/Hempstead,_New_York",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-034",
+    "anchor": "down to Southampton",
+    "layer": "place",
+    "note": "Wealthy oceanfront resort town on Long Island’s South Fork in Suffolk County, east of Hempstead.",
+    "source": "Wikipedia, “Southampton, New York”, https://en.wikipedia.org/wiki/Southampton,_New_York",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-035",
+    "anchor": "an exasperated central",
+    "layer": "vocab",
+    "note": "Central: a telephone switchboard operator who connected calls manually.",
+    "source": "Merriam-Webster, “central”, https://www.merriam-webster.com/dictionary/central",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-036",
+    "anchor": "some garrulous man",
+    "layer": "vocab",
+    "note": "Garrulous: rambling and overly talkative about small details.",
+    "source": "Merriam-Webster, “garrulous”, https://www.merriam-webster.com/dictionary/garrulous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-037",
+    "anchor": "gone to Flushing",
+    "layer": "place",
+    "note": "Neighborhood in northern Queens just east of the ash heaps, where the nearest hospital stood.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Flushing (Queens)”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Flushing_%28Queens%29",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-038",
+    "anchor": "lapped up against",
+    "layer": "vocab",
+    "note": "Lapped: washed gently back and forth like small waves.",
+    "source": "Merriam-Webster, “lap”, https://www.merriam-webster.com/dictionary/lap",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-039",
+    "anchor": "forlorn hope",
+    "layer": "vocab",
+    "note": "Forlorn: lonely, sad, and nearly hopeless.",
+    "source": "Merriam-Webster, “forlorn”, https://www.merriam-webster.com/dictionary/forlorn",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-040",
+    "anchor": "scurried here and there",
+    "layer": "vocab",
+    "note": "Scurried: moved swiftly with short, hurried steps.",
+    "source": "Merriam-Webster, “scurry”, https://www.merriam-webster.com/dictionary/scurry",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-041",
+    "anchor": "a pneumatic mattress",
+    "layer": "vocab",
+    "note": "Pneumatic: filled with compressed air; an inflatable air mattress.",
+    "source": "Merriam-Webster, “pneumatic”, https://www.merriam-webster.com/dictionary/pneumatic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-042",
+    "anchor": "drifted fortuitously",
+    "layer": "vocab",
+    "note": "Fortuitously: purely by accident or blind chance.",
+    "source": "Merriam-Webster, “fortuitously”, https://www.merriam-webster.com/dictionary/fortuitously",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-043",
+    "anchor": "the amorphous trees",
+    "layer": "vocab",
+    "note": "Amorphous: shapeless, blurry, and lacking clear outline.",
+    "source": "Merriam-Webster, “amorphous”, https://www.merriam-webster.com/dictionary/amorphous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-044",
+    "anchor": "Wolfshiem’s protégés",
+    "layer": "vocab",
+    "note": "Protégés: younger people guided and backed by an older patron.",
+    "source": "Merriam-Webster, “protege”, https://www.merriam-webster.com/dictionary/protege",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-045",
+    "anchor": "the laden mattress",
+    "layer": "vocab",
+    "note": "Laden: weighed down by a heavy load.",
+    "source": "Merriam-Webster, “laden”, https://www.merriam-webster.com/dictionary/laden",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-046",
+    "anchor": "leg of transit",
+    "layer": "vocab",
+    "note": "Transit: a surveyor’s sighting instrument mounted on a tripod for measuring angles.",
+    "source": "Merriam-Webster, “transit”, https://www.merriam-webster.com/dictionary/transit",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-047",
+    "anchor": "the holocaust was complete",
+    "layer": "vocab",
+    "note": "Holocaust: thorough destruction and violent loss of life.",
+    "source": "Merriam-Webster, “holocaust”, https://www.merriam-webster.com/dictionary/holocaust",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-048",
+    "anchor": "groaning incessantly",
+    "layer": "vocab",
+    "note": "Incessantly: continuously, without ever pausing.",
+    "source": "Merriam-Webster, “incessantly”, https://www.merriam-webster.com/dictionary/incessantly",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-049",
+    "anchor": "savage, frightening dreams",
+    "layer": "vocab",
+    "note": "Savage: fierce, wild, and cruel.",
+    "source": "Merriam-Webster, “savage”, https://www.merriam-webster.com/dictionary/savage",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-050",
+    "anchor": "rooms were musty",
+    "layer": "vocab",
+    "note": "Musty: smelling stale and damp from closed-up air.",
+    "source": "Merriam-Webster, “musty”, https://www.merriam-webster.com/dictionary/musty",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-051",
+    "anchor": "unrevealed capacities",
+    "layer": "vocab",
+    "note": "Capacities: roles, duties, or jobs.",
+    "source": "Merriam-Webster, “capacity”, https://www.merriam-webster.com/dictionary/capacity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-052",
+    "anchor": "ripe mystery",
+    "layer": "vocab",
+    "note": "Ripe: rich, full, and fully developed.",
+    "source": "Merriam-Webster, “ripe”, https://www.merriam-webster.com/dictionary/ripe",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-053",
+    "anchor": "scarcely withered",
+    "layer": "vocab",
+    "note": "Withered: dried out and shriveled.",
+    "source": "Merriam-Webster, “withered”, https://www.merriam-webster.com/dictionary/withered",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-054",
+    "anchor": "pervading the air",
+    "layer": "vocab",
+    "note": "Pervading: spreading through and filling every corner.",
+    "source": "Merriam-Webster, “pervade”, https://www.merriam-webster.com/dictionary/pervade",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-055",
+    "anchor": "phantom millions",
+    "layer": "vocab",
+    "note": "Phantom: imaginary; unreal as a ghost.",
+    "source": "Merriam-Webster, “phantom”, https://www.merriam-webster.com/dictionary/phantom",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-056",
+    "anchor": "impersonal government",
+    "layer": "vocab",
+    "note": "Impersonal: operating mechanically without regard for individuals.",
+    "source": "Merriam-Webster, “impersonal”, https://www.merriam-webster.com/dictionary/impersonal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-057",
+    "anchor": "long parting",
+    "layer": "vocab",
+    "note": "Parting: going separate ways; farewell.",
+    "source": "Merriam-Webster, “parting”, https://www.merriam-webster.com/dictionary/parting",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-058",
+    "anchor": "communicated more profoundly",
+    "layer": "vocab",
+    "note": "Profoundly: deeply, seriously, and meaningfully.",
+    "source": "Merriam-Webster, “profoundly”, https://www.merriam-webster.com/dictionary/profoundly",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-059",
+    "anchor": "did extraordinarily well",
+    "layer": "vocab",
+    "note": "Extraordinarily: remarkably; far beyond what is ordinary.",
+    "source": "Merriam-Webster, “extraordinarily”, https://www.merriam-webster.com/dictionary/extraordinarily",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-060",
+    "anchor": "artificial world",
+    "layer": "vocab",
+    "note": "Artificial: showy, manufactured, and far from plain life.",
+    "source": "Merriam-Webster, “artificial”, https://www.merriam-webster.com/dictionary/artificial",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-061",
+    "anchor": "sadness and suggestiveness",
+    "layer": "vocab",
+    "note": "Suggestiveness: power to hint at deeper romance or longing.",
+    "source": "Merriam-Webster, “suggestiveness”, https://www.merriam-webster.com/dictionary/suggestiveness",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-062",
+    "anchor": "throbbed incessantly",
+    "layer": "vocab",
+    "note": "Throbbed: pulsed steadily with a heavy beat.",
+    "source": "Merriam-Webster, “throb”, https://www.merriam-webster.com/dictionary/throb",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-063",
+    "anchor": "drowsing asleep",
+    "layer": "vocab",
+    "note": "Drowsing: nodding off into light, heavy sleep.",
+    "source": "Merriam-Webster, “drowse”, https://www.merriam-webster.com/dictionary/drowse",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-064",
+    "anchor": "wholesome bulkiness",
+    "layer": "vocab",
+    "note": "Wholesome: healthy, solid, and respectable.",
+    "source": "Merriam-Webster, “wholesome”, https://www.merriam-webster.com/dictionary/wholesome",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-065",
+    "anchor": "Doubtless there was",
+    "layer": "vocab",
+    "note": "Doubtless: without a doubt; very likely.",
+    "source": "Merriam-Webster, “doubtless”, https://www.merriam-webster.com/dictionary/doubtless",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-066",
+    "anchor": "looked at me challengingly",
+    "layer": "vocab",
+    "note": "Challengingly: boldly inviting dispute or resistance.",
+    "source": "Merriam-Webster, “challengingly”, https://www.merriam-webster.com/dictionary/challengingly",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-067",
+    "anchor": "sat down gloomily",
+    "layer": "vocab",
+    "note": "Gloomily: darkly and with heavy sadness.",
+    "source": "Merriam-Webster, “gloomily”, https://www.merriam-webster.com/dictionary/gloomily",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-068",
+    "anchor": "vanishing city",
+    "layer": "vocab",
+    "note": "Vanishing: slipping swiftly out of sight.",
+    "source": "Merriam-Webster, “vanish”, https://www.merriam-webster.com/dictionary/vanish",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-069",
+    "anchor": "autumn flavour",
+    "layer": "vocab",
+    "note": "Flavour: distinctive quality or hint in the air.",
+    "source": "Merriam-Webster, “flavor”, https://www.merriam-webster.com/dictionary/flavor",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-070",
+    "anchor": "turned to me apologetically",
+    "layer": "vocab",
+    "note": "Apologetically: with an expression of regret or excuse.",
+    "source": "Merriam-Webster, “apologetically”, https://www.merriam-webster.com/dictionary/apologetically",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-071",
+    "anchor": "crossed deliberately",
+    "layer": "vocab",
+    "note": "Deliberately: on purpose, after deciding carefully.",
+    "source": "Merriam-Webster, “deliberately”, https://www.merriam-webster.com/dictionary/deliberately",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-072",
+    "anchor": "intolerable part",
+    "layer": "vocab",
+    "note": "Intolerable: too painful or shocking to bear.",
+    "source": "Merriam-Webster, “intolerable”, https://www.merriam-webster.com/dictionary/intolerable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-073",
+    "anchor": "in the wake of her sister’s",
+    "layer": "vocab",
+    "note": "In the wake of: immediately following close behind.",
+    "source": "Merriam-Webster, “wake”, https://www.merriam-webster.com/dictionary/wake",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-074",
+    "anchor": "glanced irresistibly",
+    "layer": "vocab",
+    "note": "Irresistibly: drawn by an urge too strong to hold back.",
+    "source": "Merriam-Webster, “irresistibly”, https://www.merriam-webster.com/dictionary/irresistibly",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-075",
+    "anchor": "he flinched",
+    "layer": "vocab",
+    "note": "Flinched: drew back sharply in sudden pain or shock.",
+    "source": "Merriam-Webster, “flinch”, https://www.merriam-webster.com/dictionary/flinch",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-076",
+    "anchor": "But conceivably",
+    "layer": "vocab",
+    "note": "Conceivably: possibly; within reason to imagine.",
+    "source": "Merriam-Webster, “conceivably”, https://www.merriam-webster.com/dictionary/conceivably",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-077",
+    "anchor": "You’re morbid, George",
+    "layer": "vocab",
+    "note": "Morbid: unhealthily gloomy or fixated on dark thoughts.",
+    "source": "Merriam-Webster, “morbid”, https://www.merriam-webster.com/dictionary/morbid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-078",
+    "anchor": "said definitely",
+    "layer": "vocab",
+    "note": "Definitely: with firm certainty, leaving no doubt.",
+    "source": "Merriam-Webster, “definitely”, https://www.merriam-webster.com/dictionary/definitely",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-079",
+    "anchor": "dissolving night",
+    "layer": "vocab",
+    "note": "Dissolving: fading away as daylight breaks.",
+    "source": "Merriam-Webster, “dissolve”, https://www.merriam-webster.com/dictionary/dissolve",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-080",
+    "anchor": "scarcely corrugated",
+    "layer": "vocab",
+    "note": "Corrugated: wrinkled into tiny parallel ridges.",
+    "source": "Merriam-Webster, “corrugate”, https://www.merriam-webster.com/dictionary/corrugate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-081",
+    "anchor": "accidental course",
+    "layer": "vocab",
+    "note": "Accidental: happening by pure chance, without plan.",
+    "source": "Merriam-Webster, “accidental”, https://www.merriam-webster.com/dictionary/accidental",
+    "status": "draft",
+    "checker": null
+  }
+]

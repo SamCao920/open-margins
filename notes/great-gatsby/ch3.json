@@ -1,0 +1,983 @@
+[
+  {
+    "id": "ch3-001",
+    "anchor": "drawing aquaplanes",
+    "layer": "vocab",
+    "note": "Aquaplanes: flat boards towed behind motorboats for riders to stand on.",
+    "source": "Merriam-Webster, “aquaplane”, https://www.merriam-webster.com/dictionary/aquaplane",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-002",
+    "anchor": "cataracts of foam",
+    "layer": "vocab",
+    "note": "Cataracts: rushing waterfalls or heavy surges of water.",
+    "source": "Merriam-Webster, “cataract”, https://www.merriam-webster.com/dictionary/cataract",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-003",
+    "anchor": "became an omnibus",
+    "layer": "vocab",
+    "note": "Omnibus: a large passenger bus carrying many riders on a regular route.",
+    "source": "Merriam-Webster, “omnibus”, https://www.merriam-webster.com/dictionary/omnibus",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-004",
+    "anchor": "station wagon",
+    "layer": "vocab",
+    "note": "Station wagon: a boxy car with wooden panels built to haul passengers and luggage from train stations.",
+    "source": "Merriam-Webster, “station wagon”, https://www.merriam-webster.com/dictionary/station%20wagon",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-005",
+    "anchor": "repairing the ravages",
+    "layer": "vocab",
+    "note": "Ravages: severe damage or destruction left behind.",
+    "source": "Merriam-Webster, “ravage”, https://www.merriam-webster.com/dictionary/ravage",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-006",
+    "anchor": "a fruiterer",
+    "layer": "vocab",
+    "note": "Fruiterer: a dealer who sells fruit.",
+    "source": "Merriam-Webster, “fruiterer”, https://www.merriam-webster.com/dictionary/fruiterer",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-007",
+    "anchor": "once a fortnight",
+    "layer": "vocab",
+    "note": "Fortnight: a period of two weeks.",
+    "source": "Merriam-Webster, “fortnight”, https://www.merriam-webster.com/dictionary/fortnight",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-008",
+    "anchor": "corps of caterers",
+    "layer": "vocab",
+    "note": "Corps: an organized team or group working together.",
+    "source": "Merriam-Webster, “corps”, https://www.merriam-webster.com/dictionary/corps",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-009",
+    "anchor": "glistening hors-d’oeuvre",
+    "layer": "vocab",
+    "note": "Hors-d’oeuvre: bite-sized appetizers served before a meal.",
+    "source": "Merriam-Webster, “hors d'oeuvre”, https://www.merriam-webster.com/dictionary/hors%20d%27oeuvre",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-010",
+    "anchor": "salads of harlequin designs",
+    "layer": "vocab",
+    "note": "Harlequin: patterned in bright, contrasting diamond shapes or colors.",
+    "source": "Merriam-Webster, “harlequin”, https://www.merriam-webster.com/dictionary/harlequin",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-011",
+    "anchor": "gins and liquors and with cordials",
+    "layer": "vocab",
+    "note": "Cordials: sweet, flavored alcoholic liqueurs served after dinner.",
+    "source": "Merriam-Webster, “cordial”, https://www.merriam-webster.com/dictionary/cordial",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-012",
+    "anchor": "oboes and trombones and saxophones and viols",
+    "layer": "vocab",
+    "note": "Viols: bowed string instruments; Nick groups orchestral strings with jazz horns.",
+    "source": "Merriam-Webster, “viol”, https://www.merriam-webster.com/dictionary/viol",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-013",
+    "anchor": "shawls beyond the dreams of Castile",
+    "layer": "place",
+    "note": "Castile is a historic kingdom in central Spain; embroidered Spanish silk and lace shawls were prized evening wraps.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Castile”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Castile",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-014",
+    "anchor": "permeate the garden",
+    "layer": "vocab",
+    "note": "Permeate: spread through and fill every part of.",
+    "source": "Merriam-Webster, “permeate”, https://www.merriam-webster.com/dictionary/permeate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-015",
+    "anchor": "casual innuendo",
+    "layer": "vocab",
+    "note": "Innuendo: an indirect hint, usually mocking or suggestive.",
+    "source": "Merriam-Webster, “innuendo”, https://www.merriam-webster.com/dictionary/innuendo",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-016",
+    "anchor": "spilled with prodigality",
+    "layer": "vocab",
+    "note": "Prodigality: reckless, lavish, and unstinting generosity.",
+    "source": "Merriam-Webster, “prodigality”, https://www.merriam-webster.com/dictionary/prodigality",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-017",
+    "anchor": "moving her hands like Frisco",
+    "layer": "allusion",
+    "note": "Joe Frisco (1889–1958), a celebrated American vaudeville jazz dancer known for his derby hat, cigar, and loose-limbed footwork.",
+    "source": "Wikipedia, “Joe Frisco”, https://en.wikipedia.org/wiki/Joe_Frisco",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-018",
+    "anchor": "erroneous news",
+    "layer": "vocab",
+    "note": "Erroneous: mistaken; containing an error.",
+    "source": "Merriam-Webster, “erroneous”, https://www.merriam-webster.com/dictionary/erroneous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-019",
+    "anchor": "Gilda Gray’s understudy from the Follies",
+    "layer": "allusion",
+    "note": "Gilda Gray (1901–1959) popularized the shimmy dance on Broadway in Florenz Ziegfeld’s lavish musical revue, the Ziegfeld Follies.",
+    "source": "Wikipedia, “Gilda Gray”, https://en.wikipedia.org/wiki/Gilda_Gray",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-020",
+    "anchor": "simplicity of heart",
+    "layer": "vocab",
+    "note": "Simplicity: frankness and lack of pretension.",
+    "source": "Merriam-Webster, “simplicity”, https://www.merriam-webster.com/dictionary/simplicity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-021",
+    "anchor": "majestic hand",
+    "layer": "vocab",
+    "note": "Hand: style of personal handwriting.",
+    "source": "Merriam-Webster, “hand”, https://www.merriam-webster.com/dictionary/hand",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-022",
+    "anchor": "white flannels",
+    "layer": "vocab",
+    "note": "Flannels: lightweight wool trousers worn for summer leisure in the 1920s.",
+    "source": "Merriam-Webster, “flannel”, https://www.merriam-webster.com/dictionary/flannel",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-023",
+    "anchor": "swirls and eddies",
+    "layer": "vocab",
+    "note": "Eddies: circular currents moving against the main stream.",
+    "source": "Merriam-Webster, “eddy”, https://www.merriam-webster.com/dictionary/eddy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-024",
+    "anchor": "denied so vehemently",
+    "layer": "vocab",
+    "note": "Vehemently: forcefully and with strong feeling.",
+    "source": "Merriam-Webster, “vehement”, https://www.merriam-webster.com/dictionary/vehement",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-025",
+    "anchor": "slunk off",
+    "layer": "vocab",
+    "note": "Slunk: crept away quietly out of embarrassment.",
+    "source": "Merriam-Webster, “slink”, https://www.merriam-webster.com/dictionary/slink",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-026",
+    "anchor": "address cordial remarks",
+    "layer": "vocab",
+    "note": "Cordial: warm, friendly, and welcoming.",
+    "source": "Merriam-Webster, “cordial”, https://www.merriam-webster.com/dictionary/cordial",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-027",
+    "anchor": "sauntered about the garden",
+    "layer": "vocab",
+    "note": "Sauntered: strolled in a relaxed, unhurried way.",
+    "source": "Merriam-Webster, “saunter”, https://www.merriam-webster.com/dictionary/saunter",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-028",
+    "anchor": "altered",
+    "layer": "vocab",
+    "note": "Altered: tailored or adjusted in size to fit properly.",
+    "source": "Merriam-Webster, “alter”, https://www.merriam-webster.com/dictionary/alter",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-029",
+    "anchor": "gas blue",
+    "layer": "vocab",
+    "note": "Gas blue: a bright, slightly greenish blue like the flame of a gas jet.",
+    "source": "Merriam-Webster, “gas”, https://www.merriam-webster.com/dictionary/gas",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-030",
+    "anchor": "argued Lucille sceptically",
+    "layer": "vocab",
+    "note": "Sceptically: with doubt and disbelief.",
+    "source": "Merriam-Webster, “skeptical”, https://www.merriam-webster.com/dictionary/skeptical",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-031",
+    "anchor": "our credulity",
+    "layer": "vocab",
+    "note": "Credulity: readiness to believe something on thin proof.",
+    "source": "Merriam-Webster, “credulity”, https://www.merriam-webster.com/dictionary/credulity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-032",
+    "anchor": "testimony to the romantic speculation",
+    "layer": "vocab",
+    "note": "Testimony: proof or evidence; speculation: guessing without firm facts.",
+    "source": "Merriam-Webster, “testimony”, https://www.merriam-webster.com/dictionary/testimony",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-033",
+    "anchor": "dignified homogeneity",
+    "layer": "vocab",
+    "note": "Homogeneity: sameness of background and style throughout a group.",
+    "source": "Merriam-Webster, “homogeneity”, https://www.merriam-webster.com/dictionary/homogeneity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-034",
+    "anchor": "staid nobility",
+    "layer": "vocab",
+    "note": "Staid: serious, proper, and unexcitable.",
+    "source": "Merriam-Webster, “staid”, https://www.merriam-webster.com/dictionary/staid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-035",
+    "anchor": "spectroscopic gaiety",
+    "layer": "vocab",
+    "note": "Spectroscopic: glittering with every bright color of the spectrum.",
+    "source": "Merriam-Webster, “spectroscope”, https://www.merriam-webster.com/dictionary/spectroscope",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-036",
+    "anchor": "Gothic library",
+    "layer": "vocab",
+    "note": "Gothic: built in a medieval European style with pointed arches and dark carved wood.",
+    "source": "Merriam-Webster, “Gothic”, https://www.merriam-webster.com/dictionary/Gothic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-037",
+    "anchor": "demanded impetuously",
+    "layer": "vocab",
+    "note": "Impetuously: suddenly, with rash energy.",
+    "source": "Merriam-Webster, “impetuous”, https://www.merriam-webster.com/dictionary/impetuous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-038",
+    "anchor": "needn’t bother to ascertain",
+    "layer": "vocab",
+    "note": "Ascertain: to find out for certain.",
+    "source": "Merriam-Webster, “ascertain”, https://www.merriam-webster.com/dictionary/ascertain",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-039",
+    "anchor": "Stoddard Lectures",
+    "layer": "allusion",
+    "note": "John L. Stoddard’s Lectures (1897–1898), a popular fifteen-volume set of illustrated travel talks found in middle-class parlors.",
+    "source": "Wikipedia, “John Lawson Stoddard”, https://en.wikipedia.org/wiki/John_Lawson_Stoddard",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-040",
+    "anchor": "a bona-fide piece",
+    "layer": "vocab",
+    "note": "Bona fide: genuine and real, not fake.",
+    "source": "Merriam-Webster, “bona fide”, https://www.merriam-webster.com/dictionary/bona%20fide",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-041",
+    "anchor": "a regular Belasco",
+    "layer": "allusion",
+    "note": "David Belasco (1853–1931), Broadway theatrical producer renowned for building hyper-realistic stage sets down to tiny props.",
+    "source": "Wikipedia, “David Belasco”, https://en.wikipedia.org/wiki/David_Belasco",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-042",
+    "anchor": "didn’t cut the pages",
+    "layer": "history",
+    "note": "Books printed on large folded sheets arrived with edges joined; readers slit them open with a paper knife, so uncut pages proved nobody read them.",
+    "source": "Merriam-Webster, “uncut”, https://www.merriam-webster.com/dictionary/uncut",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-043",
+    "anchor": "tortuously, fashionably",
+    "layer": "vocab",
+    "note": "Tortuously: with twisted, awkward turns.",
+    "source": "Merriam-Webster, “tortuous”, https://www.merriam-webster.com/dictionary/tortuous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-044",
+    "anchor": "burden of the banjo or the traps",
+    "layer": "vocab",
+    "note": "Traps: a drummer’s set of percussion instruments, such as snare, cymbals, and woodblocks.",
+    "source": "Merriam-Webster, “trap”, https://www.merriam-webster.com/dictionary/trap",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-045",
+    "anchor": "hilarity had increased",
+    "layer": "vocab",
+    "note": "Hilarity: noisy merriment and laughter.",
+    "source": "Merriam-Webster, “hilarity”, https://www.merriam-webster.com/dictionary/hilarity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-046",
+    "anchor": "a notorious contralto",
+    "layer": "vocab",
+    "note": "Notorious: widely known, usually for scandal; contralto: the lowest female singing voice.",
+    "source": "Merriam-Webster, “contralto”, https://www.merriam-webster.com/dictionary/contralto",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-047",
+    "anchor": "vacuous bursts of laughter",
+    "layer": "vocab",
+    "note": "Vacuous: empty-headed, foolish, and lacking thought.",
+    "source": "Merriam-Webster, “vacuous”, https://www.merriam-webster.com/dictionary/vacuous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-048",
+    "anchor": "upon the slightest provocation",
+    "layer": "vocab",
+    "note": "Provocation: something that sets off a reaction or outburst.",
+    "source": "Merriam-Webster, “provocation”, https://www.merriam-webster.com/dictionary/provocation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-049",
+    "anchor": "At a lull",
+    "layer": "vocab",
+    "note": "Lull: a brief pause or quiet interval.",
+    "source": "Merriam-Webster, “lull”, https://www.merriam-webster.com/dictionary/lull",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-050",
+    "anchor": "First Division during the war",
+    "layer": "history",
+    "note": "The U.S. Army’s 1st Division was the first American division sent to France in 1917, including the 16th and 28th Infantry Regiments.",
+    "source": "Wikipedia, “1st Infantry Division (United States)”, https://en.wikipedia.org/wiki/1st_Infantry_Division_(United_States)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-051",
+    "anchor": "Twenty-eighth Infantry",
+    "layer": "history",
+    "note": "Regiment of the U.S. 1st Division that captured Cantigny in May 1918 and fought through the Argonne offensive.",
+    "source": "Wikipedia, “1st Infantry Division (United States)”, https://en.wikipedia.org/wiki/1st_Infantry_Division_(United_States)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-052",
+    "anchor": "bought a hydroplane",
+    "layer": "vocab",
+    "note": "Hydroplane: an early seaplane able to take off from and land on water.",
+    "source": "Merriam-Webster, “hydroplane”, https://www.merriam-webster.com/dictionary/hydroplane",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-053",
+    "anchor": "go with me, old sport",
+    "layer": "vocab",
+    "note": "Old sport: British-sounding friendly address meaning old pal or friend.",
+    "source": "Merriam-Webster, “sport”, https://www.merriam-webster.com/dictionary/sport",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-054",
+    "anchor": "irresistible prejudice",
+    "layer": "vocab",
+    "note": "Prejudice: here, a strong favorable leaning toward someone.",
+    "source": "Merriam-Webster, “prejudice”, https://www.merriam-webster.com/dictionary/prejudice",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-055",
+    "anchor": "young roughneck",
+    "layer": "vocab",
+    "note": "Roughneck: a rough, tough, unpolished man.",
+    "source": "Merriam-Webster, “roughneck”, https://www.merriam-webster.com/dictionary/roughneck",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-056",
+    "anchor": "constrained to assure",
+    "layer": "vocab",
+    "note": "Constrained: compelled or forced by politeness.",
+    "source": "Merriam-Webster, “constrain”, https://www.merriam-webster.com/dictionary/constrain",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-057",
+    "anchor": "florid and corpulent person",
+    "layer": "vocab",
+    "note": "Florid: flushed red in the face; corpulent: heavily built or stout.",
+    "source": "Merriam-Webster, “corpulent”, https://www.merriam-webster.com/dictionary/corpulent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-058",
+    "anchor": "an Oxford man",
+    "layer": "place",
+    "note": "A graduate or student of the University of Oxford in England, founded by the twelfth century.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Oxford”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Oxford",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-059",
+    "anchor": "swamps of Louisiana",
+    "layer": "place",
+    "note": "Southern U.S. state on the Gulf of Mexico at the mouth of the Mississippi River, noted for coastal bayous and marshes.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Louisiana”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Louisiana",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-060",
+    "anchor": "lower East Side of New York",
+    "layer": "place",
+    "note": "Dense working-class neighborhood in southeastern Manhattan near the East River, home to generations of European immigrants.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “New York City”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_York_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-061",
+    "anchor": "provincial inexperience",
+    "layer": "vocab",
+    "note": "Provincial: narrow and unsophisticated, like someone from a small town.",
+    "source": "Merriam-Webster, “provincial”, https://www.merriam-webster.com/dictionary/provincial",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-062",
+    "anchor": "distaste for the concrete",
+    "layer": "vocab",
+    "note": "Concrete: specific, solid facts rather than vague generalities.",
+    "source": "Merriam-Webster, “concrete”, https://www.merriam-webster.com/dictionary/concrete",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-063",
+    "anchor": "the echolalia of the garden",
+    "layer": "vocab",
+    "note": "Echolalia: meaningless babble or repetition of sounds.",
+    "source": "Merriam-Webster, “echolalia”, https://www.merriam-webster.com/dictionary/echolalia",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-064",
+    "anchor": "Carnegie Hall",
+    "layer": "place",
+    "note": "Famous New York concert hall at Seventh Avenue and 57th Street, opened in 1891 with funding from Andrew Carnegie.",
+    "source": "Wikipedia, “Carnegie Hall”, https://en.wikipedia.org/wiki/Carnegie_Hall",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-065",
+    "anchor": "jovial condescension",
+    "layer": "vocab",
+    "note": "Condescension: a patronizing air of talking down from above.",
+    "source": "Merriam-Webster, “condescension”, https://www.merriam-webster.com/dictionary/condescension",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-066",
+    "anchor": "concluded lustily",
+    "layer": "vocab",
+    "note": "Lustily: loudly and with full vigor.",
+    "source": "Merriam-Webster, “lusty”, https://www.merriam-webster.com/dictionary/lusty",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-067",
+    "anchor": "fraternal hilarity",
+    "layer": "vocab",
+    "note": "Fraternal: warmly brotherly, friendly, and chummy.",
+    "source": "Merriam-Webster, “fraternal”, https://www.merriam-webster.com/dictionary/fraternal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-068",
+    "anchor": "puppyish, convivial way",
+    "layer": "vocab",
+    "note": "Convivial: fond of drinking, feasting, and merry company.",
+    "source": "Merriam-Webster, “convivial”, https://www.merriam-webster.com/dictionary/convivial",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-069",
+    "anchor": "French bob",
+    "layer": "history",
+    "note": "Short 1920s women’s hairstyle trimmed above the jaw with straight bangs across the forehead, worn by flappers.",
+    "source": "Merriam-Webster, “bob”, https://www.merriam-webster.com/dictionary/bob",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-070",
+    "anchor": "a jauntiness",
+    "layer": "vocab",
+    "note": "Jauntiness: lively, confident, carefree style.",
+    "source": "Merriam-Webster, “jaunty”, https://www.merriam-webster.com/dictionary/jaunty",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-071",
+    "anchor": "obstetrical conversation",
+    "layer": "vocab",
+    "note": "Obstetrical: having to do with childbirth; Nick’s dry word for an overly intimate talk.",
+    "source": "Merriam-Webster, “obstetrics”, https://www.merriam-webster.com/dictionary/obstetrics",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-072",
+    "anchor": "decided, ineptly",
+    "layer": "vocab",
+    "note": "Ineptly: awkwardly and without skill or sense.",
+    "source": "Merriam-Webster, “inept”, https://www.merriam-webster.com/dictionary/inept",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-073",
+    "anchor": "quavering soprano",
+    "layer": "vocab",
+    "note": "Quavering: shaking or trembling in voice.",
+    "source": "Merriam-Webster, “quaver”, https://www.merriam-webster.com/dictionary/quaver",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-074",
+    "anchor": "slow black rivulets",
+    "layer": "vocab",
+    "note": "Rivulets: tiny, thin trickling streams.",
+    "source": "Merriam-Webster, “rivulet”, https://www.merriam-webster.com/dictionary/rivulet",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-075",
+    "anchor": "deep vinous sleep",
+    "layer": "vocab",
+    "note": "Vinous: brought on by drinking wine.",
+    "source": "Merriam-Webster, “vinous”, https://www.merriam-webster.com/dictionary/vinous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-076",
+    "anchor": "rent asunder by dissension",
+    "layer": "vocab",
+    "note": "Rent asunder: torn apart; dissension: bitter quarreling.",
+    "source": "Merriam-Webster, “dissension”, https://www.merriam-webster.com/dictionary/dissension",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-077",
+    "anchor": "deplorably sober men",
+    "layer": "vocab",
+    "note": "Deplorably: shockingly or regrettably (used humorously here).",
+    "source": "Merriam-Webster, “deplorable”, https://www.merriam-webster.com/dictionary/deplorable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-078",
+    "anchor": "highly indignant wives",
+    "layer": "vocab",
+    "note": "Indignant: angry over what feels unfair.",
+    "source": "Merriam-Webster, “indignant”, https://www.merriam-webster.com/dictionary/indignant",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-079",
+    "anchor": "such malevolence",
+    "layer": "vocab",
+    "note": "Malevolence: active ill will or spite.",
+    "source": "Merriam-Webster, “malevolence”, https://www.merriam-webster.com/dictionary/malevolence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-080",
+    "anchor": "repeated abstractedly",
+    "layer": "vocab",
+    "note": "Abstractedly: lost in thought; absentmindedly.",
+    "source": "Merriam-Webster, “abstracted”, https://www.merriam-webster.com/dictionary/abstracted",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-081",
+    "anchor": "tantalizing you",
+    "layer": "vocab",
+    "note": "Tantalizing: teasing with something interesting just out of reach.",
+    "source": "Merriam-Webster, “tantalize”, https://www.merriam-webster.com/dictionary/tantalize",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-082",
+    "anchor": "he enjoined me",
+    "layer": "vocab",
+    "note": "Enjoined: urged or ordered earnestly.",
+    "source": "Merriam-Webster, “enjoin”, https://www.merriam-webster.com/dictionary/enjoin",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-083",
+    "anchor": "bizarre and tumultuous scene",
+    "layer": "vocab",
+    "note": "Tumultuous: noisy, chaotic, and disorderly.",
+    "source": "Merriam-Webster, “tumultuous”, https://www.merriam-webster.com/dictionary/tumultuous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-084",
+    "anchor": "shorn of one wheel",
+    "layer": "vocab",
+    "note": "Shorn: sheared or torn cleanly off.",
+    "source": "Merriam-Webster, “shear”, https://www.merriam-webster.com/dictionary/shear",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-085",
+    "anchor": "sharp jut of a wall",
+    "layer": "vocab",
+    "note": "Jut: a part that sticks sharply out.",
+    "source": "Merriam-Webster, “jut”, https://www.merriam-webster.com/dictionary/jut",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-086",
+    "anchor": "discordant din",
+    "layer": "vocab",
+    "note": "Discordant: clashing and harsh to the ear; din: loud, steady uproar.",
+    "source": "Merriam-Webster, “discordant”, https://www.merriam-webster.com/dictionary/discordant",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-087",
+    "anchor": "in a long duster",
+    "layer": "history",
+    "note": "Duster: a lightweight ankle-length coat worn by motorists in open cars to keep road dust off their clothes.",
+    "source": "Merriam-Webster, “duster”, https://www.merriam-webster.com/dictionary/duster",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-088",
+    "anchor": "explained indignantly",
+    "layer": "vocab",
+    "note": "Indignantly: angrily, as if unfairly accused.",
+    "source": "Merriam-Webster, “indignant”, https://www.merriam-webster.com/dictionary/indignant",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-089",
+    "anchor": "pawing tentatively",
+    "layer": "vocab",
+    "note": "Tentatively: hesitantly, cautiously, and uncertainly.",
+    "source": "Merriam-Webster, “tentative”, https://www.merriam-webster.com/dictionary/tentative",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-090",
+    "anchor": "the apparition stood swaying",
+    "layer": "vocab",
+    "note": "Apparition: a sudden, ghostlike figure appearing out of nowhere.",
+    "source": "Merriam-Webster, “apparition”, https://www.merriam-webster.com/dictionary/apparition",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-091",
+    "anchor": "amputated wheel",
+    "layer": "vocab",
+    "note": "Amputated: cut or snapped cleanly off.",
+    "source": "Merriam-Webster, “amputate”, https://www.merriam-webster.com/dictionary/amputate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-092",
+    "anchor": "caterwauling horns",
+    "layer": "vocab",
+    "note": "Caterwauling: making a shrill, wailing screech like cats fighting.",
+    "source": "Merriam-Webster, “caterwaul”, https://www.merriam-webster.com/dictionary/caterwaul",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-093",
+    "anchor": "endowing with complete isolation",
+    "layer": "vocab",
+    "note": "Endowing: wrapping or giving as a lasting quality.",
+    "source": "Merriam-Webster, “endow”, https://www.merriam-webster.com/dictionary/endow",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-094",
+    "anchor": "white chasms of lower New York",
+    "layer": "place",
+    "note": "The Financial District at the southern tip of Manhattan, where tall marble and limestone skyscrapers flank narrow streets.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “New York City”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_York_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-095",
+    "anchor": "Probity Trust",
+    "layer": "vocab",
+    "note": "Probity: strict honesty and uprightness; here the fictional name of Nick’s New York bond firm.",
+    "source": "Merriam-Webster, “probity”, https://www.merriam-webster.com/dictionary/probity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-096",
+    "anchor": "lived in Jersey City",
+    "layer": "place",
+    "note": "Industrial city in New Jersey directly across the Hudson River from lower Manhattan, linked by ferries and tunnels.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Jersey City”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jersey_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-097",
+    "anchor": "the Yale Club",
+    "layer": "place",
+    "note": "Private social club on Vanderbilt Avenue and 44th Street in Midtown Manhattan for Yale University graduates.",
+    "source": "Wikipedia, “The Yale Club of New York City”, https://en.wikipedia.org/wiki/The_Yale_Club_of_New_York_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-098",
+    "anchor": "old Murray Hill Hotel",
+    "layer": "place",
+    "note": "Grand nineteenth-century hotel on Park Avenue at 40th Street in Midtown Manhattan, opened in 1884.",
+    "source": "Wikipedia, “Murray Hill Hotel (New York City)”, https://en.wikipedia.org/wiki/Murray_Hill_Hotel_(New_York_City)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-099",
+    "anchor": "most poignant moments",
+    "layer": "vocab",
+    "note": "Poignant: deeply touching or bittersweet.",
+    "source": "Merriam-Webster, “poignant”, https://www.merriam-webster.com/dictionary/poignant",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-100",
+    "anchor": "dark lanes of the Forties",
+    "layer": "place",
+    "note": "Midtown Manhattan cross streets from 40th to 49th Street around Broadway, home to New York’s theater district.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “New York City”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_York_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-101",
+    "anchor": "unintelligible circles",
+    "layer": "vocab",
+    "note": "Unintelligible: impossible to read or make sense of.",
+    "source": "Merriam-Webster, “unintelligible”, https://www.merriam-webster.com/dictionary/unintelligible",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-102",
+    "anchor": "most affectations",
+    "layer": "vocab",
+    "note": "Affectations: artificial manners put on to impress others.",
+    "source": "Merriam-Webster, “affectation”, https://www.merriam-webster.com/dictionary/affectation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-103",
+    "anchor": "up in Warwick",
+    "layer": "place",
+    "note": "Town in Orange County, New York, in the lower Hudson Valley northwest of New York City.",
+    "source": "Wikipedia, “Warwick, New York”, https://en.wikipedia.org/wiki/Warwick,_New_York",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-104",
+    "anchor": "retracted his statement",
+    "layer": "vocab",
+    "note": "Retracted: took back an earlier claim or accusation.",
+    "source": "Merriam-Webster, “retract”, https://www.merriam-webster.com/dictionary/retract",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-105",
+    "anchor": "any divergence from a code",
+    "layer": "vocab",
+    "note": "Divergence: a departure or straying away from an expected standard.",
+    "source": "Merriam-Webster, “divergence”, https://www.merriam-webster.com/dictionary/divergence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-106",
+    "anchor": "incurably dishonest",
+    "layer": "vocab",
+    "note": "Incurably: beyond hope of change or cure.",
+    "source": "Merriam-Webster, “incurable”, https://www.merriam-webster.com/dictionary/incurable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-107",
+    "anchor": "dealing in subterfuges",
+    "layer": "vocab",
+    "note": "Subterfuges: tricks or deceptive excuses used to escape blame.",
+    "source": "Merriam-Webster, “subterfuge”, https://www.merriam-webster.com/dictionary/subterfuge",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-108",
+    "anchor": "cool, insolent smile",
+    "layer": "vocab",
+    "note": "Insolent: boldly rude and disrespectful.",
+    "source": "Merriam-Webster, “insolent”, https://www.merriam-webster.com/dictionary/insolent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-109",
+    "anchor": "cardinal virtues",
+    "layer": "vocab",
+    "note": "Cardinal virtues: chief moral virtues (traditionally prudence, justice, temperance, and courage).",
+    "source": "Merriam-Webster, “cardinal virtue”, https://www.merriam-webster.com/dictionary/cardinal%20virtue",
+    "status": "draft",
+    "checker": null
+  }
+]

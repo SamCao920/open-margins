@@ -1,0 +1,749 @@
+[
+  {
+    "id": "ch9-001",
+    "anchor": "adventitious authority",
+    "layer": "vocab",
+    "note": "Adventitious: coming by accident from outside rather than true knowledge.",
+    "source": "Merriam-Webster, “adventitious”, https://www.merriam-webster.com/dictionary/adventitious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-002",
+    "anchor": "circumstantial, eager",
+    "layer": "vocab",
+    "note": "Circumstantial: packed with specific, realistic-sounding details.",
+    "source": "Merriam-Webster, “circumstantial”, https://www.merriam-webster.com/dictionary/circumstantial",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-003",
+    "anchor": "racy pasquinade",
+    "layer": "vocab",
+    "note": "Pasquinade: a sharp, mocking public satire or lampoon.",
+    "source": "Merriam-Webster, “pasquinade”, https://www.merriam-webster.com/dictionary/pasquinade",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-004",
+    "anchor": "every surmise about him",
+    "layer": "vocab",
+    "note": "Surmise: a guess made without firm evidence.",
+    "source": "Merriam-Webster, “surmise”, https://www.merriam-webster.com/dictionary/surmise",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-005",
+    "anchor": "request seemed superfluous",
+    "layer": "vocab",
+    "note": "Superfluous: unnecessary; more than needed.",
+    "source": "Merriam-Webster, “superfluous”, https://www.merriam-webster.com/dictionary/superfluous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-006",
+    "anchor": "scornful solidarity",
+    "layer": "vocab",
+    "note": "Solidarity: firm unity and loyalty between allies.",
+    "source": "Merriam-Webster, “solidarity”, https://www.merriam-webster.com/dictionary/solidarity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-007",
+    "anchor": "hasty addenda beneath",
+    "layer": "vocab",
+    "note": "Addenda: extra notes or items added at the end (plural of addendum).",
+    "source": "Merriam-Webster, “addendum”, https://www.merriam-webster.com/dictionary/addendum",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-008",
+    "anchor": "these hick towns",
+    "layer": "vocab",
+    "note": "Hick: slang for a small, unsophisticated country town.",
+    "source": "Merriam-Webster, “hick”, https://www.merriam-webster.com/dictionary/hick",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-009",
+    "anchor": "town in Minnesota",
+    "layer": "place",
+    "note": "North-central U.S. state bordering Lake Superior and the upper Mississippi River, largely agricultural and Scandinavian-settled.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Minnesota”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Minnesota",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-010",
+    "anchor": "long cheap ulster",
+    "layer": "vocab",
+    "note": "Ulster: a long, loose heavy overcoat made of rough wool.",
+    "source": "Merriam-Webster, “ulster”, https://www.merriam-webster.com/dictionary/ulster",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-011",
+    "anchor": "sparse grey beard",
+    "layer": "vocab",
+    "note": "Sparse: thin, scattered, and scantily grown.",
+    "source": "Merriam-Webster, “sparse”, https://www.merriam-webster.com/dictionary/sparse",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-012",
+    "anchor": "unpunctual tears",
+    "layer": "vocab",
+    "note": "Unpunctual: coming late or irregularly, out of time.",
+    "source": "Merriam-Webster, “unpunctual”, https://www.merriam-webster.com/dictionary/unpunctual",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-013",
+    "anchor": "had been deferred",
+    "layer": "vocab",
+    "note": "Deferred: postponed until a later time.",
+    "source": "Merriam-Webster, “defer”, https://www.merriam-webster.com/dictionary/defer",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-014",
+    "anchor": "James J. Hill",
+    "layer": "history",
+    "note": "James Jerome Hill (1838–1916), Minnesota railroad magnate called the “Empire Builder” for building the Great Northern Railway across the Northwest.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Hill, James J.”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hill%2C_James_J.",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-015",
+    "anchor": "embroidered coverlet",
+    "layer": "vocab",
+    "note": "Coverlet: a decorative top bedspread.",
+    "source": "Merriam-Webster, “coverlet”, https://www.merriam-webster.com/dictionary/coverlet",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-016",
+    "anchor": "up here in Greenwich",
+    "layer": "place",
+    "note": "Wealthy coastal town in southwestern Connecticut just across the New York state border, known for estates and country clubs.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Greenwich (Connecticut)”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Greenwich_%28Connecticut%29",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-017",
+    "anchor": "I ejaculated",
+    "layer": "vocab",
+    "note": "Ejaculated: cried out or exclaimed suddenly.",
+    "source": "Merriam-Webster, “ejaculate”, https://www.merriam-webster.com/dictionary/ejaculate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-018",
+    "anchor": "“The Swastika Holding Company,”",
+    "layer": "history",
+    "note": "In early 1920s America, before the Nazi regime in Germany, the swastika was still used commercially as an ancient good-luck symbol.",
+    "source": "Wikipedia, “Swastika”, https://en.wikipedia.org/wiki/Swastika",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-019",
+    "anchor": "whistle “The Rosary,”",
+    "layer": "allusion",
+    "note": "Widely popular sentimental 1898 song by American composer Ethelbert Nevin and lyricist Robert Cameron Rogers.",
+    "source": "Wikipedia, “The Rosary”, https://en.wikipedia.org/wiki/The_Rosary",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-020",
+    "anchor": "up to Albany",
+    "layer": "place",
+    "note": "Capital of New York State, situated on the west bank of the Hudson River about 150 miles north of New York City.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Albany (New York)”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Albany_%28New_York%29",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-021",
+    "anchor": "two bulbous fingers",
+    "layer": "vocab",
+    "note": "Bulbous: swollen and rounded like a plant bulb.",
+    "source": "Merriam-Webster, “bulbous”, https://www.merriam-webster.com/dictionary/bulbous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-022",
+    "anchor": "called Hopalong Cassidy",
+    "layer": "allusion",
+    "note": "Popular 1910 Western novel by Clarence E. Mulford starring cowboy hero Hopalong Cassidy; Fitzgerald places a 1906 schedule inside it.",
+    "source": "Wikipedia, “Hopalong Cassidy”, https://en.wikipedia.org/wiki/Hopalong_Cassidy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-023",
+    "anchor": "last flyleaf",
+    "layer": "vocab",
+    "note": "Flyleaf: a blank page at the front or back of a bound book.",
+    "source": "Merriam-Webster, “flyleaf”, https://www.merriam-webster.com/dictionary/flyleaf",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-024",
+    "anchor": "Practise elocution, poise",
+    "layer": "vocab",
+    "note": "Elocution: clear, forceful public speaking; poise: calm self-possession.",
+    "source": "Merriam-Webster, “elocution”, https://www.merriam-webster.com/dictionary/elocution",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-025",
+    "anchor": "old dim Union Station",
+    "layer": "place",
+    "note": "Chicago’s main downtown passenger railroad terminal on the Chicago River, where western and northern trains departed.",
+    "source": "Wikipedia, “Chicago Union Station”, https://en.wikipedia.org/wiki/Chicago_Union_Station",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-026",
+    "anchor": "Chicago, Milwaukee and St. Paul railroad",
+    "layer": "history",
+    "note": "Major midwestern railway, known as the Milwaukee Road, linking Chicago across Wisconsin and Minnesota to the Pacific.",
+    "source": "Wikipedia, “Milwaukee Road”, https://en.wikipedia.org/wiki/Milwaukee_Road",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-027",
+    "anchor": "small Wisconsin stations",
+    "layer": "place",
+    "note": "North-central United States state bordering both Lake Michigan and Lake Superior, between Illinois and Minnesota.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Wisconsin”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Wisconsin",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-028",
+    "anchor": "sharp wild brace",
+    "layer": "vocab",
+    "note": "Brace: a crisp, energizing sting or tonic of cold air.",
+    "source": "Merriam-Webster, “brace”, https://www.merriam-webster.com/dictionary/brace",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-029",
+    "anchor": "the cold vestibules",
+    "layer": "vocab",
+    "note": "Vestibules: enclosed entrance platforms connecting railway passenger cars.",
+    "source": "Merriam-Webster, “vestibule”, https://www.merriam-webster.com/dictionary/vestibule",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-030",
+    "anchor": "a little complacent",
+    "layer": "vocab",
+    "note": "Complacent: comfortably pleased with one’s own standing.",
+    "source": "Merriam-Webster, “complacent”, https://www.merriam-webster.com/dictionary/complacent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-031",
+    "anchor": "beyond the Ohio",
+    "layer": "place",
+    "note": "The Ohio River, flowing west from Pittsburgh to the Mississippi and forming the border between Midwestern and Southern states.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Ohio River”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Ohio_River",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-032",
+    "anchor": "interminable inquisitions",
+    "layer": "vocab",
+    "note": "Inquisitions: harsh, prying questioning into other people’s lives.",
+    "source": "Merriam-Webster, “inquisition”, https://www.merriam-webster.com/dictionary/inquisition",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-033",
+    "anchor": "night scene by El Greco",
+    "layer": "allusion",
+    "note": "Doménikos Theotokópoulos (c. 1541–1614), called El Greco, Spanish Renaissance painter known for dramatic dark skies and elongated figures, as in View of Toledo.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Greco, El”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Greco%2C_El",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-034",
+    "anchor": "lustreless moon",
+    "layer": "vocab",
+    "note": "Lustreless: dull, dim, and lacking any shine.",
+    "source": "Merriam-Webster, “lusterless”, https://www.merriam-webster.com/dictionary/lusterless",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-035",
+    "anchor": "obliging and indifferent sea",
+    "layer": "vocab",
+    "note": "Indifferent: uncaring and showing no preference.",
+    "source": "Merriam-Webster, “indifferent”, https://www.merriam-webster.com/dictionary/indifferent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-036",
+    "anchor": "provincial squeamishness",
+    "layer": "vocab",
+    "note": "Squeamishness: fussy moral sensitivity or easy disgust.",
+    "source": "Merriam-Webster, “squeamish”, https://www.merriam-webster.com/dictionary/squeamish",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-037",
+    "anchor": "for Dutch sailors’ eyes",
+    "layer": "history",
+    "note": "English navigator Henry Hudson explored New York Harbor for the Dutch in 1609, and Dutch settlers colonized Manhattan and western Long Island in the 1620s.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Hudson, Henry”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hudson%2C_Henry",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-038",
+    "anchor": "once pandered",
+    "layer": "vocab",
+    "note": "Pandered: catered to another’s wishes or dreams.",
+    "source": "Merriam-Webster, “pander”, https://www.merriam-webster.com/dictionary/pander",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-039",
+    "anchor": "transitory enchanted moment",
+    "layer": "vocab",
+    "note": "Transitory: brief and soon passing away.",
+    "source": "Merriam-Webster, “transitory”, https://www.merriam-webster.com/dictionary/transitory",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-040",
+    "anchor": "aesthetic contemplation",
+    "layer": "vocab",
+    "note": "Aesthetic: concerned with beauty; contemplation: deep, quiet gazing.",
+    "source": "Merriam-Webster, “aesthetic”, https://www.merriam-webster.com/dictionary/aesthetic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-041",
+    "anchor": "something commensurate",
+    "layer": "vocab",
+    "note": "Commensurate: matching in size, scale, or measure.",
+    "source": "Merriam-Webster, “commensurate”, https://www.merriam-webster.com/dictionary/commensurate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-042",
+    "anchor": "vast obscurity",
+    "layer": "vocab",
+    "note": "Obscurity: deep darkness where shapes cannot be seen.",
+    "source": "Merriam-Webster, “obscurity”, https://www.merriam-webster.com/dictionary/obscurity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-043",
+    "anchor": "the orgiastic future",
+    "layer": "vocab",
+    "note": "Orgiastic: marked by wild, intense, ecstatic longing or excitement.",
+    "source": "Merriam-Webster, “orgiastic”, https://www.merriam-webster.com/dictionary/orgiastic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-044",
+    "anchor": "recedes before us",
+    "layer": "vocab",
+    "note": "Recedes: draws back or moves farther out of reach.",
+    "source": "Merriam-Webster, “recede”, https://www.merriam-webster.com/dictionary/recede",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-045",
+    "anchor": "endless drill",
+    "layer": "vocab",
+    "note": "Drill: a strict, wearing, repetitive routine.",
+    "source": "Merriam-Webster, “drill”, https://www.merriam-webster.com/dictionary/drill",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-046",
+    "anchor": "deranged by grief",
+    "layer": "vocab",
+    "note": "Deranged: driven temporarily out of one’s right mind.",
+    "source": "Merriam-Webster, “deranged”, https://www.merriam-webster.com/dictionary/deranged",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-047",
+    "anchor": "remote and unessential",
+    "layer": "vocab",
+    "note": "Unessential: minor, side-issue, and unimportant.",
+    "source": "Merriam-Webster, “unessential”, https://www.merriam-webster.com/dictionary/unessential",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-048",
+    "anchor": "called her instinctively",
+    "layer": "vocab",
+    "note": "Instinctively: by immediate impulse, without stopping to think.",
+    "source": "Merriam-Webster, “instinctively”, https://www.merriam-webster.com/dictionary/instinctively",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-049",
+    "anchor": "reassure him",
+    "layer": "vocab",
+    "note": "Reassure: calm someone’s fears and restore confidence.",
+    "source": "Merriam-Webster, “reassure”, https://www.merriam-webster.com/dictionary/reassure",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-050",
+    "anchor": "chance visitors",
+    "layer": "vocab",
+    "note": "Chance: accidental; arriving without any plan.",
+    "source": "Merriam-Webster, “chance”, https://www.merriam-webster.com/dictionary/chance",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-051",
+    "anchor": "went reluctantly away",
+    "layer": "vocab",
+    "note": "Reluctantly: unwillingly, hesitating to leave.",
+    "source": "Merriam-Webster, “reluctantly”, https://www.merriam-webster.com/dictionary/reluctantly",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-052",
+    "anchor": "ghastly surprise",
+    "layer": "vocab",
+    "note": "Ghastly: horrifying, dreadful, and shocking.",
+    "source": "Merriam-Webster, “ghastly”, https://www.merriam-webster.com/dictionary/ghastly",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-053",
+    "anchor": "awed pride",
+    "layer": "vocab",
+    "note": "Awed: filled with wondering, respectful amazement.",
+    "source": "Merriam-Webster, “awed”, https://www.merriam-webster.com/dictionary/awed",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-054",
+    "anchor": "said, uncomfortably",
+    "layer": "vocab",
+    "note": "Uncomfortably: uneasily, shifting with awkwardness.",
+    "source": "Merriam-Webster, “uncomfortably”, https://www.merriam-webster.com/dictionary/uncomfortably",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-055",
+    "anchor": "fumbled at",
+    "layer": "vocab",
+    "note": "Fumbled: handled clumsily with uncertain fingers.",
+    "source": "Merriam-Webster, “fumble”, https://www.merriam-webster.com/dictionary/fumble",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-056",
+    "anchor": "sightseeing crowd",
+    "layer": "vocab",
+    "note": "Sightseeing: visiting places out of idle curiosity.",
+    "source": "Merriam-Webster, “sightseeing”, https://www.merriam-webster.com/dictionary/sightseeing",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-057",
+    "anchor": "broke out hastily",
+    "layer": "vocab",
+    "note": "Hastily: quickly and without stopping to think.",
+    "source": "Merriam-Webster, “hastily”, https://www.merriam-webster.com/dictionary/hastily",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-058",
+    "anchor": "unrestrained “Huh!”",
+    "layer": "vocab",
+    "note": "Unrestrained: held back by no polite check.",
+    "source": "Merriam-Webster, “unrestrained”, https://www.merriam-webster.com/dictionary/unrestrained",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-059",
+    "anchor": "sneer most bitterly",
+    "layer": "vocab",
+    "note": "Bitterly: with sharp resentment and anger.",
+    "source": "Merriam-Webster, “bitterly”, https://www.merriam-webster.com/dictionary/bitterly",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-060",
+    "anchor": "behind a partition",
+    "layer": "vocab",
+    "note": "Partition: a thin interior wall dividing an office space.",
+    "source": "Merriam-Webster, “partition”, https://www.merriam-webster.com/dictionary/partition",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-061",
+    "anchor": "scrutinized me",
+    "layer": "vocab",
+    "note": "Scrutinized: looked over closely and suspiciously.",
+    "source": "Merriam-Webster, “scrutinize”, https://www.merriam-webster.com/dictionary/scrutinize",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-062",
+    "anchor": "black hostile eyes",
+    "layer": "vocab",
+    "note": "Hostile: unfriendly, cold, and guarded.",
+    "source": "Merriam-Webster, “hostile”, https://www.merriam-webster.com/dictionary/hostile",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-063",
+    "anchor": "tunelessly, inside",
+    "layer": "vocab",
+    "note": "Tunelessly: off-key and lacking any real melody.",
+    "source": "Merriam-Webster, “tuneless”, https://www.merriam-webster.com/dictionary/tuneless",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-064",
+    "anchor": "reverent voice",
+    "layer": "vocab",
+    "note": "Reverent: deeply respectful and solemn.",
+    "source": "Merriam-Webster, “reverent”, https://www.merriam-webster.com/dictionary/reverent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-065",
+    "anchor": "so hard up",
+    "layer": "vocab",
+    "note": "Hard up: short of money and in financial trouble.",
+    "source": "Merriam-Webster, “hard up”, https://www.merriam-webster.com/dictionary/hard%20up",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-066",
+    "anchor": "for another minute, lingeringly",
+    "layer": "vocab",
+    "note": "Lingeringly: slowly, as if reluctant to let go.",
+    "source": "Merriam-Webster, “lingeringly”, https://www.merriam-webster.com/dictionary/lingeringly",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-067",
+    "anchor": "a name, indecipherable",
+    "layer": "vocab",
+    "note": "Indecipherable: impossible to read or make out.",
+    "source": "Merriam-Webster, “indecipherable”, https://www.merriam-webster.com/dictionary/indecipherable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-068",
+    "anchor": "General Resolves",
+    "layer": "vocab",
+    "note": "Resolves: firm promises or decisions made to oneself.",
+    "source": "Merriam-Webster, “resolve”, https://www.merriam-webster.com/dictionary/resolve",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-069",
+    "anchor": "look involuntarily",
+    "layer": "vocab",
+    "note": "Involuntarily: automatically, without choosing to.",
+    "source": "Merriam-Webster, “involuntarily”, https://www.merriam-webster.com/dictionary/involuntarily",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-070",
+    "anchor": "protecting canvas",
+    "layer": "vocab",
+    "note": "Canvas: heavy, durable, tightly woven cloth.",
+    "source": "Merriam-Webster, “canvas”, https://www.merriam-webster.com/dictionary/canvas",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-071",
+    "anchor": "without resentment",
+    "layer": "vocab",
+    "note": "Resentment: bitter anger over unfair treatment.",
+    "source": "Merriam-Webster, “resentment”, https://www.merriam-webster.com/dictionary/resentment",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-072",
+    "anchor": "straggled down",
+    "layer": "vocab",
+    "note": "Straggled: walked slowly in a scattered, uneven line.",
+    "source": "Merriam-Webster, “straggle”, https://www.merriam-webster.com/dictionary/straggle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-073",
+    "anchor": "most vivid memories",
+    "layer": "vocab",
+    "note": "Vivid: sharp, bright, and lifelike in memory.",
+    "source": "Merriam-Webster, “vivid”, https://www.merriam-webster.com/dictionary/vivid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-074",
+    "anchor": "old acquaintances",
+    "layer": "vocab",
+    "note": "Acquaintances: people known socially, though not close friends.",
+    "source": "Merriam-Webster, “acquaintance”, https://www.merriam-webster.com/dictionary/acquaintance",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-075",
+    "anchor": "murky yellow cars",
+    "layer": "vocab",
+    "note": "Murky: dim, cloudy, and weathered.",
+    "source": "Merriam-Webster, “murky”, https://www.merriam-webster.com/dictionary/murky",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-076",
+    "anchor": "melted indistinguishably",
+    "layer": "vocab",
+    "note": "Indistinguishably: blending in so closely as to leave no boundary.",
+    "source": "Merriam-Webster, “indistinguishable”, https://www.merriam-webster.com/dictionary/indistinguishable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-077",
+    "anchor": "subtly unadaptable",
+    "layer": "vocab",
+    "note": "Unadaptable: unable to bend or fit into new surroundings.",
+    "source": "Merriam-Webster, “unadaptable”, https://www.merriam-webster.com/dictionary/unadaptable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-078",
+    "anchor": "quality of distortion",
+    "layer": "vocab",
+    "note": "Distortion: twisting out of true shape or proportion.",
+    "source": "Merriam-Webster, “distortion”, https://www.merriam-webster.com/dictionary/distortion",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-079",
+    "anchor": "conventional and grotesque",
+    "layer": "vocab",
+    "note": "Conventional: ordinary and proper; grotesque: bizarrely twisted.",
+    "source": "Merriam-Webster, “grotesque”, https://www.merriam-webster.com/dictionary/grotesque",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-080",
+    "anchor": "sullen, overhanging sky",
+    "layer": "vocab",
+    "note": "Sullen: dark, heavy, and threatening.",
+    "source": "Merriam-Webster, “sullen”, https://www.merriam-webster.com/dictionary/sullen",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-081",
+    "anchor": "shoe raspingly",
+    "layer": "vocab",
+    "note": "Raspingly: with a harsh, rough scraping sound.",
+    "source": "Merriam-Webster, “rasping”, https://www.merriam-webster.com/dictionary/rasping",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-082",
+    "anchor": "sprawled out",
+    "layer": "vocab",
+    "note": "Sprawled: stretched out loosely with arms and legs spread.",
+    "source": "Merriam-Webster, “sprawl”, https://www.merriam-webster.com/dictionary/sprawl",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-083",
+    "anchor": "inessential houses",
+    "layer": "vocab",
+    "note": "Inessential: unnecessary; merely added onto the landscape.",
+    "source": "Merriam-Webster, “inessential”, https://www.merriam-webster.com/dictionary/inessential",
+    "status": "draft",
+    "checker": null
+  }
+]

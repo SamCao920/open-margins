@@ -1,6 +1,6 @@
 # Paintings and engravings
 
-All seven images are in the public domain (their painters died more than a century
+All ten images are in the public domain (their painters died more than a century
 ago). The photographs and scans were downloaded from Wikimedia Commons, where they are marked
 public domain, by `.github/workflows/fetch-art.yml`, then resized for the web.
 
@@ -15,3 +15,4 @@ public domain, by `.github/workflows/fetch-art.yml`, then resized for the web.
 | ganges-*.jpg | Edwin Lord Weeks, *The Barge of the Maharaja of Benares*, a frontispiece for Siddhartha | https://commons.wikimedia.org/wiki/File:Weeks_Edwin_The_Barge_Of_The_Maharaja_Of_Benares.jpg |
 | shelley-*.jpg | Joseph Severn, *Shelley Composing Prometheus Unbound in the Baths of Caracalla* (1845), Dove Cottage, a frontispiece for The Romantic Poets | https://commons.wikimedia.org/wiki/File:Joseph_Severn_%281793-1879%29_-_Shelley_Composing_%E2%80%98Prometheus_Unbound%E2%80%99_in_the_Baths_of_Caracalla_-_2006.L2_-_Dove_Cottage.jpg |
 | pocock-*.jpg | After Nicholas Pocock, *The Brunswick and the Sinking Vengeur after the Battle of the Glorious First of June, 1794*, a frontispiece for Billy Budd, Sailor | https://commons.wikimedia.org/wiki/File:Nicholas_Pocock_%281740-1821%29_%28after%29_-_The_%27Brunswick%27_and_the_Sinking_%27Vengeur%27_after_the_Battle_of_the_Glorious_First_of_June%2C_1794_-_P20339_-_HMS_Excellent.jpg |
+| plaza-*.jpg | Julian Alden Weir, *The Plaza: Nocturne* (1911), Hirshhorn Museum and Sculpture Garden, Washington, a frontispiece for The Great Gatsby | https://commons.wikimedia.org/wiki/File:Julien_Alden_Weir_-_The_Plaza%2C_Nocturne_%281911%29.jpg |

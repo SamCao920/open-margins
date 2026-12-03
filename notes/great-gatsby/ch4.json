@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ch4-001",
+    "anchor": "villages alongshore",
+    "layer": "vocab",
+    "note": "Alongshore: lying along or beside the coast or shore.",
+    "source": "Merriam-Webster, “alongshore”, https://www.merriam-webster.com/dictionary/alongshore",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-002",
+    "anchor": "He’s a bootlegger",
+    "layer": "history",
+    "note": "A person who illegally made, smuggled, or sold alcoholic liquor during Prohibition in the United States, from 1920 to 1933.",
+    "source": "Encyclopædia Britannica, 12th ed. (1922), “Prohibition”, https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Prohibition",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-003",
+    "anchor": "nephew to Von Hindenburg",
+    "layer": "history",
+    "note": "Paul von Hindenburg (1847–1934) was a German field marshal who commanded Germany’s armies in World War I.",
+    "source": "Encyclopædia Britannica, 12th ed. (1922), “Hindenburg, Paul von”, https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Hindenburg%2C_Paul_von",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-004",
+    "anchor": "subtle tribute",
+    "layer": "vocab",
+    "note": "Subtle: delicate, quiet, and indirect rather than open.",
+    "source": "Merriam-Webster, “subtle”, https://www.merriam-webster.com/dictionary/subtle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-005",
+    "anchor": "than my generalities",
+    "layer": "vocab",
+    "note": "Generalities: broad statements lacking concrete, specific detail.",
+    "source": "Merriam-Webster, “generality”, https://www.merriam-webster.com/dictionary/generality",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-006",
+    "anchor": "white knickerbockers",
+    "layer": "vocab",
+    "note": "Knickerbockers: loose trousers gathered below the knee, popular for golf and country leisure.",
+    "source": "Merriam-Webster, “knickerbockers”, https://www.merriam-webster.com/dictionary/knickerbockers",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-007",
+    "anchor": "went to the penitentiary",
+    "layer": "vocab",
+    "note": "Penitentiary: a state or federal prison for serious offenders.",
+    "source": "Merriam-Webster, “penitentiary”, https://www.merriam-webster.com/dictionary/penitentiary",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-008",
+    "anchor": "Associated Traction",
+    "layer": "history",
+    "note": "In early twentieth-century finance, traction referred to electric streetcar and local transit companies whose stocks traded heavily.",
+    "source": "Merriam-Webster, “traction”, https://www.merriam-webster.com/dictionary/traction",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-009",
+    "anchor": "subway train in Times Square",
+    "layer": "place",
+    "note": "Busy commercial and theater square in Midtown Manhattan where Broadway crosses Seventh Avenue and 42nd Street.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “New York City”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_York_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-010",
+    "anchor": "melodious names",
+    "layer": "vocab",
+    "note": "Melodious: pleasant and musical to hear.",
+    "source": "Merriam-Webster, “melodious”, https://www.merriam-webster.com/dictionary/melodious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-011",
+    "anchor": "great American capitalists",
+    "layer": "vocab",
+    "note": "Capitalists: wealthy owners and financiers controlling large industrial fortunes.",
+    "source": "Merriam-Webster, “capitalist”, https://www.merriam-webster.com/dictionary/capitalist",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-012",
+    "anchor": "the Baedeker girls",
+    "layer": "allusion",
+    "note": "Karl Baedeker (1801–1859) founded the famous German travel-guide series whose red handbooks accompanied affluent tourists across Europe.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Baedeker, Karl”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Baedeker%2C_Karl",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-013",
+    "anchor": "head of the American Legion",
+    "layer": "history",
+    "note": "National organization of United States military veterans founded in Paris in 1919 after World War I.",
+    "source": "Encyclopædia Britannica, 13th ed. (1926), “American Legion”, https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/American_Legion",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-014",
+    "anchor": "reputed to be",
+    "layer": "vocab",
+    "note": "Reputed: widely believed or rumored to be.",
+    "source": "Merriam-Webster, “reputed”, https://www.merriam-webster.com/dictionary/reputed",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-015",
+    "anchor": "nervous, sporadic games",
+    "layer": "vocab",
+    "note": "Sporadic: happening in occasional, irregular bursts.",
+    "source": "Merriam-Webster, “sporadic”, https://www.merriam-webster.com/dictionary/sporadic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-016",
+    "anchor": "punctilious manner",
+    "layer": "vocab",
+    "note": "Punctilious: very careful about polite forms and small rules.",
+    "source": "Merriam-Webster, “punctilious”, https://www.merriam-webster.com/dictionary/punctilious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-017",
+    "anchor": "green leather conservatory",
+    "layer": "vocab",
+    "note": "Conservatory: a glass-enclosed room or greenhouse built to admit sunlight.",
+    "source": "Merriam-Webster, “conservatory”, https://www.merriam-webster.com/dictionary/conservatory",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-018",
+    "anchor": "undefined consequence",
+    "layer": "vocab",
+    "note": "Consequence: social importance, rank, or weight.",
+    "source": "Merriam-Webster, “consequence”, https://www.merriam-webster.com/dictionary/consequence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-019",
+    "anchor": "disconcerting ride",
+    "layer": "vocab",
+    "note": "Disconcerting: unsettling; disturbing one’s calm or confidence.",
+    "source": "Merriam-Webster, “disconcerting”, https://www.merriam-webster.com/dictionary/disconcerting",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-020",
+    "anchor": "slapping himself indecisively",
+    "layer": "vocab",
+    "note": "Indecisively: hesitantly, unable to settle on a choice.",
+    "source": "Merriam-Webster, “indecisive”, https://www.merriam-webster.com/dictionary/indecisive",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-021",
+    "anchor": "divine retribution",
+    "layer": "vocab",
+    "note": "Retribution: deserved punishment, especially from God, for wrongdoing.",
+    "source": "Merriam-Webster, “retribution”, https://www.merriam-webster.com/dictionary/retribution",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-022",
+    "anchor": "San Francisco",
+    "layer": "place",
+    "note": "Major seaport on the California coast, over two thousand miles west of the American Midwest.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “San Francisco”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/San_Francisco",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-023",
+    "anchor": "extinction of a clan",
+    "layer": "vocab",
+    "note": "Extinction: the dying out or complete disappearance of a family line.",
+    "source": "Merriam-Webster, “extinction”, https://www.merriam-webster.com/dictionary/extinction",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-024",
+    "anchor": "young rajah",
+    "layer": "vocab",
+    "note": "Rajah: an Indian king, prince, or chief.",
+    "source": "Merriam-Webster, “rajah”, https://www.merriam-webster.com/dictionary/rajah",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-025",
+    "anchor": "worn so threadbare",
+    "layer": "vocab",
+    "note": "Threadbare: worn thin and stale from endless repetition.",
+    "source": "Merriam-Webster, “threadbare”, https://www.merriam-webster.com/dictionary/threadbare",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-026",
+    "anchor": "Bois de Boulogne",
+    "layer": "place",
+    "note": "Large wooded park on the western edge of Paris, long used for drives, riding, and duels.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Paris”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Paris",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-027",
+    "anchor": "commission as first lieutenant",
+    "layer": "vocab",
+    "note": "Commission: an official written appointment giving a military officer rank.",
+    "source": "Merriam-Webster, “commission”, https://www.merriam-webster.com/dictionary/commission",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-028",
+    "anchor": "In the Argonne Forest",
+    "layer": "history",
+    "note": "Wooded hill region in northeastern France where U.S. forces fought the massive Meuse-Argonne offensive in autumn 1918.",
+    "source": "Encyclopædia Britannica, 13th ed. (1926), “Argonne”, https://en.wikisource.org/wiki/1926_Encyclop%C3%A6dia_Britannica/Argonne",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-029",
+    "anchor": "sixteen Lewis guns",
+    "layer": "history",
+    "note": "Light, air-cooled portable machine guns fed by flat drum magazines, widely used by Allied infantry in World War I.",
+    "source": "Wikipedia, “Lewis gun”, https://en.wikipedia.org/wiki/Lewis_gun",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-030",
+    "anchor": "the insignia",
+    "layer": "vocab",
+    "note": "Insignia: badges or emblems worn on uniforms to show unit and rank.",
+    "source": "Merriam-Webster, “insignia”, https://www.merriam-webster.com/dictionary/insignia",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-031",
+    "anchor": "Montenegro, little Montenegro down on the Adriatic Sea",
+    "layer": "place",
+    "note": "Small Balkan kingdom on the eastern coast of the Adriatic Sea that fought on the Allied side in World War I.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Montenegro”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montenegro",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-032",
+    "anchor": "comprehended Montenegro’s",
+    "layer": "vocab",
+    "note": "Comprehended: took in and included completely.",
+    "source": "Merriam-Webster, “comprehend”, https://www.merriam-webster.com/dictionary/comprehend",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-033",
+    "anchor": "which had elicited this tribute",
+    "layer": "vocab",
+    "note": "Elicited: drawn out or brought forth in response.",
+    "source": "Merriam-Webster, “elicit”, https://www.merriam-webster.com/dictionary/elicit",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-034",
+    "anchor": "Orderi di Danilo",
+    "layer": "history",
+    "note": "Order of Prince Danilo I, Montenegro’s royal order of merit founded in 1853, awarded under King Nicholas I.",
+    "source": "Wikipedia, “Order of Prince Danilo I”, https://en.wikipedia.org/wiki/Order_of_Prince_Danilo_I",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-035",
+    "anchor": "Trinity Quad",
+    "layer": "place",
+    "note": "The main stone courtyard of Trinity College, Oxford, founded in 1555; Gatsby offers the photograph as proof of his Oxford days.",
+    "source": "Wikipedia, “Trinity College, Oxford”, https://en.wikipedia.org/wiki/Trinity_College,_Oxford",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-036",
+    "anchor": "Grand Canal",
+    "layer": "place",
+    "note": "The main S-shaped waterway winding through the center of Venice, lined with marble palaces and churches.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Venice”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Venice",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-037",
+    "anchor": "the gnawings",
+    "layer": "vocab",
+    "note": "Gnawings: persistent, biting aches of grief or regret.",
+    "source": "Merriam-Webster, “gnaw”, https://www.merriam-webster.com/dictionary/gnaw",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-038",
+    "anchor": "utterly fantastic",
+    "layer": "vocab",
+    "note": "Fantastic: wild, strange, and hard to believe.",
+    "source": "Merriam-Webster, “fantastic”, https://www.merriam-webster.com/dictionary/fantastic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-039",
+    "anchor": "faded-gilt nineteen-hundreds",
+    "layer": "vocab",
+    "note": "Gilt: covered in a thin layer of gold or gold paint.",
+    "source": "Merriam-Webster, “gilt”, https://www.merriam-webster.com/dictionary/gilt",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-040",
+    "anchor": "pillars of the elevated",
+    "layer": "history",
+    "note": "Elevated railways carried rapid-transit trains on raised iron tracks supported by steel columns above New York streets.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “New York City”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_York_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-041",
+    "anchor": "half Astoria",
+    "layer": "place",
+    "note": "Residential and industrial neighborhood in northwestern Queens along the East River across from Upper Manhattan.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “New York City”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_York_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-042",
+    "anchor": "nonolfactory money",
+    "layer": "vocab",
+    "note": "Olfactory: relating to the sense of smell; here meaning clean money free of foul factories.",
+    "source": "Merriam-Webster, “olfactory”, https://www.merriam-webster.com/dictionary/olfactory",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-043",
+    "anchor": "the Queensboro Bridge",
+    "layer": "place",
+    "note": "Double-deck steel cantilever bridge across the East River linking Midtown Manhattan and Queens, opened in 1909.",
+    "source": "Wikipedia, “Queensboro Bridge”, https://en.wikipedia.org/wiki/Queensboro_Bridge",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-044",
+    "anchor": "in a hearse heaped with blooms",
+    "layer": "vocab",
+    "note": "Hearse: a vehicle built to carry a coffin to a funeral or grave.",
+    "source": "Merriam-Webster, “hearse”, https://www.merriam-webster.com/dictionary/hearse",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-045",
+    "anchor": "Blackwell’s Island",
+    "layer": "place",
+    "note": "Narrow island in the East River between Manhattan and Queens, then holding hospitals and prisons, later renamed Roosevelt Island.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “New York City”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_York_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-046",
+    "anchor": "three modish negroes",
+    "layer": "vocab",
+    "note": "Modish: dressed in the newest, smartest fashion.",
+    "source": "Merriam-Webster, “modish”, https://www.merriam-webster.com/dictionary/modish",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-047",
+    "anchor": "haughty rivalry",
+    "layer": "vocab",
+    "note": "Haughty: proudly looking down on others.",
+    "source": "Merriam-Webster, “haughty”, https://www.merriam-webster.com/dictionary/haughty",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-048",
+    "anchor": "Forty-second Street cellar",
+    "layer": "place",
+    "note": "Major crosstown street in Midtown Manhattan; basement dining rooms often operated as hidden speakeasies during Prohibition.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “New York City”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_York_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-049",
+    "anchor": "in the anteroom",
+    "layer": "vocab",
+    "note": "Anteroom: a small outer room leading into a main hall or dining room.",
+    "source": "Merriam-Webster, “anteroom”, https://www.merriam-webster.com/dictionary/anteroom",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-050",
+    "anchor": "which luxuriated",
+    "layer": "vocab",
+    "note": "Luxuriated: grew thickly and abundantly.",
+    "source": "Merriam-Webster, “luxuriate”, https://www.merriam-webster.com/dictionary/luxuriate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-051",
+    "anchor": "somnambulatory abstraction",
+    "layer": "vocab",
+    "note": "Somnambulatory: like sleepwalking; abstraction: a dazed, absentminded state.",
+    "source": "Merriam-Webster, “somnambulate”, https://www.merriam-webster.com/dictionary/somnambulate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-052",
+    "anchor": "Highballs?",
+    "layer": "vocab",
+    "note": "Highball: an iced drink of whiskey mixed with soda water or ginger ale in a tall glass.",
+    "source": "Merriam-Webster, “highball”, https://www.merriam-webster.com/dictionary/highball",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-053",
+    "anchor": "presbyterian nymphs",
+    "layer": "vocab",
+    "note": "Nymphs: female nature spirits of Greek myth; Wolfshiem jokes that the painted ceiling figures look stiffly proper.",
+    "source": "Merriam-Webster, “nymph”, https://www.merriam-webster.com/dictionary/nymph",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-054",
+    "anchor": "“The old Metropole.”",
+    "layer": "place",
+    "note": "Hotel Metropole on West 43rd Street near Broadway, a gamblers’ hangout where Herman Rosenthal was shot in 1912.",
+    "source": "Wikipedia, “Murder of Herman Rosenthal”, https://en.wikipedia.org/wiki/Murder_of_Herman_Rosenthal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-055",
+    "anchor": "shot Rosy Rosenthal there",
+    "layer": "history",
+    "note": "Herman “Rosy” Rosenthal was a New York gambler gunned down outside the Hotel Metropole in July 1912 after exposing police bribes.",
+    "source": "Wikipedia, “Murder of Herman Rosenthal”, https://en.wikipedia.org/wiki/Murder_of_Herman_Rosenthal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-056",
+    "anchor": "Five, with Becker",
+    "layer": "history",
+    "note": "Four hired gunmen and NYPD Lieutenant Charles Becker were convicted of Rosenthal’s murder and executed at Sing Sing by 1915.",
+    "source": "Wikipedia, “Charles Becker”, https://en.wikipedia.org/wiki/Charles_Becker",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-057",
+    "anchor": "The juxtaposition",
+    "layer": "vocab",
+    "note": "Juxtaposition: placing two contrasting things side by side.",
+    "source": "Merriam-Webster, “juxtaposition”, https://www.merriam-webster.com/dictionary/juxtaposition",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-058",
+    "anchor": "succulent hash",
+    "layer": "vocab",
+    "note": "Succulent: moist, rich, and full of flavor.",
+    "source": "Merriam-Webster, “succulent”, https://www.merriam-webster.com/dictionary/succulent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-059",
+    "anchor": "ferocious delicacy",
+    "layer": "vocab",
+    "note": "Ferocious: fierce and intense; delicacy: fine, careful manners.",
+    "source": "Merriam-Webster, “ferocious”, https://www.merriam-webster.com/dictionary/ferocious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-060",
+    "anchor": "made the pleasure of his acquaintance",
+    "layer": "vocab",
+    "note": "Acquaintance: personal knowledge of someone met socially.",
+    "source": "Merriam-Webster, “acquaintance”, https://www.merriam-webster.com/dictionary/acquaintance",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-061",
+    "anchor": "human molars",
+    "layer": "vocab",
+    "note": "Molars: broad back teeth used for grinding food.",
+    "source": "Merriam-Webster, “molar”, https://www.merriam-webster.com/dictionary/molar",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-062",
+    "anchor": "sort of benediction",
+    "layer": "vocab",
+    "note": "Benediction: a formal blessing spoken at parting.",
+    "source": "Merriam-Webster, “benediction”, https://www.merriam-webster.com/dictionary/benediction",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-063",
+    "anchor": "a denizen of Broadway",
+    "layer": "vocab",
+    "note": "Denizen: a regular inhabitant or familiar figure of a place.",
+    "source": "Merriam-Webster, “denizen”, https://www.merriam-webster.com/dictionary/denizen",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-064",
+    "anchor": "fixed the World’s Series back in 1919",
+    "layer": "history",
+    "note": "In the 1919 Black Sox scandal, eight Chicago White Sox players conspired with gamblers, linked to Arnold Rothstein, to lose the World Series.",
+    "source": "Wikipedia, “Black Sox Scandal”, https://en.wikipedia.org/wiki/Black_Sox_Scandal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-065",
+    "anchor": "Plaza Hotel",
+    "layer": "place",
+    "note": "Landmark French-chateau luxury hotel opened in 1907 at Fifth Avenue and 59th Street on the edge of Central Park.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “New York City”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_York_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-066",
+    "anchor": "from Camp Taylor",
+    "layer": "place",
+    "note": "Camp Zachary Taylor, a large World War I U.S. Army training camp opened in 1917 just outside Louisville, Kentucky.",
+    "source": "Wikipedia, “Camp Zachary Taylor”, https://en.wikipedia.org/wiki/Camp_Zachary_Taylor",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-067",
+    "anchor": "monopolizing her",
+    "layer": "vocab",
+    "note": "Monopolizing: keeping someone’s attention completely to oneself.",
+    "source": "Merriam-Webster, “monopolize”, https://www.merriam-webster.com/dictionary/monopolize",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-068",
+    "anchor": "so engrossed in each other",
+    "layer": "vocab",
+    "note": "Engrossed: completely absorbed, paying attention to nothing else.",
+    "source": "Merriam-Webster, “engross”, https://www.merriam-webster.com/dictionary/engross",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-069",
+    "anchor": "going to the Red Cross",
+    "layer": "history",
+    "note": "International humanitarian relief organization founded after the 1864 Geneva Convention; American women volunteered to roll bandages during World War I.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Geneva Convention”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Geneva_Convention",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-070",
+    "anchor": "a few beaux",
+    "layer": "vocab",
+    "note": "Beaux: male suitors or romantic admirers (plural of beau).",
+    "source": "Merriam-Webster, “beau”, https://www.merriam-webster.com/dictionary/beau",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-071",
+    "anchor": "effectually prevented",
+    "layer": "vocab",
+    "note": "Effectually: thoroughly and decisively enough to produce the intended stop.",
+    "source": "Merriam-Webster, “effectual”, https://www.merriam-webster.com/dictionary/effectual",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-072",
+    "anchor": "début after the armistice",
+    "layer": "history",
+    "note": "A young society woman’s formal entry into adult social life; the World War I armistice took effect on November 11, 1918.",
+    "source": "Encyclopædia Britannica, 12th ed. (1922), “World War, The”, https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/World_War%2C_The",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-073",
+    "anchor": "New Orleans",
+    "layer": "place",
+    "note": "Historic port city and commercial hub in southeastern Louisiana near the mouth of the Mississippi River.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “New Orleans”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_Orleans",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-074",
+    "anchor": "pomp and circumstance",
+    "layer": "allusion",
+    "note": "Grand show and formal ceremony, echoing Othello’s speech in Shakespeare’s Othello, Act 3, Scene 3.",
+    "source": "William Shakespeare, Othello, Act 3, Scene 3, https://www.gutenberg.org/ebooks/100",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-075",
+    "anchor": "Muhlbach Hotel",
+    "layer": "place",
+    "note": "Fictionalized name for Daisy’s wedding hotel in Louisville, blending the real Seelbach Hotel in Louisville with the Muehlebach in Kansas City.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Louisville”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Louisville",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-076",
+    "anchor": "bottle of Sauterne",
+    "layer": "vocab",
+    "note": "Sauterne: a sweet golden French white wine from the Bordeaux region.",
+    "source": "Merriam-Webster, “sauterne”, https://www.merriam-webster.com/dictionary/sauterne",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-077",
+    "anchor": "spirits of ammonia",
+    "layer": "vocab",
+    "note": "Spirits of ammonia: pungent smelling salts inhaled to revive someone who is faint.",
+    "source": "Merriam-Webster, “spirit”, https://www.merriam-webster.com/dictionary/spirit",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-078",
+    "anchor": "the South Seas",
+    "layer": "place",
+    "note": "The South Pacific Ocean and its tropical island groups, a distant honeymoon destination from New York.",
+    "source": "Merriam-Webster, “South Seas”, https://www.merriam-webster.com/dictionary/South%20Seas",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-079",
+    "anchor": "in Santa Barbara",
+    "layer": "place",
+    "note": "Coastal resort city in southern California northwest of Los Angeles, overlooking the Santa Barbara Channel.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Santa Barbara (California)”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Santa_Barbara_%28California%29",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-080",
+    "anchor": "unfathomable delight",
+    "layer": "vocab",
+    "note": "Unfathomable: too deep to measure or fully grasp.",
+    "source": "Merriam-Webster, “unfathomable”, https://www.merriam-webster.com/dictionary/unfathomable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-081",
+    "anchor": "Ventura road",
+    "layer": "place",
+    "note": "Coastal highway running southeast along the Pacific shore from Santa Barbara toward neighboring Ventura, California.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Santa Barbara (California)”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Santa_Barbara_%28California%29",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-082",
+    "anchor": "spring in Cannes",
+    "layer": "place",
+    "note": "Fashionable resort town on the French Riviera along the Mediterranean coast, popular with wealthy travelers.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Cannes”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cannes",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-083",
+    "anchor": "later in Deauville",
+    "layer": "place",
+    "note": "Fashionable seaside resort on the Normandy coast of northwestern France, noted for horse racing and beaches.",
+    "source": "Wikipedia, “Deauville”, https://en.wikipedia.org/wiki/Deauville",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-084",
+    "anchor": "went in for amour",
+    "layer": "vocab",
+    "note": "Amour: a love affair, especially a secret romance.",
+    "source": "Merriam-Webster, “amour”, https://www.merriam-webster.com/dictionary/amour",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-085",
+    "anchor": "driving in a victoria",
+    "layer": "vocab",
+    "note": "Victoria: a light, open four-wheeled horse carriage with a folding hood and high driver’s seat.",
+    "source": "Merriam-Webster, “victoria”, https://www.merriam-webster.com/dictionary/victoria",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-086",
+    "anchor": "West Fifties",
+    "layer": "place",
+    "note": "Midtown Manhattan side streets west of Fifth Avenue between 50th and 59th Streets, near Central Park.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “New York City”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_York_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-087",
+    "anchor": "“I’m the Sheik of Araby.",
+    "layer": "allusion",
+    "note": "Hit 1921 song by Harry B. Smith, Francis Wheeler, and Ted Snyder, inspired by Rudolph Valentino’s silent film The Sheik.",
+    "source": "Wikipedia, “The Sheik of Araby”, https://en.wikipedia.org/wiki/The_Sheik_of_Araby",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-088",
+    "anchor": "purposeless splendour",
+    "layer": "vocab",
+    "note": "Splendour: dazzling show, grandeur, and wealth.",
+    "source": "Merriam-Webster, “splendor”, https://www.merriam-webster.com/dictionary/splendor",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-089",
+    "anchor": "universal scepticism",
+    "layer": "vocab",
+    "note": "Scepticism: doubting everything and believing nothing on trust.",
+    "source": "Merriam-Webster, “skepticism”, https://www.merriam-webster.com/dictionary/skepticism",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-090",
+    "anchor": "Fifty-Ninth Street",
+    "layer": "place",
+    "note": "Manhattan crosstown street bordering the southern edge of Central Park, also called Central Park South.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “New York City”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_York_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch4-091",
+    "anchor": "dark cornices",
+    "layer": "vocab",
+    "note": "Cornices: projecting decorative ledges crowning the top wall of a building.",
+    "source": "Merriam-Webster, “cornice”, https://www.merriam-webster.com/dictionary/cornice",
+    "status": "draft",
+    "checker": null
+  }
+]

@@ -53,5 +53,13 @@ window.OMBOOKS = {
     textNote: 'Melville left the story unfinished at his death in 1891 and it was first printed in 1924; this is that first edition, not the later scholarly text, which differs in places.',
     blurb: 'On a British warship in 1797, the master-at-arms accuses a young, well-loved sailor of plotting mutiny, and a captain must judge him.',
     meta: 'The complete novella, in thirty chapters'
+  },
+  'great-gatsby': {
+    form: 'Novel', notes: 826,
+    title: 'The Great Gatsby', coverTitle: 'The Great<br>Gatsby', sub: 'A Novel', author: 'F. Scott Fitzgerald', year: 1925, chapters: 9,
+    unit: 'Chapter', cloth: '#1b2d45', gutenberg: 64317, coverClass: 'long',
+    textNote: 'The dedication and the epigraph are not included in the reader.',
+    blurb: 'A young Midwesterner rents a small house on Long Island next to the mansion of a mysterious millionaire who throws lavish parties every weekend.',
+    meta: 'The complete novel, in nine chapters'
   }
 };

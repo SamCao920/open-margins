@@ -1,0 +1,587 @@
+[
+  {
+    "id": "ch6-001",
+    "anchor": "It transpired",
+    "layer": "vocab",
+    "note": "Transpired: came to light or became known.",
+    "source": "Merriam-Webster, “transpire”, https://www.merriam-webster.com/dictionary/transpire",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-002",
+    "anchor": "laudable initiative",
+    "layer": "vocab",
+    "note": "Laudable: deserving praise and admiration.",
+    "source": "Merriam-Webster, “laudable”, https://www.merriam-webster.com/dictionary/laudable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-003",
+    "anchor": "Gatsby’s notoriety",
+    "layer": "vocab",
+    "note": "Notoriety: being widely known and talked about, often unfavorably.",
+    "source": "Merriam-Webster, “notoriety”, https://www.merriam-webster.com/dictionary/notoriety",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-004",
+    "anchor": "underground pipeline to Canada",
+    "layer": "history",
+    "note": "During Prohibition, liquor smugglers brought Canadian whiskey south across the border by boat, truck, and rumor.",
+    "source": "Encyclopædia Britannica, 12th ed. (1922), “Prohibition”, https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Prohibition",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-005",
+    "anchor": "James Gatz of North Dakota",
+    "layer": "place",
+    "note": "Northern Great Plains state admitted to the Union in 1889, known for flat prairies and wheat farming.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “North Dakota”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/North_Dakota",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-006",
+    "anchor": "insidious flat",
+    "layer": "vocab",
+    "note": "Insidious: quietly dangerous; flat: a shallow shoal or sandbar beneath the water.",
+    "source": "Merriam-Webster, “insidious”, https://www.merriam-webster.com/dictionary/insidious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-007",
+    "anchor": "on Lake Superior",
+    "layer": "place",
+    "note": "Largest and westernmost of the five Great Lakes of North America, bordering Minnesota, Wisconsin, Michigan, and Ontario.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Superior, Lake”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Superior%2C_Lake",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-008",
+    "anchor": "Platonic conception",
+    "layer": "allusion",
+    "note": "In Plato’s philosophy, pure ideal forms exist independently in thought beyond imperfect physical things on earth.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Plato”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Plato",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-009",
+    "anchor": "about His Father’s business",
+    "layer": "allusion",
+    "note": "Echoes the boy Jesus in Luke 2:49: “wist ye not that I must be about my Father’s business?”",
+    "source": "The Bible (King James Version), Luke 2:49, https://www.gutenberg.org/ebooks/10",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-010",
+    "anchor": "meretricious beauty",
+    "layer": "vocab",
+    "note": "Meretricious: flashy and glittering on the surface, yet cheap or fake underneath.",
+    "source": "Merriam-Webster, “meretricious”, https://www.merriam-webster.com/dictionary/meretricious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-011",
+    "anchor": "beating his way",
+    "layer": "vocab",
+    "note": "Beating his way: making progress by taking odd jobs or scraping by.",
+    "source": "Merriam-Webster, “beat”, https://www.merriam-webster.com/dictionary/beat",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-012",
+    "anchor": "the bracing days",
+    "layer": "vocab",
+    "note": "Bracing: crisp, fresh, and invigorating.",
+    "source": "Merriam-Webster, “bracing”, https://www.merriam-webster.com/dictionary/bracing",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-013",
+    "anchor": "fantastic conceits",
+    "layer": "vocab",
+    "note": "Conceits: fanciful, elaborate ideas or daydreams.",
+    "source": "Merriam-Webster, “conceit”, https://www.merriam-webster.com/dictionary/conceit",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-014",
+    "anchor": "ineffable gaudiness",
+    "layer": "vocab",
+    "note": "Ineffable: too extreme or overwhelming to put into words.",
+    "source": "Merriam-Webster, “ineffable”, https://www.merriam-webster.com/dictionary/ineffable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-015",
+    "anchor": "oblivious embrace",
+    "layer": "vocab",
+    "note": "Oblivious: forgetting or completely unaware of surroundings.",
+    "source": "Merriam-Webster, “oblivious”, https://www.merriam-webster.com/dictionary/oblivious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-016",
+    "anchor": "these reveries",
+    "layer": "vocab",
+    "note": "Reveries: waking daydreams or lost musings.",
+    "source": "Merriam-Webster, “reverie”, https://www.merriam-webster.com/dictionary/reverie",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-017",
+    "anchor": "Lutheran College of St. Olaf’s in southern Minnesota",
+    "layer": "place",
+    "note": "St. Olaf College in Northfield, Minnesota, founded in 1874 by Norwegian Lutheran immigrants, south of St. Paul.",
+    "source": "Wikipedia, “St. Olaf College”, https://en.wikipedia.org/wiki/St._Olaf_College",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-018",
+    "anchor": "Nevada silver fields",
+    "layer": "history",
+    "note": "Booming silver mines in western Nevada following the discovery of the Comstock Lode in 1859.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Nevada”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nevada",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-019",
+    "anchor": "of the Yukon",
+    "layer": "history",
+    "note": "Northwestern Canadian territory on the Alaska border famous for the Klondike Gold Rush of 1896 to 1899.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Yukon”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Yukon",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-020",
+    "anchor": "Montana copper",
+    "layer": "history",
+    "note": "Rich copper deposits mined around Butte, Montana, in the late nineteenth century, creating vast fortunes.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Montana”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montana",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-021",
+    "anchor": "savoury ramifications",
+    "layer": "vocab",
+    "note": "Savoury: morally respectable; ramifications: complicated twists and offshoots.",
+    "source": "Merriam-Webster, “ramification”, https://www.merriam-webster.com/dictionary/ramification",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-022",
+    "anchor": "played Madame de Maintenon",
+    "layer": "allusion",
+    "note": "Françoise d’Aubigné, Marquise de Maintenon (1635–1719), pious second wife of Louis XIV who quietly steered the aging king.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Maintenon, Françoise d'Aubigné, Marquise de”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Maintenon%2C_Fran%C3%A7oise_d%27Aubign%C3%A9%2C_Marquise_de",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-023",
+    "anchor": "turgid journalism",
+    "layer": "vocab",
+    "note": "Turgid: swollen, pompous, and overly dramatic in style.",
+    "source": "Merriam-Webster, “turgid”, https://www.merriam-webster.com/dictionary/turgid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-024",
+    "anchor": "Little Girl Bay",
+    "layer": "place",
+    "note": "Small bay along the southern shore of Lake Superior in northern Wisconsin, near the Michigan border.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Superior, Lake”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Superior%2C_Lake",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-025",
+    "anchor": "took him to Duluth",
+    "layer": "place",
+    "note": "Major Lake Superior shipping port in eastern Minnesota at the western tip of the lake.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Duluth”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Duluth",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-026",
+    "anchor": "West Indies",
+    "layer": "place",
+    "note": "Island chains stretching between Florida and South America, enclosing the Caribbean Sea and the Gulf of Mexico.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “West Indies, The”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/West_Indies%2C_The",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-027",
+    "anchor": "Barbary Coast",
+    "layer": "place",
+    "note": "North Africa’s Mediterranean coast; also San Francisco’s rowdy nineteenth-century waterfront entertainment district during the Gold Rush.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Barbary”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Barbary",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-028",
+    "anchor": "for such contingencies",
+    "layer": "vocab",
+    "note": "Contingencies: possible future emergencies or surprises.",
+    "source": "Merriam-Webster, “contingency”, https://www.merriam-webster.com/dictionary/contingency",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-029",
+    "anchor": "reposing more and more trust",
+    "layer": "vocab",
+    "note": "Reposing: placing confidence or trust in someone.",
+    "source": "Merriam-Webster, “repose”, https://www.merriam-webster.com/dictionary/repose",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-030",
+    "anchor": "one night in Boston",
+    "layer": "place",
+    "note": "Historic New England seaport and capital of Massachusetts on Massachusetts Bay, major Atlantic shipping city.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Boston”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Boston",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-031",
+    "anchor": "inhospitably died",
+    "layer": "vocab",
+    "note": "Inhospitably: abruptly and ungraciously, without welcoming company.",
+    "source": "Merriam-Webster, “inhospitable”, https://www.merriam-webster.com/dictionary/inhospitable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-032",
+    "anchor": "pioneer debauchee",
+    "layer": "vocab",
+    "note": "Debauchee: someone given to heavy drinking and wild excess.",
+    "source": "Merriam-Webster, “debauchee”, https://www.merriam-webster.com/dictionary/debauchee",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-033",
+    "anchor": "Eastern seaboard",
+    "layer": "place",
+    "note": "The Atlantic coast of the United States, stretching from New England south through the mid-Atlantic states.",
+    "source": "Merriam-Webster, “seaboard”, https://www.merriam-webster.com/dictionary/seaboard",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-034",
+    "anchor": "singularly appropriate",
+    "layer": "vocab",
+    "note": "Singularly: remarkably, unusually, or strikingly.",
+    "source": "Merriam-Webster, “singularly”, https://www.merriam-webster.com/dictionary/singularly",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-035",
+    "anchor": "about his antecedents",
+    "layer": "vocab",
+    "note": "Antecedents: a person’s family history and earlier life.",
+    "source": "Merriam-Webster, “antecedent”, https://www.merriam-webster.com/dictionary/antecedent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-036",
+    "anchor": "ingratiate myself",
+    "layer": "vocab",
+    "note": "Ingratiate: try to win someone’s favor or goodwill.",
+    "source": "Merriam-Webster, “ingratiate”, https://www.merriam-webster.com/dictionary/ingratiate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-037",
+    "anchor": "senile aunt",
+    "layer": "vocab",
+    "note": "Senile: showing mental decline in old age.",
+    "source": "Merriam-Webster, “senile”, https://www.merriam-webster.com/dictionary/senile",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-038",
+    "anchor": "brown riding-habit",
+    "layer": "vocab",
+    "note": "Riding-habit: a fitted jacket and skirt or breeches worn on horseback.",
+    "source": "Merriam-Webster, “riding habit”, https://www.merriam-webster.com/dictionary/riding%20habit",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-039",
+    "anchor": "lounged back haughtily",
+    "layer": "vocab",
+    "note": "Lounged: leaned back lazily; haughtily: arrogantly.",
+    "source": "Merriam-Webster, “lounge”, https://www.merriam-webster.com/dictionary/lounge",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-040",
+    "anchor": "evidently perturbed",
+    "layer": "vocab",
+    "note": "Perturbed: troubled, irritated, or unsettled.",
+    "source": "Merriam-Webster, “perturb”, https://www.merriam-webster.com/dictionary/perturb",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-041",
+    "anchor": "pervading harshness",
+    "layer": "vocab",
+    "note": "Pervading: spreading through and filling the entire scene.",
+    "source": "Merriam-Webster, “pervade”, https://www.merriam-webster.com/dictionary/pervade",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-042",
+    "anchor": "sat in state",
+    "layer": "vocab",
+    "note": "In state: sitting proudly with royal dignity.",
+    "source": "Merriam-Webster, “state”, https://www.merriam-webster.com/dictionary/state",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-043",
+    "anchor": "hitherto ghostly",
+    "layer": "vocab",
+    "note": "Hitherto: up until this time.",
+    "source": "Merriam-Webster, “hitherto”, https://www.merriam-webster.com/dictionary/hitherto",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-044",
+    "anchor": "ceremoniously",
+    "layer": "vocab",
+    "note": "Ceremoniously: with formal, stately politeness.",
+    "source": "Merriam-Webster, “ceremonious”, https://www.merriam-webster.com/dictionary/ceremonious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-045",
+    "anchor": "in oblivion",
+    "layer": "vocab",
+    "note": "Oblivion: the state of staying unnoticed or forgotten.",
+    "source": "Merriam-Webster, “oblivion”, https://www.merriam-webster.com/dictionary/oblivion",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-046",
+    "anchor": "any act of God",
+    "layer": "vocab",
+    "note": "Act of God: a sudden natural disaster beyond human control.",
+    "source": "Merriam-Webster, “act of God”, https://www.merriam-webster.com/dictionary/act%20of%20God",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-047",
+    "anchor": "answered Daisy genially",
+    "layer": "vocab",
+    "note": "Genially: warmly, pleasantly, and cheerfully.",
+    "source": "Merriam-Webster, “genial”, https://www.merriam-webster.com/dictionary/genial",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-048",
+    "anchor": "turned septic",
+    "layer": "vocab",
+    "note": "Septic: infected and foul; here meaning sour and spoiled.",
+    "source": "Merriam-Webster, “septic”, https://www.merriam-webster.com/dictionary/septic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-049",
+    "anchor": "massive and lethargic",
+    "layer": "vocab",
+    "note": "Lethargic: heavy, drowsy, and slow-moving.",
+    "source": "Merriam-Webster, “lethargic”, https://www.merriam-webster.com/dictionary/lethargic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-050",
+    "anchor": "and inarguably",
+    "layer": "vocab",
+    "note": "Inarguably: beyond doubt or debate.",
+    "source": "Merriam-Webster, “inarguable”, https://www.merriam-webster.com/dictionary/inarguable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-051",
+    "anchor": "old euphemisms",
+    "layer": "vocab",
+    "note": "Euphemisms: mild, polite expressions substituted for blunt truths.",
+    "source": "Merriam-Webster, “euphemism”, https://www.merriam-webster.com/dictionary/euphemism",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-052",
+    "anchor": "obtrusive fate",
+    "layer": "vocab",
+    "note": "Obtrusive: sticking out noticeably in an unwelcome way.",
+    "source": "Merriam-Webster, “obtrusive”, https://www.merriam-webster.com/dictionary/obtrusive",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-053",
+    "anchor": "volleying out",
+    "layer": "vocab",
+    "note": "Volleying: bursting out all at once in a stream.",
+    "source": "Merriam-Webster, “volley”, https://www.merriam-webster.com/dictionary/volley",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-054",
+    "anchor": "this menagerie",
+    "layer": "vocab",
+    "note": "Menagerie: a collection of wild or odd creatures on display.",
+    "source": "Merriam-Webster, “menagerie”, https://www.merriam-webster.com/dictionary/menagerie",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-055",
+    "anchor": "dilatory limousine",
+    "layer": "vocab",
+    "note": "Dilatory: slow and lagging behind.",
+    "source": "Merriam-Webster, “dilatory”, https://www.merriam-webster.com/dictionary/dilatory",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-056",
+    "anchor": "“Three O’Clock in the Morning,”",
+    "layer": "allusion",
+    "note": "Popular waltz song composed by Julián Robledo with lyrics by Dorothy Terriss, a hit in 1921 and 1922.",
+    "source": "Wikipedia, “Three O'Clock in the Morning”, https://en.wikipedia.org/wiki/Three_O'Clock_in_the_Morning",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-057",
+    "anchor": "incalculable hours",
+    "layer": "vocab",
+    "note": "Incalculable: too uncertain or endless to measure.",
+    "source": "Merriam-Webster, “incalculable”, https://www.merriam-webster.com/dictionary/incalculable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-058",
+    "anchor": "chilled and exalted",
+    "layer": "vocab",
+    "note": "Exalted: lifted high in spirit or excitement.",
+    "source": "Merriam-Webster, “exalt”, https://www.merriam-webster.com/dictionary/exalt",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-059",
+    "anchor": "unutterable depression",
+    "layer": "vocab",
+    "note": "Unutterable: too deep to put into words.",
+    "source": "Merriam-Webster, “unutterable”, https://www.merriam-webster.com/dictionary/unutterable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-060",
+    "anchor": "obliterated four years",
+    "layer": "vocab",
+    "note": "Obliterated: erased completely without a trace.",
+    "source": "Merriam-Webster, “obliterate”, https://www.merriam-webster.com/dictionary/obliterate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-061",
+    "anchor": "discarded favours",
+    "layer": "vocab",
+    "note": "Favours: small decorative souvenirs handed out to party guests.",
+    "source": "Merriam-Webster, “favor”, https://www.merriam-webster.com/dictionary/favor",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-062",
+    "anchor": "perishable breath",
+    "layer": "vocab",
+    "note": "Perishable: mortal; bound to fade or die.",
+    "source": "Merriam-Webster, “perishable”, https://www.merriam-webster.com/dictionary/perishable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-063",
+    "anchor": "the incarnation",
+    "layer": "vocab",
+    "note": "Incarnation: taking on visible, living human form.",
+    "source": "Merriam-Webster, “incarnation”, https://www.merriam-webster.com/dictionary/incarnation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-064",
+    "anchor": "appalling sentimentality",
+    "layer": "vocab",
+    "note": "Sentimentality: excessive, unguarded emotional sweetness.",
+    "source": "Merriam-Webster, “sentimentality”, https://www.merriam-webster.com/dictionary/sentimentality",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-065",
+    "anchor": "elusive rhythm",
+    "layer": "vocab",
+    "note": "Elusive: slipping away before it can be caught or held.",
+    "source": "Merriam-Webster, “elusive”, https://www.merriam-webster.com/dictionary/elusive",
+    "status": "draft",
+    "checker": null
+  }
+]

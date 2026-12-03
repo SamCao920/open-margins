@@ -1,0 +1,677 @@
+[
+  {
+    "id": "ch5-001",
+    "anchor": "elongating glints",
+    "layer": "vocab",
+    "note": "Elongating: stretching out long and narrow.",
+    "source": "Merriam-Webster, “elongate”, https://www.merriam-webster.com/dictionary/elongate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-002",
+    "anchor": "a wild rout",
+    "layer": "vocab",
+    "note": "Rout: a noisy crowd or disorderly party.",
+    "source": "Merriam-Webster, “rout”, https://www.merriam-webster.com/dictionary/rout",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-003",
+    "anchor": "like the World’s Fair",
+    "layer": "history",
+    "note": "International expositions such as Chicago’s 1893 fair and St. Louis’s 1904 fair were famed for buildings blazing with electric lights.",
+    "source": "Merriam-Webster, “world's fair”, https://www.merriam-webster.com/dictionary/world%27s%20fair",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-004",
+    "anchor": "go to Coney Island",
+    "layer": "place",
+    "note": "Famous seaside amusement park and beach resort on the southern shore of Brooklyn in New York City.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Coney Island”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Coney_Island",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-005",
+    "anchor": "suppressed eagerness",
+    "layer": "vocab",
+    "note": "Suppressed: held back and kept out of sight.",
+    "source": "Merriam-Webster, “suppress”, https://www.merriam-webster.com/dictionary/suppress",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-006",
+    "anchor": "obviously and tactlessly",
+    "layer": "vocab",
+    "note": "Tactlessly: without sensitivity to what might offend or embarrass.",
+    "source": "Merriam-Webster, “tactless”, https://www.merriam-webster.com/dictionary/tactless",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-007",
+    "anchor": "soggy whitewashed alleys",
+    "layer": "vocab",
+    "note": "Whitewashed: painted with a cheap mixture of lime and water.",
+    "source": "Merriam-Webster, “whitewash”, https://www.merriam-webster.com/dictionary/whitewash",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-008",
+    "anchor": "innumerable receptacles",
+    "layer": "vocab",
+    "note": "Receptacles: containers or vases used to hold flowers or other objects.",
+    "source": "Merriam-Webster, “receptacle”, https://www.merriam-webster.com/dictionary/receptacle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-009",
+    "anchor": "I think it was The Journal",
+    "layer": "history",
+    "note": "The New York Evening Journal, a major daily afternoon newspaper published by William Randolph Hearst.",
+    "source": "Wikipedia, “New York Journal-American”, https://en.wikipedia.org/wiki/New_York_Journal-American",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-010",
+    "anchor": "we scrutinized",
+    "layer": "vocab",
+    "note": "Scrutinized: inspected closely and critically.",
+    "source": "Merriam-Webster, “scrutinize”, https://www.merriam-webster.com/dictionary/scrutinize",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-011",
+    "anchor": "Clay’s Economics",
+    "layer": "allusion",
+    "note": "Economics: An Introduction for the General Reader (1916), a widely assigned textbook by British economist Henry Clay.",
+    "source": "Wikipedia, “Henry Clay (economist)”, https://en.wikipedia.org/wiki/Henry_Clay_(economist)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-012",
+    "anchor": "bleared windows",
+    "layer": "vocab",
+    "note": "Bleared: dimmed and blurred, as by rain.",
+    "source": "Merriam-Webster, “blear”, https://www.merriam-webster.com/dictionary/blear",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-013",
+    "anchor": "little harrowed myself",
+    "layer": "vocab",
+    "note": "Harrowed: distressed, anxious, and emotionally worn.",
+    "source": "Merriam-Webster, “harrow”, https://www.merriam-webster.com/dictionary/harrow",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-014",
+    "anchor": "exhilarating ripple",
+    "layer": "vocab",
+    "note": "Exhilarating: bracing and thrillingly uplifting.",
+    "source": "Merriam-Webster, “exhilarating”, https://www.merriam-webster.com/dictionary/exhilarating",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-015",
+    "anchor": "a wild tonic",
+    "layer": "vocab",
+    "note": "Tonic: something refreshing that restores vigor and spirit.",
+    "source": "Merriam-Webster, “tonic”, https://www.merriam-webster.com/dictionary/tonic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-016",
+    "anchor": "secret of Castle Rackrent",
+    "layer": "allusion",
+    "note": "Castle Rackrent (1800) is Maria Edgeworth’s short novel about an Irish estate’s hidden ruin and family secrets.",
+    "source": "Maria Edgeworth, Castle Rackrent (1800), https://www.gutenberg.org/ebooks/1424",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-017",
+    "anchor": "defunct mantelpiece clock",
+    "layer": "vocab",
+    "note": "Defunct: no longer working or in operation.",
+    "source": "Merriam-Webster, “defunct”, https://www.merriam-webster.com/dictionary/defunct",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-018",
+    "anchor": "his distraught eyes",
+    "layer": "vocab",
+    "note": "Distraught: deeply upset and agitated.",
+    "source": "Merriam-Webster, “distraught”, https://www.merriam-webster.com/dictionary/distraught",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-019",
+    "anchor": "an abortive attempt",
+    "layer": "vocab",
+    "note": "Abortive: cut short before succeeding or finishing.",
+    "source": "Merriam-Webster, “abortive”, https://www.merriam-webster.com/dictionary/abortive",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-020",
+    "anchor": "muster up",
+    "layer": "vocab",
+    "note": "Muster up: gather together or summon up with effort.",
+    "source": "Merriam-Webster, “muster”, https://www.merriam-webster.com/dictionary/muster",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-021",
+    "anchor": "a single commonplace",
+    "layer": "vocab",
+    "note": "Commonplace: an ordinary, predictable remark used to fill silence.",
+    "source": "Merriam-Webster, “commonplace”, https://www.merriam-webster.com/dictionary/commonplace",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-022",
+    "anchor": "the demoniac Finn",
+    "layer": "vocab",
+    "note": "Demoniac: wildly energetic or frantic, as if possessed.",
+    "source": "Merriam-Webster, “demoniac”, https://www.merriam-webster.com/dictionary/demoniac",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-023",
+    "anchor": "repeated incredulously",
+    "layer": "vocab",
+    "note": "Incredulously: with clear shock and disbelief.",
+    "source": "Merriam-Webster, “incredulous”, https://www.merriam-webster.com/dictionary/incredulous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-024",
+    "anchor": "like Kant at his church steeple",
+    "layer": "allusion",
+    "note": "German philosopher Immanuel Kant (1724–1804) famously stared out his window at a church spire in Königsberg while deep in thought.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Kant, Immanuel”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Kant%2C_Immanuel",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-025",
+    "anchor": "in the “period” craze",
+    "layer": "history",
+    "note": "Early twentieth-century fashion among wealthy Americans for copying historic European architectural styles, such as Tudor or French chateaus.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Adam, Robert”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Adam%2C_Robert",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-026",
+    "anchor": "panic of the war",
+    "layer": "history",
+    "note": "Financial crisis when World War I erupted in July 1914, forcing the New York Stock Exchange to close for four months.",
+    "source": "Encyclopædia Britannica, 12th ed. (1922), “World War, The”, https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/World_War%2C_The",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-027",
+    "anchor": "the drug business",
+    "layer": "history",
+    "note": "During Prohibition, pharmacies could legally stock medicinal liquor, so bootleggers sometimes bought drugstores as fronts for illegal alcohol sales.",
+    "source": "Encyclopædia Britannica, 12th ed. (1922), “Prohibition”, https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Prohibition",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-028",
+    "anchor": "big postern",
+    "layer": "vocab",
+    "note": "Postern: a side door or rear gate of a walled estate or castle.",
+    "source": "Merriam-Webster, “postern”, https://www.merriam-webster.com/dictionary/postern",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-029",
+    "anchor": "feudal silhouette",
+    "layer": "vocab",
+    "note": "Feudal: resembling a medieval European nobleman’s castle.",
+    "source": "Merriam-Webster, “feudal”, https://www.merriam-webster.com/dictionary/feudal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-030",
+    "anchor": "odour of jonquils",
+    "layer": "vocab",
+    "note": "Jonquils: sweet-smelling yellow daffodils with clustered blooms.",
+    "source": "Merriam-Webster, “jonquil”, https://www.merriam-webster.com/dictionary/jonquil",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-031",
+    "anchor": "kiss-me-at-the-gate",
+    "layer": "vocab",
+    "note": "Kiss-me-at-the-gate: an old common name for the wild pansy or heartsease flower.",
+    "source": "Merriam-Webster, “pansy”, https://www.merriam-webster.com/dictionary/pansy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-032",
+    "anchor": "Marie Antoinette music-rooms",
+    "layer": "history",
+    "note": "Rooms furnished in the ornate French royal court style of Queen Marie Antoinette (1755–1793) at Versailles.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Marie Antoinette”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Marie_Antoinette",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-033",
+    "anchor": "Restoration Salons",
+    "layer": "history",
+    "note": "Formal drawing rooms decorated in the style of the seventeenth-century English or early nineteenth-century French Restoration.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Marie Antoinette”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Marie_Antoinette",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-034",
+    "anchor": "Merton College Library",
+    "layer": "place",
+    "note": "Historic medieval library at Merton College, Oxford, built in the fourteenth century with carved oak shelves.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Oxford”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Oxford",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-035",
+    "anchor": "a dishevelled man",
+    "layer": "vocab",
+    "note": "Dishevelled: messy and untidy in hair and clothing.",
+    "source": "Merriam-Webster, “disheveled”, https://www.merriam-webster.com/dictionary/disheveled",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-036",
+    "anchor": "an Adam’s study",
+    "layer": "history",
+    "note": "Study furnished in the neoclassical style created by Scottish architect Robert Adam (1728–1792) and his brothers.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Adam, Robert”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Adam%2C_Robert",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-037",
+    "anchor": "some Chartreuse",
+    "layer": "vocab",
+    "note": "Chartreuse: a strong herbal green or yellow liqueur made by Carthusian monks in France.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Chartreuse”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Chartreuse",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-038",
+    "anchor": "a toilet set",
+    "layer": "vocab",
+    "note": "Toilet set: a matching dresser set of hairbrush, comb, and hand mirror.",
+    "source": "Merriam-Webster, “toilet”, https://www.merriam-webster.com/dictionary/toilet",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-039",
+    "anchor": "said hilariously",
+    "layer": "vocab",
+    "note": "Hilariously: in a burst of wild, giddy laughter.",
+    "source": "Merriam-Webster, “hilarious”, https://www.merriam-webster.com/dictionary/hilarious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-040",
+    "anchor": "hulking patent cabinets",
+    "layer": "vocab",
+    "note": "Patent: custom-designed and patented with fitted shelves or drawers.",
+    "source": "Merriam-Webster, “patent”, https://www.merriam-webster.com/dictionary/patent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-041",
+    "anchor": "with monograms of indian blue",
+    "layer": "vocab",
+    "note": "Monogram: decorative interwoven initials embroidered on clothing.",
+    "source": "Merriam-Webster, “monogram”, https://www.merriam-webster.com/dictionary/monogram",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-042",
+    "anchor": "corrugated surface",
+    "layer": "vocab",
+    "note": "Corrugated: folded or rippled into parallel ridges.",
+    "source": "Merriam-Webster, “corrugate”, https://www.merriam-webster.com/dictionary/corrugate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-043",
+    "anchor": "The pompadour",
+    "layer": "vocab",
+    "note": "Pompadour: a hairstyle swept high straight up from the forehead.",
+    "source": "Merriam-Webster, “pompadour”, https://www.merriam-webster.com/dictionary/pompadour",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-044",
+    "anchor": "Detroit is his idea",
+    "layer": "place",
+    "note": "Michigan’s largest city on the Detroit River, center of the American automobile industry in the 1920s.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Detroit”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Detroit",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-045",
+    "anchor": "duck trousers",
+    "layer": "vocab",
+    "note": "Duck: durable, tightly woven cotton or linen fabric used for summer trousers.",
+    "source": "Merriam-Webster, “duck”, https://www.merriam-webster.com/dictionary/duck",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-046",
+    "anchor": "nebulous hue",
+    "layer": "vocab",
+    "note": "Nebulous: hazy, vague, and indistinct in color.",
+    "source": "Merriam-Webster, “nebulous”, https://www.merriam-webster.com/dictionary/nebulous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-047",
+    "anchor": "played “The Love Nest”",
+    "layer": "allusion",
+    "note": "Hit 1920 song with music by Louis Hirsch and lyrics by Otto Harbach from the Broadway musical Mary.",
+    "source": "Wikipedia, “The Love Nest”, https://en.wikipedia.org/wiki/The_Love_Nest",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-048",
+    "anchor": "“In the morning,",
+    "layer": "allusion",
+    "note": "Opening lines of “Ain’t We Got Fun,” a 1921 hit foxtrot song by Richard A. Whiting, Raymond B. Egan, and Gus Kahn.",
+    "source": "Wikipedia, “Ain't We Got Fun”, https://en.wikipedia.org/wiki/Ain't_We_Got_Fun",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-049",
+    "anchor": "its fluctuating, feverish warmth",
+    "layer": "vocab",
+    "note": "Fluctuating: rising and falling continually like waves.",
+    "source": "Merriam-Webster, “fluctuate”, https://www.merriam-webster.com/dictionary/fluctuate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-050",
+    "anchor": "blazed gaudily",
+    "layer": "vocab",
+    "note": "Gaudily: brightly and showily in a loud, flashy way.",
+    "source": "Merriam-Webster, “gaudily”, https://www.merriam-webster.com/dictionary/gaudily",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-051",
+    "anchor": "reproachfully",
+    "layer": "vocab",
+    "note": "Reproachfully: in a tone of mild blame or hurt disapproval.",
+    "source": "Merriam-Webster, “reproachfully”, https://www.merriam-webster.com/dictionary/reproachfully",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-052",
+    "anchor": "added hollowly",
+    "layer": "vocab",
+    "note": "Hollowly: in an empty, forced, unconvincing tone.",
+    "source": "Merriam-Webster, “hollowly”, https://www.merriam-webster.com/dictionary/hollowly",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-053",
+    "anchor": "counterfeit of perfect ease",
+    "layer": "vocab",
+    "note": "Counterfeit: a fake imitation put on to look genuine.",
+    "source": "Merriam-Webster, “counterfeit”, https://www.merriam-webster.com/dictionary/counterfeit",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-054",
+    "anchor": "conscientiously",
+    "layer": "vocab",
+    "note": "Conscientiously: with careful, anxious, dutiful attention.",
+    "source": "Merriam-Webster, “conscientiously”, https://www.merriam-webster.com/dictionary/conscientiously",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-055",
+    "anchor": "nervous circuit",
+    "layer": "vocab",
+    "note": "Circuit: a complete round trip around the outside of a house.",
+    "source": "Merriam-Webster, “circuit”, https://www.merriam-webster.com/dictionary/circuit",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-056",
+    "anchor": "prehistoric marshes",
+    "layer": "vocab",
+    "note": "Prehistoric: belonging to ages before written history; wild and untamed.",
+    "source": "Merriam-Webster, “prehistoric”, https://www.merriam-webster.com/dictionary/prehistoric",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-057",
+    "anchor": "obstinate about being peasantry",
+    "layer": "vocab",
+    "note": "Obstinate: stubbornly refusing to give in; peasantry: humble farm workers.",
+    "source": "Merriam-Webster, “obstinate”, https://www.merriam-webster.com/dictionary/obstinate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-058",
+    "anchor": "spat meditatively",
+    "layer": "vocab",
+    "note": "Meditatively: thoughtfully, lost in quiet, unhurried reflection.",
+    "source": "Merriam-Webster, “meditative”, https://www.merriam-webster.com/dictionary/meditative",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-059",
+    "anchor": "every vestige",
+    "layer": "vocab",
+    "note": "Vestige: the last faint remaining trace of something gone.",
+    "source": "Merriam-Webster, “vestige”, https://www.merriam-webster.com/dictionary/vestige",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-060",
+    "anchor": "simply confounding",
+    "layer": "vocab",
+    "note": "Confounding: completely astonishing and bewildering.",
+    "source": "Merriam-Webster, “confounding”, https://www.merriam-webster.com/dictionary/confounding",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-061",
+    "anchor": "gesture of exultation",
+    "layer": "vocab",
+    "note": "Exultation: joyful, triumphant celebration and pride.",
+    "source": "Merriam-Webster, “exultation”, https://www.merriam-webster.com/dictionary/exultation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-062",
+    "anchor": "recurrent light",
+    "layer": "vocab",
+    "note": "Recurrent: returning again and again at intervals.",
+    "source": "Merriam-Webster, “recurrent”, https://www.merriam-webster.com/dictionary/recurrent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-063",
+    "anchor": "with humiliation",
+    "layer": "vocab",
+    "note": "Humiliation: sharp shame and wounded pride.",
+    "source": "Merriam-Webster, “humiliation”, https://www.merriam-webster.com/dictionary/humiliation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-064",
+    "anchor": "odour of hawthorn",
+    "layer": "vocab",
+    "note": "Hawthorn: a thorny shrub or small tree bearing fragrant spring blossoms.",
+    "source": "Merriam-Webster, “hawthorn”, https://www.merriam-webster.com/dictionary/hawthorn",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-065",
+    "anchor": "swathed in rose",
+    "layer": "vocab",
+    "note": "Swathed: wrapped or draped generously in soft fabric.",
+    "source": "Merriam-Webster, “swathe”, https://www.merriam-webster.com/dictionary/swathe",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-066",
+    "anchor": "intruding into one chamber",
+    "layer": "vocab",
+    "note": "Intruding: entering uninvited where one is not expected.",
+    "source": "Merriam-Webster, “intrude”, https://www.merriam-webster.com/dictionary/intrude",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-067",
+    "anchor": "astounding presence",
+    "layer": "vocab",
+    "note": "Astounding: astonishing; almost too amazing to take in.",
+    "source": "Merriam-Webster, “astounding”, https://www.merriam-webster.com/dictionary/astounding",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-068",
+    "anchor": "consumed with wonder",
+    "layer": "vocab",
+    "note": "Consumed: completely filled and absorbed by an emotion.",
+    "source": "Merriam-Webster, “consume”, https://www.merriam-webster.com/dictionary/consume",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-069",
+    "anchor": "inconceivable pitch",
+    "layer": "vocab",
+    "note": "Inconceivable: beyond what the mind can imagine.",
+    "source": "Merriam-Webster, “inconceivable”, https://www.merriam-webster.com/dictionary/inconceivable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-070",
+    "anchor": "many-coloured disarray",
+    "layer": "vocab",
+    "note": "Disarray: messy, tangled, colorful disorder.",
+    "source": "Merriam-Webster, “disarray”, https://www.merriam-webster.com/dictionary/disarray",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-071",
+    "anchor": "colossal significance",
+    "layer": "vocab",
+    "note": "Significance: deep meaning or importance.",
+    "source": "Merriam-Webster, “significance”, https://www.merriam-webster.com/dictionary/significance",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-072",
+    "anchor": "diminished by one",
+    "layer": "vocab",
+    "note": "Diminished: reduced; made smaller by one.",
+    "source": "Merriam-Webster, “diminish”, https://www.merriam-webster.com/dictionary/diminish",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-073",
+    "anchor": "spasm of embarrassment",
+    "layer": "vocab",
+    "note": "Spasm: a sudden, sharp, involuntary burst of feeling.",
+    "source": "Merriam-Webster, “spasm”, https://www.merriam-webster.com/dictionary/spasm",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-074",
+    "anchor": "solitary lamp",
+    "layer": "vocab",
+    "note": "Solitary: single and standing alone.",
+    "source": "Merriam-Webster, “solitary”, https://www.merriam-webster.com/dictionary/solitary",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-075",
+    "anchor": "expression of bewilderment",
+    "layer": "vocab",
+    "note": "Bewilderment: puzzled confusion and uncertainty.",
+    "source": "Merriam-Webster, “bewilderment”, https://www.merriam-webster.com/dictionary/bewilderment",
+    "status": "draft",
+    "checker": null
+  }
+]

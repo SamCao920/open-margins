@@ -1,0 +1,713 @@
+[
+  {
+    "id": "ch2-001",
+    "anchor": "a valley of ashes",
+    "layer": "place",
+    "note": "Fictional name for the Corona Ash Dumps in Queens, where coal ashes from Brooklyn and Manhattan were dumped in mounds.",
+    "source": "Wikipedia, “Flushing Meadows–Corona Park”, https://en.wikipedia.org/wiki/Flushing_Meadows%E2%80%93Corona_Park",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-002",
+    "anchor": "transcendent effort",
+    "layer": "vocab",
+    "note": "Transcendent: rising beyond ordinary limits.",
+    "source": "Merriam-Webster, “transcendent”, https://www.merriam-webster.com/dictionary/transcendent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-003",
+    "anchor": "impenetrable cloud",
+    "layer": "vocab",
+    "note": "Impenetrable: impossible to see or pass through.",
+    "source": "Merriam-Webster, “impenetrable”, https://www.merriam-webster.com/dictionary/impenetrable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-004",
+    "anchor": "obscure operations",
+    "layer": "vocab",
+    "note": "Obscure: hidden, dim, and hard to make out.",
+    "source": "Merriam-Webster, “obscure”, https://www.merriam-webster.com/dictionary/obscure",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-005",
+    "anchor": "wild wag of an oculist",
+    "layer": "vocab",
+    "note": "Wag: a playful joker; oculist: an eye doctor.",
+    "source": "Merriam-Webster, “oculist”, https://www.merriam-webster.com/dictionary/oculist",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-006",
+    "anchor": "borough of Queens",
+    "layer": "place",
+    "note": "One of the five boroughs of New York City, covering western Long Island across the East River from Manhattan.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “New York City”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_York_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-007",
+    "anchor": "sauntered about",
+    "layer": "vocab",
+    "note": "Sauntered: strolled in a slow, relaxed way.",
+    "source": "Merriam-Webster, “saunter”, https://www.merriam-webster.com/dictionary/saunter",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-008",
+    "anchor": "he’d tanked up",
+    "layer": "vocab",
+    "note": "Tanked up: slang for drank heavily.",
+    "source": "Merriam-Webster, “tank up”, https://www.merriam-webster.com/dictionary/tank%20up",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-009",
+    "anchor": "supercilious assumption",
+    "layer": "vocab",
+    "note": "Supercilious: coolly haughty and patronizing.",
+    "source": "Merriam-Webster, “supercilious”, https://www.merriam-webster.com/dictionary/supercilious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-010",
+    "anchor": "ministering to it",
+    "layer": "vocab",
+    "note": "Ministering: serving or supplying the needs of.",
+    "source": "Merriam-Webster, “minister”, https://www.merriam-webster.com/dictionary/minister",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-011",
+    "anchor": "contiguous to absolutely nothing",
+    "layer": "vocab",
+    "note": "Contiguous: sharing a border; right next to.",
+    "source": "Merriam-Webster, “contiguous”, https://www.merriam-webster.com/dictionary/contiguous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-012",
+    "anchor": "must be a blind",
+    "layer": "vocab",
+    "note": "Blind: a front or cover hiding secret activity.",
+    "source": "Merriam-Webster, “blind”, https://www.merriam-webster.com/dictionary/blind",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-013",
+    "anchor": "sumptuous and romantic apartments",
+    "layer": "vocab",
+    "note": "Sumptuous: richly furnished and expensive.",
+    "source": "Merriam-Webster, “sumptuous”, https://www.merriam-webster.com/dictionary/sumptuous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-014",
+    "anchor": "piece of waste",
+    "layer": "vocab",
+    "note": "Waste: tangled scraps of cotton yarn used by mechanics to wipe grease.",
+    "source": "Merriam-Webster, “waste”, https://www.merriam-webster.com/dictionary/waste",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-015",
+    "anchor": "anaemic",
+    "layer": "vocab",
+    "note": "Anaemic: pale and lacking blood, color, or vigor.",
+    "source": "Merriam-Webster, “anemic”, https://www.merriam-webster.com/dictionary/anemic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-016",
+    "anchor": "slapping him jovially",
+    "layer": "vocab",
+    "note": "Jovially: in a hearty, good-humored way.",
+    "source": "Merriam-Webster, “jovial”, https://www.merriam-webster.com/dictionary/jovial",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-017",
+    "anchor": "dark blue crêpe-de-chine",
+    "layer": "vocab",
+    "note": "Crêpe de Chine: a soft, finely crinkled silk fabric used for dresses.",
+    "source": "Merriam-Webster, “crêpe de Chine”, https://www.merriam-webster.com/dictionary/crepe%20de%20chine",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-018",
+    "anchor": "contained no facet",
+    "layer": "vocab",
+    "note": "Facet: a polished side or aspect, as on a cut gem.",
+    "source": "Merriam-Webster, “facet”, https://www.merriam-webster.com/dictionary/facet",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-019",
+    "anchor": "perceptible vitality",
+    "layer": "vocab",
+    "note": "Perceptible: noticeable; vitality: lively physical energy.",
+    "source": "Merriam-Webster, “vitality”, https://www.merriam-webster.com/dictionary/vitality",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-020",
+    "anchor": "flush in the eye",
+    "layer": "vocab",
+    "note": "Flush: directly, squarely, and without looking away.",
+    "source": "Merriam-Webster, “flush”, https://www.merriam-webster.com/dictionary/flush",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-021",
+    "anchor": "setting torpedoes in a row",
+    "layer": "vocab",
+    "note": "Torpedoes: small paper-wrapped pellets of gravel and explosive that crack loudly when struck or thrown.",
+    "source": "Merriam-Webster, “torpedo”, https://www.merriam-webster.com/dictionary/torpedo",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-022",
+    "anchor": "deferred that much",
+    "layer": "vocab",
+    "note": "Deferred: yielded politely out of respect.",
+    "source": "Merriam-Webster, “defer”, https://www.merriam-webster.com/dictionary/defer",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-023",
+    "anchor": "sensibilities",
+    "layer": "vocab",
+    "note": "Sensibilities: delicate feelings or standards of taste.",
+    "source": "Merriam-Webster, “sensibility”, https://www.merriam-webster.com/dictionary/sensibility",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-024",
+    "anchor": "brown figured muslin",
+    "layer": "vocab",
+    "note": "Figured muslin: lightweight cotton cloth printed with a woven or dyed pattern.",
+    "source": "Merriam-Webster, “muslin”, https://www.merriam-webster.com/dictionary/muslin",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-025",
+    "anchor": "bought a copy of Town Tattle",
+    "layer": "allusion",
+    "note": "Fictional New York gossip weekly modeled on Town Topics, a real society scandal magazine of the era.",
+    "source": "Wikipedia, “Town Topics (magazine)”, https://en.wikipedia.org/wiki/Town_Topics",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-026",
+    "anchor": "John D. Rockefeller",
+    "layer": "history",
+    "note": "American industrialist (1839–1937) who founded the Standard Oil Company and became the wealthiest American of his era.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Rockefeller, John Davison”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Rockefeller%2C_John_Davison",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-027",
+    "anchor": "indeterminate breed",
+    "layer": "vocab",
+    "note": "Indeterminate: uncertain; impossible to identify clearly.",
+    "source": "Merriam-Webster, “indeterminate”, https://www.merriam-webster.com/dictionary/indeterminate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-028",
+    "anchor": "more of an Airedale",
+    "layer": "vocab",
+    "note": "Airedale: a large, wiry-coated black-and-tan terrier breed.",
+    "source": "Merriam-Webster, “Airedale”, https://www.merriam-webster.com/dictionary/Airedale",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-029",
+    "anchor": "with rapture",
+    "layer": "vocab",
+    "note": "Rapture: intense delight and excitement.",
+    "source": "Merriam-Webster, “rapture”, https://www.merriam-webster.com/dictionary/rapture",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-030",
+    "anchor": "Fifth Avenue",
+    "layer": "place",
+    "note": "Broad north-south avenue in Manhattan, famed in the 1920s for luxury shops, clubs, and grand mansions.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “New York City”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_York_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-031",
+    "anchor": "almost pastoral",
+    "layer": "vocab",
+    "note": "Pastoral: peaceful and rural, like green countryside.",
+    "source": "Merriam-Webster, “pastoral”, https://www.merriam-webster.com/dictionary/pastoral",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-032",
+    "anchor": "interposed Tom quickly",
+    "layer": "vocab",
+    "note": "Interposed: broke in with a remark.",
+    "source": "Merriam-Webster, “interpose”, https://www.merriam-webster.com/dictionary/interpose",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-033",
+    "anchor": "West Hundreds",
+    "layer": "place",
+    "note": "Upper West Side neighborhoods of Manhattan above 100th Street; 158th Street lies in Washington Heights.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “New York City”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/New_York_City",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-034",
+    "anchor": "regal homecoming glance",
+    "layer": "vocab",
+    "note": "Regal: royal, stately, and commanding.",
+    "source": "Merriam-Webster, “regal”, https://www.merriam-webster.com/dictionary/regal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-035",
+    "anchor": "went haughtily in",
+    "layer": "vocab",
+    "note": "Haughtily: proudly, loftily, and disdainfully.",
+    "source": "Merriam-Webster, “haughty”, https://www.merriam-webster.com/dictionary/haughty",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-036",
+    "anchor": "gardens of Versailles",
+    "layer": "place",
+    "note": "Formal landscaped gardens of the royal palace built for Louis XIV southwest of Paris, famed for fountains and manicured lawns.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Versailles”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Versailles",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-037",
+    "anchor": "the countenance of",
+    "layer": "vocab",
+    "note": "Countenance: face or facial expression.",
+    "source": "Merriam-Webster, “countenance”, https://www.merriam-webster.com/dictionary/countenance",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-038",
+    "anchor": "together with a copy of Simon Called Peter",
+    "layer": "allusion",
+    "note": "Popular 1921 novel by Robert Keable about a World War I British army chaplain’s affair with a nurse.",
+    "source": "Wikipedia, “Simon Called Peter”, https://en.wikipedia.org/wiki/Simon_Called_Peter",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-039",
+    "anchor": "small scandal magazines of Broadway",
+    "layer": "history",
+    "note": "In the 1920s, cheap New York sheets sold gossip about Broadway theatre stars, society divorces, and nightlife.",
+    "source": "Wikipedia, “Town Topics (magazine)”, https://en.wikipedia.org/wiki/Town_Topics",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-040",
+    "anchor": "on his own initiative",
+    "layer": "vocab",
+    "note": "Initiative: acting on one’s own without being asked.",
+    "source": "Merriam-Webster, “initiative”, https://www.merriam-webster.com/dictionary/initiative",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-041",
+    "anchor": "decomposed apathetically",
+    "layer": "vocab",
+    "note": "Apathetically: sluggishly, as if without interest or energy.",
+    "source": "Merriam-Webster, “apathetic”, https://www.merriam-webster.com/dictionary/apathetic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-042",
+    "anchor": "company commenced",
+    "layer": "vocab",
+    "note": "Commenced: began to arrive and gather.",
+    "source": "Merriam-Webster, “commence”, https://www.merriam-webster.com/dictionary/commence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-043",
+    "anchor": "rakish angle",
+    "layer": "vocab",
+    "note": "Rakish: jaunty, tilted, and slightly daring.",
+    "source": "Merriam-Webster, “rakish”, https://www.merriam-webster.com/dictionary/rakish",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-044",
+    "anchor": "incessant clicking",
+    "layer": "vocab",
+    "note": "Incessant: continuing steadily without ever stopping.",
+    "source": "Merriam-Webster, “incessant”, https://www.merriam-webster.com/dictionary/incessant",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-045",
+    "anchor": "proprietary haste",
+    "layer": "vocab",
+    "note": "Proprietary: acting like an owner.",
+    "source": "Merriam-Webster, “proprietary”, https://www.merriam-webster.com/dictionary/proprietary",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-046",
+    "anchor": "laughed immoderately",
+    "layer": "vocab",
+    "note": "Immoderately: excessively; far more than called for.",
+    "source": "Merriam-Webster, “immoderate”, https://www.merriam-webster.com/dictionary/immoderate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-047",
+    "anchor": "an ectoplasm on the wall",
+    "layer": "vocab",
+    "note": "Ectoplasm: a ghostly misty substance supposedly seen at spiritualist seances.",
+    "source": "Merriam-Webster, “ectoplasm”, https://www.merriam-webster.com/dictionary/ectoplasm",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-048",
+    "anchor": "shrill, languid",
+    "layer": "vocab",
+    "note": "Shrill: high-pitched and piercing; languid: drooping and tired.",
+    "source": "Merriam-Webster, “shrill”, https://www.merriam-webster.com/dictionary/shrill",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-049",
+    "anchor": "cream-coloured chiffon",
+    "layer": "vocab",
+    "note": "Chiffon: a sheer, light, flowing silk or rayon fabric.",
+    "source": "Merriam-Webster, “chiffon”, https://www.merriam-webster.com/dictionary/chiffon",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-050",
+    "anchor": "impressive hauteur",
+    "layer": "vocab",
+    "note": "Hauteur: lofty, haughty, disdainful pride.",
+    "source": "Merriam-Webster, “hauteur”, https://www.merriam-webster.com/dictionary/hauteur",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-051",
+    "anchor": "violently affected",
+    "layer": "vocab",
+    "note": "Affected: artificial and put on to impress.",
+    "source": "Merriam-Webster, “affected”, https://www.merriam-webster.com/dictionary/affected",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-052",
+    "anchor": "high, mincing shout",
+    "layer": "vocab",
+    "note": "Mincing: overly dainty and unnatural in speech or manner.",
+    "source": "Merriam-Webster, “mincing”, https://www.merriam-webster.com/dictionary/mincing",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-053",
+    "anchor": "had my appendicitis out",
+    "layer": "vocab",
+    "note": "Myrtle confuses appendicitis, inflammation of the appendix, with an appendectomy, its surgical removal.",
+    "source": "Merriam-Webster, “appendicitis”, https://www.merriam-webster.com/dictionary/appendicitis",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-054",
+    "anchor": "raising her eyebrow in disdain",
+    "layer": "vocab",
+    "note": "Disdain: scornful pride and looking down on something.",
+    "source": "Merriam-Webster, “disdain”, https://www.merriam-webster.com/dictionary/disdain",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-055",
+    "anchor": "yawned audibly",
+    "layer": "vocab",
+    "note": "Audibly: loudly enough to be heard.",
+    "source": "Merriam-Webster, “audible”, https://www.merriam-webster.com/dictionary/audible",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-056",
+    "anchor": "shiftlessness",
+    "layer": "vocab",
+    "note": "Shiftlessness: laziness and lack of ambition.",
+    "source": "Merriam-Webster, “shiftless”, https://www.merriam-webster.com/dictionary/shiftless",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-057",
+    "anchor": "flounced over to the dog",
+    "layer": "vocab",
+    "note": "Flounced: moved with an exaggerated, theatrical bounce.",
+    "source": "Merriam-Webster, “flounce”, https://www.merriam-webster.com/dictionary/flounce",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-058",
+    "anchor": "Montauk Point—The Gulls",
+    "layer": "place",
+    "note": "Montauk Point is the rocky easternmost tip of Long Island, New York, projecting out into the Atlantic Ocean.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Long Island”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Long_Island",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-059",
+    "anchor": "Kaiser Wilhelm’s",
+    "layer": "history",
+    "note": "Wilhelm II (1859–1941), the last German Emperor, who led Germany in World War I and abdicated in 1918.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “William II. of Germany”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/William_II._of_Germany",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-060",
+    "anchor": "absorbing information",
+    "layer": "vocab",
+    "note": "Absorbing: gripping and holding full attention.",
+    "source": "Merriam-Webster, “absorbing”, https://www.merriam-webster.com/dictionary/absorbing",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-061",
+    "anchor": "get the entry",
+    "layer": "vocab",
+    "note": "Entry: social admission or access into an exclusive circle.",
+    "source": "Merriam-Webster, “entry”, https://www.merriam-webster.com/dictionary/entry",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-062",
+    "anchor": "violent and obscene",
+    "layer": "vocab",
+    "note": "Obscene: shockingly foul or offensive in speech.",
+    "source": "Merriam-Webster, “obscene”, https://www.merriam-webster.com/dictionary/obscene",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-063",
+    "anchor": "elaborateness",
+    "layer": "vocab",
+    "note": "Elaborateness: needlessly complicated, spun-out detail.",
+    "source": "Merriam-Webster, “elaborate”, https://www.merriam-webster.com/dictionary/elaborate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-064",
+    "anchor": "more discreet",
+    "layer": "vocab",
+    "note": "Discreet: careful to avoid gossip or public attention.",
+    "source": "Merriam-Webster, “discreet”, https://www.merriam-webster.com/dictionary/discreet",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-065",
+    "anchor": "back from Monte Carlo",
+    "layer": "place",
+    "note": "Famous resort district and gambling casino in the principality of Monaco on the French Riviera coast.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Monaco”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Monaco",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-066",
+    "anchor": "by way of Marseilles",
+    "layer": "place",
+    "note": "Major French seaport on the Mediterranean coast, east of the Rhone delta and west of Monaco.",
+    "source": "Encyclopædia Britannica, 11th ed. (1911), “Marseilles”, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Marseilles",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-067",
+    "anchor": "got gyped",
+    "layer": "vocab",
+    "note": "Gyped: slang for cheated or swindled.",
+    "source": "Merriam-Webster, “gyp”, https://www.merriam-webster.com/dictionary/gyp",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-068",
+    "anchor": "declared vigorously",
+    "layer": "vocab",
+    "note": "Vigorously: with strong energy and force.",
+    "source": "Merriam-Webster, “vigorous”, https://www.merriam-webster.com/dictionary/vigorous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-069",
+    "anchor": "a little kike",
+    "layer": "vocab",
+    "note": "Kike: an offensive ethnic slur against Jewish people.",
+    "source": "Merriam-Webster, “kike”, https://www.merriam-webster.com/dictionary/kike",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-070",
+    "anchor": "said Myrtle, ambiguously",
+    "layer": "vocab",
+    "note": "Ambiguously: unclearly, leaving room for more than one meaning.",
+    "source": "Merriam-Webster, “ambiguous”, https://www.merriam-webster.com/dictionary/ambiguous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-071",
+    "anchor": "about breeding",
+    "layer": "vocab",
+    "note": "Breeding: refined manners and social background.",
+    "source": "Merriam-Webster, “breeding”, https://www.merriam-webster.com/dictionary/breeding",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-072",
+    "anchor": "cried to beat the band",
+    "layer": "vocab",
+    "note": "To beat the band: slang meaning noisily and with full force.",
+    "source": "Merriam-Webster, “to beat the band”, https://www.merriam-webster.com/dictionary/to%20beat%20the%20band",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-073",
+    "anchor": "wild, strident argument",
+    "layer": "vocab",
+    "note": "Strident: harsh, loud, and grating.",
+    "source": "Merriam-Webster, “strident”, https://www.merriam-webster.com/dictionary/strident",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-074",
+    "anchor": "simultaneously enchanted and repelled",
+    "layer": "vocab",
+    "note": "Enchanted: charmed; repelled: disgusted and driven away.",
+    "source": "Merriam-Webster, “repel”, https://www.merriam-webster.com/dictionary/repel",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-075",
+    "anchor": "artificial laughter",
+    "layer": "vocab",
+    "note": "Artificial: forced and not genuine.",
+    "source": "Merriam-Webster, “artificial”, https://www.merriam-webster.com/dictionary/artificial",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-076",
+    "anchor": "short deft movement",
+    "layer": "vocab",
+    "note": "Deft: quick, crisp, and practiced.",
+    "source": "Merriam-Webster, “deft”, https://www.merriam-webster.com/dictionary/deft",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-077",
+    "anchor": "bleeding fluently",
+    "layer": "vocab",
+    "note": "Fluently: flowing freely and smoothly.",
+    "source": "Merriam-Webster, “fluently”, https://www.merriam-webster.com/dictionary/fluently",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-078",
+    "anchor": "Pennsylvania Station",
+    "layer": "place",
+    "note": "Grand Beaux-Arts railway terminal in Midtown Manhattan opened in 1910, serving trains to and from Long Island.",
+    "source": "Wikipedia, “Pennsylvania Station (1910–1963)”, https://en.wikipedia.org/wiki/Pennsylvania_Station_(1910%E2%80%931963)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-079",
+    "anchor": "the morning Tribune",
+    "layer": "history",
+    "note": "The New-York Tribune, a prominent daily morning newspaper founded in 1841 by editor Horace Greeley.",
+    "source": "Wikipedia, “New-York Tribune”, https://en.wikipedia.org/wiki/New-York_Tribune",
+    "status": "draft",
+    "checker": null
+  }
+]

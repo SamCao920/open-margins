@@ -165,5 +165,32 @@ window.OMCOVERS = (function () {
       sea(88, 2.4, 14, 3, '#1f3a4b', '#efe3c3') + sea(96, 2.6, 16, -2, '#162c3a', '#efe3c3') + sea(105, 2.8, 18, 5, '#0f2230', '#efe3c3')) };
   })();
 
+  // THE GREAT GATSBY: the green light at the end of the dock across the bay.
+  (function () {
+    let halo = '';
+    for (let i = 0; i < 6; i++) halo += C(74, 58, 7 + i * 5.2, 'none', ' stroke="#5be095" stroke-width="' + f(.85 - i * .1) + '" opacity="' + f(.78 - i * .11) + '"');
+    let stars = '';
+    [[14, 14, 2.2], [32, 22, 1.4], [52, 12, 1.8], [86, 18, 1.6], [22, 38, 1.2], [62, 28, 1.1], [92, 34, 1.3]].forEach(s => {
+      stars += s[2] > 1.7 ? star(s[0], s[1], s[2], '#efe3c3') : C(s[0], s[1], s[2], '#efe3c3');
+    });
+    let refl = '';
+    for (let y = 78; y <= 106; y += 5) {
+      const w = 4 + (y - 78) * .35;
+      refl += R(f(74 - w / 2), y, f(w), 1.6, '#5be095', ' opacity="' + f(.75 - (y - 78) * .018) + '"');
+    }
+    out['great-gatsby'] = { paper: '#efe3c3', ink: '#17233b', svg: svg('gg',
+      R(0, 0, 100, 112, '#17233b') +
+      '<g mask="url(#ma-gg)"><rect width="100" height="72" fill="url(#dt-gg)" style="color:#2b426b" opacity=".7"/></g>' +
+      stars +
+      P('M0 68 C16 62 34 66 56 64 C74 62 88 64 100 60 V76 H0 Z', '#0e1729') +
+      P('M8 65 V52 L14 46 L20 52 V65 Z M18 65 V55 H34 V65 Z M32 65 V50 L36 45 L40 50 V65 Z', '#0e1729') +
+      R(21, 58, 2.5, 3.5, '#f2c25b') + R(25.5, 58, 2.5, 3.5, '#f2c25b') + R(30, 58, 2.5, 3.5, '#f2c25b') + R(12.5, 55, 3, 4, '#f2c25b') +
+      sea(71, 2.1, 14, 2, '#1d3759', '#efe3c3') + sea(79, 2.3, 16, -3, '#152944', '#efe3c3') + sea(88, 2.5, 18, 4, '#1b3150', '#efe3c3') + sea(98, 2.8, 20, -2, '#0e1b30', '#efe3c3') +
+      refl +
+      R(56, 67, 22, 3, '#14100c') + L('M60 70 V78 M68 70 V78 M74 67 V78', '#14100c', 1.8) +
+      L('M74 67 V60', '#14100c', 1.6) +
+      halo + C(74, 58, 4.6, '#2eb872') + C(74, 58, 2.4, '#b8ffd6')) };
+  })();
+
   return out;
 })();
