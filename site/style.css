@@ -928,4 +928,4 @@ body:not(.type-focus) .type-text .caret { box-shadow: inset 0 -2px 0 var(--faint
 .plate-band { flex: 1; display: flex; flex-direction: column; justify-content: center; text-align: center; padding: .3em .8em .35em; color: var(--ink2, var(--ink)); border-top: .14em solid var(--ink2, var(--hair)); }
 .plate-band .cover-title { color: var(--ink2, var(--ink)); font-size: .92em; letter-spacing: .06em; margin: 0; line-height: 1.12; }
 .plate-band .cover-title.long, .plate-band .cover-title.xlong { font-size: .78em; letter-spacing: .04em; }
-.plate-by { margin-top: .35em; font-size: .46em; letter-spacing: .1em; white-space: nowrap; text-transform: uppercase; opacity: .8; }
+.plate-by { margin-top: .35em; font-size: .43em; letter-spacing: .07em; white-space: nowrap; text-transform: uppercase; opacity: .8; }
