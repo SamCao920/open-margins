@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ch8-001",
+    "anchor": "dahlia",
+    "layer": "vocab",
+    "note": "Dahlia: a bright, many-petaled garden flower native to Mexico, evoking the hot circular theatre chandelier.",
+    "source": "Merriam-Webster, “dahlia”, https://www.merriam-webster.com/dictionary/dahlia",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-002",
+    "anchor": "opera-glass",
+    "layer": "vocab",
+    "note": "Opera-glass: compact pair of low-power binoculars used in theatre boxes.",
+    "source": "Merriam-Webster, “opera glass”, https://www.merriam-webster.com/dictionary/opera_glass",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-003",
+    "anchor": "Good pilgrim",
+    "layer": "allusion",
+    "note": "Quotes Romeo and Juliet (Act I, Scene 5), where Romeo first woos Juliet at the Capulet ball through a shared sonnet comparing lips and hands to pilgrims and saints.",
+    "source": "Wikipedia, “Romeo and Juliet”, https://en.wikipedia.org/wiki/Romeo_and_Juliet",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-004",
+    "anchor": "declaimed",
+    "layer": "vocab",
+    "note": "Declaimed: recited lines loudly in an artificial, overly dramatic style.",
+    "source": "Merriam-Webster, “declaim”, https://www.merriam-webster.com/dictionary/declaim",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-005",
+    "anchor": "elocution",
+    "layer": "vocab",
+    "note": "Elocution: formal schooling in clear speech projection, breath, and theatrical gesture.",
+    "source": "Merriam-Webster, “elocution”, https://www.merriam-webster.com/dictionary/elocution",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-006",
+    "anchor": "Too like the lightning",
+    "layer": "allusion",
+    "note": "From Juliet’s balcony speech in Romeo and Juliet (Act II, Scene 2), fearing that vows sworn so hastily may vanish like lightning.",
+    "source": "Wikipedia, “Romeo and Juliet”, https://en.wikipedia.org/wiki/Romeo_and_Juliet",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-007",
+    "anchor": "fiasco",
+    "layer": "vocab",
+    "note": "Fiasco: an embarrassing, total, and public failure.",
+    "source": "Merriam-Webster, “fiasco”, https://www.merriam-webster.com/dictionary/fiasco",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-008",
+    "anchor": "Beatrice",
+    "layer": "allusion",
+    "note": "Refers to Shakespeare’s luminous heroines: Rosalind (As You Like It), Portia (The Merchant of Venice), witty Beatrice (Much Ado About Nothing), and loyal Cordelia (King Lear).",
+    "source": "Wikipedia, “Beatrice (Much Ado About Nothing)”, https://en.wikipedia.org/wiki/Beatrice_(Much_Ado_About_Nothing)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-009",
+    "anchor": "profanation",
+    "layer": "vocab",
+    "note": "Profanation: degrading or irreverently cheapening something held sacred.",
+    "source": "Merriam-Webster, “profanation”, https://www.merriam-webster.com/dictionary/profanation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-010",
+    "anchor": "Covent Garden",
+    "layer": "place",
+    "note": "London’s historic wholesale market for flowers, fruit, and vegetables north of the Strand, busiest before dawn.",
+    "source": "Wikipedia, “Covent Garden”, https://en.wikipedia.org/wiki/Covent_Garden",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-011",
+    "anchor": "anodyne",
+    "layer": "vocab",
+    "note": "Anodyne: something soothing that dulls mental or bodily pain.",
+    "source": "Merriam-Webster, “anodyne”, https://www.merriam-webster.com/dictionary/anodyne",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-012",
+    "anchor": "piazza",
+    "layer": "place",
+    "note": "Inigo Jones’s seventeenth-century arcaded public square surrounding Covent Garden’s open market pavilions and flower stalls.",
+    "source": "Wikipedia, “Covent Garden”, https://en.wikipedia.org/wiki/Covent_Garden",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-013",
+    "anchor": "nacre-coloured",
+    "layer": "vocab",
+    "note": "Nacre-coloured: shimmering pearly iridescent like mother-of-pearl lining a seashell.",
+    "source": "Merriam-Webster, “nacre”, https://www.merriam-webster.com/dictionary/nacre",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-014",
+    "anchor": "Doge’s barge",
+    "layer": "history",
+    "note": "The Bucintoro, the lavishly carved and gilded state galley from which the Doge (chief magistrate) of Venice wed the Adriatic Sea.",
+    "source": "Wikipedia, “Bucentaur”, https://en.wikipedia.org/wiki/Bucentaur",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-015",
+    "anchor": "tarnished",
+    "layer": "vocab",
+    "note": "Tarnished: dulled, stained, or spoiled of original brilliance.",
+    "source": "Merriam-Webster, “tarnish”, https://www.merriam-webster.com/dictionary/tarnish",
+    "status": "draft",
+    "checker": null
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ch1-001",
+    "anchor": "Caliban seeing",
+    "layer": "allusion",
+    "note": "In Shakespeare’s The Tempest, Caliban is a deformed, brutish island native; Wilde compares readers who resent realism to Caliban confronting his own reflection.",
+    "source": "Wikipedia, “Caliban”, https://en.wikipedia.org/wiki/Caliban",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-002",
+    "anchor": "morbid",
+    "layer": "vocab",
+    "note": "Morbid: unhealthily gloomy or absorbed in sickness and moral decay.",
+    "source": "Merriam-Webster, “morbid”, https://www.merriam-webster.com/dictionary/morbid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-003",
+    "anchor": "unpardonable mannerism",
+    "layer": "vocab",
+    "note": "Mannerism: an affected, exaggerated, or overused stylistic habit in art or speech.",
+    "source": "Merriam-Webster, “mannerism”, https://www.merriam-webster.com/dictionary/mannerism",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-004",
+    "anchor": "surface and symbol",
+    "layer": "vocab",
+    "note": "Surface and symbol: outward artistic appearance paired with hidden metaphorical meaning.",
+    "source": "Merriam-Webster, “symbol”, https://www.merriam-webster.com/dictionary/symbol",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-005",
+    "anchor": "surface do so at their peril",
+    "layer": "vocab",
+    "note": "Peril: serious risk, danger, or hazard.",
+    "source": "Merriam-Webster, “peril”, https://www.merriam-webster.com/dictionary/peril",
+    "status": "draft",
+    "checker": null
+  }
+]

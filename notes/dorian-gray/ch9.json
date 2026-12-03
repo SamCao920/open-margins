@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ch9-001",
+    "anchor": "old Sevres",
+    "layer": "history",
+    "note": "Fine French porcelain crafted at the royal factory in Sèvres near Paris, prized across Europe for glazed colors and gilding.",
+    "source": "Wikipedia, “Manufacture nationale de Sèvres”, https://en.wikipedia.org/wiki/Manufacture_nationale_de_S%C3%A8vres",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-002",
+    "anchor": "Louis-Quinze",
+    "layer": "history",
+    "note": "Graceful, curving asymmetrical French Rococo decorative style flourishing in Paris under King Louis XV (r. 1715–1774).",
+    "source": "Wikipedia, “Louis XV style”, https://en.wikipedia.org/wiki/Louis_XV_style",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-003",
+    "anchor": "Jermyn Street",
+    "layer": "place",
+    "note": "Exclusive street in St. James’s, London, known in Victorian times both for bespoke shirtmakers and discreet private moneylenders catering to aristocratic debtors.",
+    "source": "Wikipedia, “Jermyn Street”, https://en.wikipedia.org/wiki/Jermyn_Street",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-004",
+    "anchor": "florid",
+    "layer": "vocab",
+    "note": "Florid: elaborately ornate, flowery, and richly curved in pattern.",
+    "source": "Merriam-Webster, “florid”, https://www.merriam-webster.com/dictionary/florid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-005",
+    "anchor": "reparation",
+    "layer": "vocab",
+    "note": "Reparation: the act of making amends for harm or an unjust wrong.",
+    "source": "Merriam-Webster, “reparation”, https://www.merriam-webster.com/dictionary/reparation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-006",
+    "anchor": "absolution",
+    "layer": "vocab",
+    "note": "Absolution: formal pardon or release from guilt and punishment for sin.",
+    "source": "Merriam-Webster, “absolution”, https://www.merriam-webster.com/dictionary/absolution",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-007",
+    "anchor": "either prussic acid",
+    "layer": "history",
+    "note": "Common nineteenth-century name for hydrogen cyanide—a fast, lethal poison used in photography, gilding, and chemical labs—alongside toxic white lead makeup.",
+    "source": "Wikipedia, “Hydrogen cyanide”, https://en.wikipedia.org/wiki/Hydrogen_cyanide",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-008",
+    "anchor": "The Standard",
+    "layer": "history",
+    "note": "London conservative daily newspaper founded in 1827, widely read in upper-class households alongside The Times.",
+    "source": "Wikipedia, “Evening Standard”, https://en.wikipedia.org/wiki/Evening_Standard",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-009",
+    "anchor": "a Patti night",
+    "layer": "history",
+    "note": "An evening featuring superstar soprano Adelina Patti (1843–1919), whose London Covent Garden appearances commanded huge audiences and high ticket prices.",
+    "source": "Wikipedia, “Adelina Patti”, https://en.wikipedia.org/wiki/Adelina_Patti",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-010",
+    "anchor": "gold-latten",
+    "layer": "vocab",
+    "note": "Latten: thin hammered brass or golden-colored mixed copper-zinc sheet.",
+    "source": "Wiktionary, “latten”, https://en.wiktionary.org/wiki/latten",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-011",
+    "anchor": "absolutely nil",
+    "layer": "vocab",
+    "note": "Nil: zero, nothing at all (Latin for “nothing”).",
+    "source": "Merriam-Webster, “nil”, https://www.merriam-webster.com/dictionary/nil",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-012",
+    "anchor": "asphodel",
+    "layer": "allusion",
+    "note": "In ancient Greek poetry, pale spiky lilies covering the Asphodel Meadows of the shadowy Underworld.",
+    "source": "Wikipedia, “Asphodel Meadows”, https://en.wikipedia.org/wiki/Asphodel_Meadows",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-013",
+    "anchor": "mauve",
+    "layer": "history",
+    "note": "First mass-produced synthetic aniline dye (discovered 1856 by William Perkin), launching a mid-to-late Victorian fashion craze for pale lilac tones.",
+    "source": "Wikipedia, “Mauveine”, https://en.wikipedia.org/wiki/Mauveine",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-014",
+    "anchor": "conjugal felicity",
+    "layer": "vocab",
+    "note": "Conjugal felicity: happy, harmonious married bliss between spouses.",
+    "source": "Merriam-Webster, “conjugal”, https://www.merriam-webster.com/dictionary/conjugal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-015",
+    "anchor": "Cyril Tourneur",
+    "layer": "history",
+    "note": "Jacobean playwrights John Webster (The Duchess of Malfi), John Ford (’Tis Pity She’s a Whore), and Cyril Tourneur, famed for brooding early-1600s revenge tragedies.",
+    "source": "Wikipedia, “Cyril Tourneur”, https://en.wikipedia.org/wiki/Cyril_Tourneur",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-016",
+    "anchor": "daughter of Brabantio",
+    "layer": "allusion",
+    "note": "Desdemona, daughter of Venetian senator Brabantio, tragically smothered by her jealous husband in Shakespeare’s Othello.",
+    "source": "Wikipedia, “Desdemona”, https://en.wikipedia.org/wiki/Desdemona",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-017",
+    "anchor": "grand tier",
+    "layer": "history",
+    "note": "The principal private-box balcony tier just above the stalls at London’s Royal Opera House, Covent Garden.",
+    "source": "Wikipedia, “Royal Opera House”, https://en.wikipedia.org/wiki/Royal_Opera_House",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-018",
+    "anchor": "cognizance",
+    "layer": "vocab",
+    "note": "Cognizance: conscious awareness, notice, or mental grasp of something.",
+    "source": "Merriam-Webster, “cognizance”, https://www.merriam-webster.com/dictionary/cognizance",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-019",
+    "anchor": "winsome",
+    "layer": "vocab",
+    "note": "Winsome: charming, sweet, and winning in an innocent, childlike way.",
+    "source": "Merriam-Webster, “winsome”, https://www.merriam-webster.com/dictionary/winsome",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-020",
+    "anchor": "desecration",
+    "layer": "vocab",
+    "note": "Desecration: violating or defiling something precious and revered.",
+    "source": "Merriam-Webster, “desecration”, https://www.merriam-webster.com/dictionary/desecration",
+    "status": "draft",
+    "checker": null
+  }
+]

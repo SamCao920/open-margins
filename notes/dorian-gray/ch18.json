@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ch18-001",
+    "anchor": "Robinsoniana",
+    "layer": "history",
+    "note": "Victorian horticultural practice of naming newly cultivated orchid hybrids with Latinized surnames (-iana) after patrons, collectors, or gardeners.",
+    "source": "Wikipedia, “Orchid”, https://en.wikipedia.org/wiki/Orchid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-002",
+    "anchor": "Tartuffe",
+    "layer": "allusion",
+    "note": "The sanctimonious religious hypocrite at the center of French playwright Molière’s classic 1664 comedy Tartuffe.",
+    "source": "Wikipedia, “Tartuffe”, https://en.wikipedia.org/wiki/Tartuffe",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-003",
+    "anchor": "seven deadly virtues,",
+    "layer": "allusion",
+    "note": "Lord Henry’s playful inversion of the traditional Christian Seven Deadly Sins (pride, greed, wrath, envy, lust, gluttony, sloth).",
+    "source": "Wikipedia, “Seven deadly sins”, https://en.wikipedia.org/wiki/Seven_deadly_sins",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-004",
+    "anchor": "Parthian manner",
+    "layer": "history",
+    "note": "Ancient Parthian cavalry tactic—called the “Parthian shot”—of firing arrows backward at pursuing enemies while pretending to flee.",
+    "source": "Wikipedia, “Parthian shot”, https://en.wikipedia.org/wiki/Parthian_shot",
+    "status": "draft",
+    "checker": null
+  }
+]

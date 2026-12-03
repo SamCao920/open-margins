@@ -1,6 +1,6 @@
 # Paintings and engravings
 
-All fifteen images are in the public domain (their painters died more than a century
+All sixteen images are in the public domain (their painters died more than a century
 ago). The photographs and scans were downloaded from Wikimedia Commons, where they are marked
 public domain, by `.github/workflows/fetch-art.yml`, then resized for the web.
 
@@ -21,3 +21,4 @@ public domain, by `.github/workflows/fetch-art.yml`, then resized for the web.
 | liberty-*.jpg | Eastman Johnson, *A Ride for Liberty — The Fugitive Slaves* (1862), Brooklyn Museum, a frontispiece for Narrative of the Life of Frederick Douglass | https://commons.wikimedia.org/wiki/File:Eastman_Johnson_-_A_Ride_for_Liberty_--_The_Fugitive_Slaves_-_Google_Art_Project.jpg |
 | wanderer-*.jpg | Caspar David Friedrich, *Wanderer above the Sea of Fog* (c. 1818), Kunsthalle Hamburg, a frontispiece for Frankenstein | https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg |
 | richmond-*.jpg | J. M. W. Turner, *View of Richmond Hill and Bridge* (1808), Tate, London, a frontispiece for The Time Machine | https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_View_of_Richmond_Hill_and_Bridge_-_Google_Art_Project.jpg |
+| robertson-*.jpg | John Singer Sargent, *W. Graham Robertson* (1894), Tate, London, a frontispiece for The Picture of Dorian Gray | https://commons.wikimedia.org/wiki/File:W._Graham_Robertson.jpg |

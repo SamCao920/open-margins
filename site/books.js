@@ -104,5 +104,14 @@ window.OMBOOKS = {
     textNote: 'First published in book form in 1895 (Heinemann); text follows Project Gutenberg’s HTML edition with its sixteen numbered chapters and Epilogue preserved, and precomposed ellipses set as three dots for typing mode.',
     blurb: 'A Victorian scientist builds a brass-and-quartz machine to cross the Fourth Dimension and journeys eight hundred thousand years forward—then to the dying edge of Earth.',
     meta: 'The complete 1895 novella, in sixteen chapters and an epilogue'
+  },
+  'dorian-gray': {
+    form: 'Novel', notes: 329,
+    title: 'The Picture of Dorian Gray', coverTitle: 'The Picture of<br>Dorian Gray', spineTitle: 'Dorian Gray', sub: 'A Novel', author: 'Oscar Wilde', year: 1891, chapters: 21,
+    unit: 'Section', cloth: '#3d1c24', gutenberg: 174, coverClass: 'long',
+    titles: ['The Preface', 'Chapter I', 'Chapter II', 'Chapter III', 'Chapter IV', 'Chapter V', 'Chapter VI', 'Chapter VII', 'Chapter VIII', 'Chapter IX', 'Chapter X', 'Chapter XI', 'Chapter XII', 'Chapter XIII', 'Chapter XIV', 'Chapter XV', 'Chapter XVI', 'Chapter XVII', 'Chapter XVIII', 'Chapter XIX', 'Chapter XX'],
+    textNote: 'Revised and expanded twenty-chapter edition of 1891 (with its famous Preface), set in the reader across twenty-one sections; precomposed ellipses are set as three dots for typing mode.',
+    blurb: 'Charmed by a cynical aristocrat’s gospel of youth and beauty, a handsome young Londoner wishes his newly painted portrait would age and bear his sins in his stead.',
+    meta: 'The complete 1891 novel, with its Preface and twenty chapters'
   }
 };

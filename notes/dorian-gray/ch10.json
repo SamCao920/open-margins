@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ch10-001",
+    "anchor": "The Globe",
+    "layer": "history",
+    "note": "London evening newspaper founded in 1803, nicknamed the “pink ’un” after its salmon-tinted paper in the late nineteenth century.",
+    "source": "Wikipedia, “The Globe (London newspaper)”, https://en.wikipedia.org/wiki/The_Globe_(London_newspaper)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-002",
+    "anchor": "ennui",
+    "layer": "vocab",
+    "note": "Ennui: deep, listless boredom and weariness brought on by satiety or aimlessness.",
+    "source": "Merriam-Webster, “ennui”, https://www.merriam-webster.com/dictionary/ennui",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-003",
+    "anchor": "misanthrope",
+    "layer": "vocab",
+    "note": "Misanthrope: someone who dislikes, distrusts, or avoids human society.",
+    "source": "Merriam-Webster, “misanthrope”, https://www.merriam-webster.com/dictionary/misanthrope",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-004",
+    "anchor": "Gautier",
+    "layer": "allusion",
+    "note": "French writer Théophile Gautier (1811–1872), pioneer of the “art for art’s sake” doctrine celebrating visual form as consolation against pain.",
+    "source": "Wikipedia, “Théophile Gautier”, https://en.wikipedia.org/wiki/Th%C3%A9ophile_Gautier",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-005",
+    "anchor": "vellum-covered",
+    "layer": "vocab",
+    "note": "Vellum: fine smooth parchment prepared from calfskin and used for luxury bookbindings.",
+    "source": "Merriam-Webster, “vellum”, https://www.merriam-webster.com/dictionary/vellum",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-006",
+    "anchor": "Marlow",
+    "layer": "place",
+    "note": "Picturesque market town on the River Thames in Buckinghamshire upstream from London, popular for summer boating excursions.",
+    "source": "Wikipedia, “Marlow, Buckinghamshire”, https://en.wikipedia.org/wiki/Marlow,_Buckinghamshire",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-007",
+    "anchor": "reticences",
+    "layer": "vocab",
+    "note": "Reticences: quiet habits of holding back personal secrets or emotions.",
+    "source": "Merriam-Webster, “reticence”, https://www.merriam-webster.com/dictionary/reticence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-008",
+    "anchor": "Georges Petit",
+    "layer": "history",
+    "note": "Parisian art dealer Georges Petit (1856–1920), whose luxurious gallery on the Rue de Sèze staged rival exhibitions to Durand-Ruel in the 1880s–1890s.",
+    "source": "Wikipedia, “Georges Petit”, https://en.wikipedia.org/wiki/Georges_Petit",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-009",
+    "anchor": "Paris in dainty",
+    "layer": "allusion",
+    "note": "Trojan prince Paris whose abduction of Helen sparked the Trojan War; paired with Adonis and Hadrian’s barge on the Nile.",
+    "source": "Wikipedia, “Paris (mythology)”, https://en.wikipedia.org/wiki/Paris_(mythology)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-010",
+    "anchor": "Adrian’s barge",
+    "layer": "history",
+    "note": "Refers to Roman Emperor Hadrian’s 130 CE imperial progress up the Nile with Antinous, who drowned there.",
+    "source": "Wikipedia, “Hadrian”, https://en.wikipedia.org/wiki/Hadrian",
+    "status": "draft",
+    "checker": null
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "ch15-001",
+    "anchor": "Émaux et Camées",
+    "layer": "allusion",
+    "note": "Théophile Gautier’s chiselled 1852 French poetry collection (“Enamels and Cameos”), including “Étude de mains” on executed poet-assassin Pierre François Lacenaire and his Venetian stanzas.",
+    "source": "Wikipedia, “Émaux et Camées”, https://en.wikipedia.org/wiki/%C3%89maux_et_Cam%C3%A9es",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch15-002",
+    "anchor": "Lido",
+    "layer": "place",
+    "note": "Long sandy barrier island and beach resort separating the Venetian Lagoon from the Adriatic Sea.",
+    "source": "Wikipedia, “Lido di Venezia”, https://en.wikipedia.org/wiki/Lido_di_Venezia",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch15-003",
+    "anchor": "Campanile",
+    "layer": "place",
+    "note": "Tall bell tower of St. Mark’s Basilica overlooking St. Mark’s Square and its flocks of pigeons in Venice.",
+    "source": "Wikipedia, “St Mark’s Campanile”, https://en.wikipedia.org/wiki/St_Mark%27s_Campanile",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch15-004",
+    "anchor": "Tintoret",
+    "layer": "history",
+    "note": "English name for Venetian Renaissance master Jacopo Tintoretto (1518–1594), celebrated for dramatic light and sweeping canvas brushwork.",
+    "source": "Wikipedia, “Tintoretto”, https://en.wikipedia.org/wiki/Tintoretto",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch15-005",
+    "anchor": "Smyrna",
+    "layer": "place",
+    "note": "Historic Aegean port city (modern İzmir, Turkey) evoked in Gautier’s travel poems alongside Istanbul and Paris.",
+    "source": "Wikipedia, “Smyrna”, https://en.wikipedia.org/wiki/Smyrna",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch15-006",
+    "anchor": "Place de la Concorde",
+    "layer": "place",
+    "note": "Monumental Paris square centering the 3,300-year-old ancient Egyptian Luxor Obelisk, subject of Gautier’s poem “Nostalgies d’obélisques.”",
+    "source": "Wikipedia, “Place de la Concorde”, https://en.wikipedia.org/wiki/Place_de_la_Concorde",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch15-007",
+    "anchor": "porphyry-room",
+    "layer": "history",
+    "note": "Chamber in the Louvre Palace housing the ancient Greco-Roman Sleeping Hermaphroditus sculpture, praised in Gautier’s poem “Contralto” as the monstre charmant.",
+    "source": "Wikipedia, “Sleeping Hermaphroditus”, https://en.wikipedia.org/wiki/Sleeping_Hermaphroditus",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch15-008",
+    "anchor": "Natural Science Tripos",
+    "layer": "history",
+    "note": "Honors degree examination system at Cambridge University established for physics, chemistry, geology, and biology in 1851.",
+    "source": "Wikipedia, “Natural Sciences Tripos”, https://en.wikipedia.org/wiki/Natural_Sciences_Tripos",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch15-009",
+    "anchor": "Rubinstein",
+    "layer": "history",
+    "note": "Russian piano virtuoso and composer Anton Rubinstein (1829–1894), founder of the Saint Petersburg Conservatory and famous across Europe for thunderous recitals.",
+    "source": "Wikipedia, “Anton Rubinstein”, https://en.wikipedia.org/wiki/Anton_Rubinstein",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch15-010",
+    "anchor": "Astrakhan",
+    "layer": "history",
+    "note": "Tightly curled dark-gray or black fleece from Central Asian karakul lambs (shipped via Astrakhan on the Caspian Sea), fashionable for winter coat collars.",
+    "source": "Wikipedia, “Karakul (sheep)”, https://en.wikipedia.org/wiki/Karakul_(sheep)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch15-011",
+    "anchor": "fetid",
+    "layer": "vocab",
+    "note": "Fetid: reeking with an offensive, stale, decaying stench.",
+    "source": "Merriam-Webster, “fetid”, https://www.merriam-webster.com/dictionary/fetid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch15-012",
+    "anchor": "kind of ague",
+    "layer": "vocab",
+    "note": "Ague: a sudden fit of shaking chills and fever.",
+    "source": "Merriam-Webster, “ague”, https://www.merriam-webster.com/dictionary/ague",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch15-013",
+    "anchor": "asbestos",
+    "layer": "history",
+    "note": "Heat-resistant fibrous silicate mineral widely packed into late-Victorian domestic gas fires to glow brightly without burning.",
+    "source": "Wikipedia, “Asbestos”, https://en.wikipedia.org/wiki/Asbestos",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch15-014",
+    "anchor": "nitric acid",
+    "layer": "history",
+    "note": "Strongly corrosive mineral acid capable of rapidly dissolving flesh and organic matter while releasing suffocating orange-brown fumes.",
+    "source": "Wikipedia, “Nitric acid”, https://en.wikipedia.org/wiki/Nitric_acid",
+    "status": "draft",
+    "checker": null
+  }
+]

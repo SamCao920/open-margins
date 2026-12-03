@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ch14-001",
+    "anchor": "satyr",
+    "layer": "allusion",
+    "note": "Half-man, half-goat woodland companion of Dionysus in ancient Greek myth, long symbolizing wild sensual appetite.",
+    "source": "Wikipedia, “Satyr”, https://en.wikipedia.org/wiki/Satyr",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch14-002",
+    "anchor": "arabesques",
+    "layer": "vocab",
+    "note": "Arabesques: intricate scrolling geometric or leafy line patterns decorating metalwork or walls.",
+    "source": "Merriam-Webster, “arabesque”, https://www.merriam-webster.com/dictionary/arabesque",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch14-003",
+    "anchor": "bull’s-eye",
+    "layer": "history",
+    "note": "Heavy Victorian police oil lantern fitted with a thick curved lens casting a focused beam down dark streets.",
+    "source": "Wiktionary, “lantern”, https://en.wiktionary.org/wiki/lantern",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch14-004",
+    "anchor": "Blue Book",
+    "layer": "history",
+    "note": "The Royal Blue Book, a respected annual fashionable London street and resident directory listing gentry addresses in Mayfair and Westminster.",
+    "source": "Wikipedia, “City directory”, https://en.wikipedia.org/wiki/City_directory",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch14-005",
+    "anchor": "Hertford Street",
+    "layer": "place",
+    "note": "Quiet, affluent residential street in London’s Mayfair running west from Curzon Street toward Park Lane.",
+    "source": "Wikipedia, “Hertford Street”, https://en.wikipedia.org/wiki/Hertford_Street",
+    "status": "draft",
+    "checker": null
+  }
+]
