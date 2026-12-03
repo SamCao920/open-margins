@@ -12,3 +12,4 @@ plaza.jpg <- https://commons.wikimedia.org/wiki/File:Julien_Alden_Weir_-_The_Pla
 summernight.jpg <- https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_Summer_Night%2C_1890.jpg
 westminster.jpg <- https://commons.wikimedia.org/wiki/File:Reflections_on_the_Thames,_Westminster_-_Grimshaw,_John_Atkinson.jpg
 liberty.jpg <- https://commons.wikimedia.org/wiki/File:Eastman_Johnson_-_A_Ride_for_Liberty_--_The_Fugitive_Slaves_-_Google_Art_Project.jpg
+wanderer.jpg <- https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg

@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ch5-001",
+    "anchor": "a Genevese",
+    "layer": "place",
+    "note": "A citizen of Geneva, an independent French-speaking Swiss city-republic beside Lake Geneva that joined the Swiss Confederation in 1815.",
+    "source": "Wikipedia, “Geneva”, https://en.wikipedia.org/wiki/Geneva",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-002",
+    "anchor": "counsellors and syndics",
+    "layer": "history",
+    "note": "High magistrates of the Republic of Geneva; four annually elected syndics presided over the twenty-five-member Little Council governing the city.",
+    "source": "Wikipedia, “Syndic”, https://en.wikipedia.org/wiki/Syndic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-003",
+    "anchor": "Lucerne",
+    "layer": "place",
+    "note": "Lakeside Swiss town where the river Reuss flows out of Lake Lucerne at the foot of the central Alps.",
+    "source": "Wikipedia, “Lucerne”, https://en.wikipedia.org/wiki/Lucerne",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-004",
+    "anchor": "the Reuss",
+    "layer": "place",
+    "note": "Major Alpine river in central Switzerland flowing northward from the St. Gotthard Massif through Lake Lucerne into the Aare.",
+    "source": "Wikipedia, “Reuss (river)”, https://en.wikipedia.org/wiki/Reuss_(river)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-005",
+    "anchor": "plain work",
+    "layer": "vocab",
+    "note": "Plain work: ordinary practical sewing and mending rather than fancy embroidery.",
+    "source": "Wiktionary, “plain work”, https://en.wiktionary.org/wiki/plain_work",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-006",
+    "anchor": "plaited straw",
+    "layer": "history",
+    "note": "Hand-braiding dried wheat or rye stalks into strips for straw hats and bonnets, common low-paid cottage piecework for women.",
+    "source": "Wikipedia, “Straw hat”, https://en.wikipedia.org/wiki/Straw_hat",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-007",
+    "anchor": "Naples",
+    "layer": "place",
+    "note": "Populous Mediterranean port city and kingdom capital in southern Italy, famous in the eighteenth century for its mild winter air.",
+    "source": "Wikipedia, “Naples”, https://en.wikipedia.org/wiki/Naples",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-008",
+    "anchor": "Lake of Como",
+    "layer": "place",
+    "note": "Deep glacial lake in northern Italy’s Lombardy region, surrounded by wooded foothills at the foot of the Alps.",
+    "source": "Wikipedia, “Lake Como”, https://en.wikipedia.org/wiki/Lake_Como",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-009",
+    "anchor": "penury",
+    "layer": "vocab",
+    "note": "Penury: extreme, destitute poverty lacking basic food and clothing.",
+    "source": "Merriam-Webster, “penury”, https://www.merriam-webster.com/dictionary/penury",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-010",
+    "anchor": "hardy little vagrants",
+    "layer": "vocab",
+    "note": "Vagrants: poor, roving children wandering freely without settled comfort.",
+    "source": "Merriam-Webster, “vagrant”, https://www.merriam-webster.com/dictionary/vagrant",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-011",
+    "anchor": "to Milan,",
+    "layer": "place",
+    "note": "Wealthy historic capital of Lombardy in northern Italy, ruled by the Habsburg Austrian Empire through most of the eighteenth and early nineteenth centuries.",
+    "source": "Wikipedia, “Milan”, https://en.wikipedia.org/wiki/Milan",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-012",
+    "anchor": "schiavi ognor frementi",
+    "layer": "allusion",
+    "note": "Italian phrase meaning “slaves forever fretting,” coined by Piedmontese playwright Vittorio Alfieri (1749–1803) protesting Italy’s subjection to foreign rulers.",
+    "source": "Wikipedia, “Vittorio Alfieri”, https://en.wikipedia.org/wiki/Vittorio_Alfieri",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-013",
+    "anchor": "dungeons of Austria",
+    "layer": "history",
+    "note": "Habsburg authorities imprisoned Italian patriots opposing Austrian rule in northern Italy inside austere imperial fortresses.",
+    "source": "Wikipedia, “Kingdom of Lombardy–Venetia”, https://en.wikipedia.org/wiki/Kingdom_of_Lombardy%E2%80%93Venetia",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-014",
+    "anchor": "chamois",
+    "layer": "vocab",
+    "note": "Chamois: a swift, sure-footed wild mountain goat-antelope of the Alps.",
+    "source": "Merriam-Webster, “chamois”, https://www.merriam-webster.com/dictionary/chamois",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-015",
+    "anchor": "inmate of my parents’",
+    "layer": "vocab",
+    "note": "Inmate: here, an accepted resident dwelling inside a family home.",
+    "source": "Merriam-Webster, “inmate”, https://www.merriam-webster.com/dictionary/inmate",
+    "status": "draft",
+    "checker": null
+  }
+]

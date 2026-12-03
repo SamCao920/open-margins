@@ -1,0 +1,101 @@
+[
+  {
+    "id": "ch14-001",
+    "anchor": "sources of the Arveiron",
+    "layer": "place",
+    "note": "An icy arch beneath the Mer de Glace glacier above Chamonix from which the meltwater Arveyron torrent gushes.",
+    "source": "Wikipedia, “Mer de Glace”, https://en.wikipedia.org/wiki/Mer_de_Glace",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch14-002",
+    "anchor": "ever and anon",
+    "layer": "vocab",
+    "note": "Ever and anon: archaic phrase meaning “now and then” or “repeatedly.”",
+    "source": "Merriam-Webster, “ever and anon”, https://www.merriam-webster.com/dictionary/ever%20and%20anon",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch14-003",
+    "anchor": "summit of Montanvert.",
+    "layer": "place",
+    "note": "Montenvers, the high rocky promontory above Chamonix where visitors climbed on mules to look down onto the Mer de Glace.",
+    "source": "Wikipedia, “Mer de Glace”, https://en.wikipedia.org/wiki/Mer_de_Glace",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch14-004",
+    "anchor": "concussion of air",
+    "layer": "vocab",
+    "note": "Concussion: a violent shockwave of sound able to trigger snowslides.",
+    "source": "Merriam-Webster, “concussion”, https://www.merriam-webster.com/dictionary/concussion",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch14-005",
+    "anchor": "the brute",
+    "layer": "vocab",
+    "note": "Brute: unreasoning wild animals governed solely by physical instinct.",
+    "source": "Merriam-Webster, “brute”, https://www.merriam-webster.com/dictionary/brute",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch14-006",
+    "anchor": "We rest; a dream has",
+    "layer": "allusion",
+    "note": "Quotes the closing stanza of Percy Bysshe Shelley’s 1816 poem “Mutability,” printed in his Alastor collection.",
+    "source": "Wikipedia, “Alastor, or The Spirit of Solitude”, https://en.wikipedia.org/wiki/Alastor,_or_The_Spirit_of_Solitude",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch14-007",
+    "anchor": "sea of ice",
+    "layer": "place",
+    "note": "Literal translation of the Mer de Glace, the seven-kilometer Alpine glacier descending Mont Blanc’s northern flank.",
+    "source": "Wikipedia, “Mer de Glace”, https://en.wikipedia.org/wiki/Mer_de_Glace",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch14-008",
+    "anchor": "glut the maw",
+    "layer": "vocab",
+    "note": "Maw: the gaping jaws or bottomless stomach of a predator.",
+    "source": "Merriam-Webster, “maw”, https://www.merriam-webster.com/dictionary/maw",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch14-009",
+    "anchor": "thy Adam",
+    "layer": "allusion",
+    "note": "Recalls Adam in Genesis and Milton’s Paradise Lost, lovingly fashioned and blessed by God in Eden.",
+    "source": "Wikipedia, “Paradise Lost”, https://en.wikipedia.org/wiki/Paradise_Lost",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch14-010",
+    "anchor": "the fallen angel",
+    "layer": "allusion",
+    "note": "Refers to Lucifer (Satan) in John Milton’s epic Paradise Lost, cast down from Heaven into eternal ruin.",
+    "source": "Wikipedia, “Paradise Lost”, https://en.wikipedia.org/wiki/Paradise_Lost",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch14-011",
+    "anchor": "commiserate me",
+    "layer": "vocab",
+    "note": "Commiserate: to feel pity and deep compassion for someone’s suffering.",
+    "source": "Merriam-Webster, “commiserate”, https://www.merriam-webster.com/dictionary/commiserate",
+    "status": "draft",
+    "checker": null
+  }
+]

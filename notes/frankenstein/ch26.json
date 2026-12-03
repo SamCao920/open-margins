@@ -1,0 +1,65 @@
+[
+  {
+    "id": "ch26-001",
+    "anchor": "what infatuation",
+    "layer": "vocab",
+    "note": "Infatuation: foolish, stubborn delusion clouding clear judgment.",
+    "source": "Merriam-Webster, “infatuation”, https://www.merriam-webster.com/dictionary/infatuation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch26-002",
+    "anchor": "disinterested an affection",
+    "layer": "vocab",
+    "note": "Disinterested: wholly unselfish and free from personal advantage.",
+    "source": "Merriam-Webster, “disinterested”, https://www.merriam-webster.com/dictionary/disinterested",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch26-003",
+    "anchor": "consecrate my life",
+    "layer": "vocab",
+    "note": "Consecrate: to dedicate solemnly and wholly to one purpose.",
+    "source": "Merriam-Webster, “consecrate”, https://www.merriam-webster.com/dictionary/consecrate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch26-004",
+    "anchor": "restored to her by the Austrian",
+    "layer": "history",
+    "note": "Austrian Habsburg governors in northern Italy occasionally returned confiscated Lombard family estates after political settlements.",
+    "source": "Wikipedia, “Lombardy”, https://en.wikipedia.org/wiki/Lombardy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch26-005",
+    "anchor": "at Evian",
+    "layer": "place",
+    "note": "Évian-les-Bains, walled lakeside town on the Savoyard southern shore of Lake Geneva roughly opposite Lausanne.",
+    "source": "Wikipedia, “Évian-les-Bains”, https://en.wikipedia.org/wiki/%C3%89vian-les-Bains",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch26-006",
+    "anchor": "Montalègre",
+    "layer": "place",
+    "note": "Lakeside hillside hamlet situated on the eastern outskirts of Geneva adjacent to Cologny and Belrive.",
+    "source": "Wikipedia, “Geneva”, https://en.wikipedia.org/wiki/Geneva",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch26-007",
+    "anchor": "river Drance",
+    "layer": "place",
+    "note": "The Dranse, a fast Savoyard Alpine river emptying into Lake Geneva near Thonon and Évian.",
+    "source": "Wikipedia, “Dranse (Haute-Savoie)”, https://en.wikipedia.org/wiki/Dranse_(Haute-Savoie)",
+    "status": "draft",
+    "checker": null
+  }
+]

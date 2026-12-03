@@ -1,0 +1,128 @@
+[
+  {
+    "id": "ch11-001",
+    "anchor": "walk in Plainpalais.",
+    "layer": "place",
+    "note": "A large open grassy esplanade just south of Geneva’s old fortifications along the Arve River.",
+    "source": "Wikipedia, “Plainpalais”, https://en.wikipedia.org/wiki/Plainpalais",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-002",
+    "anchor": "cabriolet",
+    "layer": "vocab",
+    "note": "Cabriolet: a light, two-wheeled, hooded one-horse carriage.",
+    "source": "Merriam-Webster, “cabriolet”, https://www.merriam-webster.com/dictionary/cabriolet",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-003",
+    "anchor": "Lausanne",
+    "layer": "place",
+    "note": "Prosperous lakeside city on Lake Geneva’s northern Swiss shore facing across toward the snowy Savoy Alps.",
+    "source": "Wikipedia, “Lausanne”, https://en.wikipedia.org/wiki/Lausanne",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-004",
+    "anchor": "“the palaces of nature,”",
+    "layer": "allusion",
+    "note": "Quotes Lord Byron’s Childe Harold’s Pilgrimage (Canto III, stanza 62, 1816), calling the snowy Alps “The palaces of Nature.”",
+    "source": "Wikipedia, “Childe Harold's Pilgrimage”, https://en.wikipedia.org/wiki/Childe_Harold%27s_Pilgrimage",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-005",
+    "anchor": "bright summit of Mont Blanc",
+    "layer": "place",
+    "note": "At 4,808 meters, the highest peak of the Alps, gleaming southeast of Geneva above Chamonix.",
+    "source": "Wikipedia, “Mont Blanc”, https://en.wikipedia.org/wiki/Mont_Blanc",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-006",
+    "anchor": "prognosticate",
+    "layer": "vocab",
+    "note": "Prognosticate: to foretell or serve as a sign of future events.",
+    "source": "Merriam-Webster, “prognosticate”, https://www.merriam-webster.com/dictionary/prognosticate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-007",
+    "anchor": "Secheron",
+    "layer": "place",
+    "note": "Sécheron, a quiet lakeside hamlet situated immediately north of Geneva outside the walled city’s evening gates.",
+    "source": "Wikipedia, “Geneva”, https://en.wikipedia.org/wiki/Geneva",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-008",
+    "anchor": "echoed from Salêve,",
+    "layer": "place",
+    "note": "Mont Salève, the steep limestone mountain ridge rising directly south of Geneva just inside Savoy.",
+    "source": "Wikipedia, “Mont Salève”, https://en.wikipedia.org/wiki/Mont_Sal%C3%A8ve",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-009",
+    "anchor": "Alps of Savoy",
+    "layer": "place",
+    "note": "The rugged northern Alpine province of the Duchy of Savoy south and southeast of Lake Geneva.",
+    "source": "Wikipedia, “Savoy”, https://en.wikipedia.org/wiki/Savoy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-010",
+    "anchor": "Copêt",
+    "layer": "place",
+    "note": "Coppet, a quiet Swiss lakeside town northeast of Geneva famed for Germaine de Staël’s chateau.",
+    "source": "Wikipedia, “Coppet”, https://en.wikipedia.org/wiki/Coppet",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-011",
+    "anchor": "the Môle",
+    "layer": "place",
+    "note": "Le Môle, a prominent pyramidal mountain peak rising southeast of Geneva between the Arve and Giffre valleys.",
+    "source": "Wikipedia, “Le Môle”, https://en.wikipedia.org/wiki/Le_M%C3%B4le",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-012",
+    "anchor": "own vampire",
+    "layer": "history",
+    "note": "Early nineteenth-century European folklore imagined a vampire as an undead revenant driven from the grave to destroy the living.",
+    "source": "Wikipedia, “Vampire”, https://en.wikipedia.org/wiki/Vampire",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-013",
+    "anchor": "magistrate",
+    "layer": "history",
+    "note": "A local judicial official empowered to examine witnesses, issue warrants, and commit criminal suspects for trial.",
+    "source": "Wikipedia, “Magistrate”, https://en.wikipedia.org/wiki/Magistrate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-014",
+    "anchor": "the vulgar",
+    "layer": "vocab",
+    "note": "The vulgar: ordinary, unlearned townsfolk or superstitious crowds.",
+    "source": "Merriam-Webster, “vulgar”, https://www.merriam-webster.com/dictionary/vulgar",
+    "status": "draft",
+    "checker": null
+  }
+]

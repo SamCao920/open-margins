@@ -1,0 +1,173 @@
+[
+  {
+    "id": "ch1-001",
+    "anchor": "St. Petersburgh,",
+    "layer": "place",
+    "note": "Founded in 1703 by Peter the Great on the Neva River, imperial Russia’s northern capital and chief Baltic port.",
+    "source": "Wikipedia, “Saint Petersburg”, https://en.wikipedia.org/wiki/Saint_Petersburg",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-002",
+    "anchor": "evil forebodings",
+    "layer": "vocab",
+    "note": "Forebodings: dark presentiments or fearful predictions of coming disaster.",
+    "source": "Merriam-Webster, “foreboding”, https://www.merriam-webster.com/dictionary/foreboding",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-003",
+    "anchor": "braces my nerves",
+    "layer": "vocab",
+    "note": "Braces: refreshes, invigorates, and strengthens bodily vigor.",
+    "source": "Merriam-Webster, “brace”, https://www.merriam-webster.com/dictionary/brace",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-004",
+    "anchor": "icy climes",
+    "layer": "vocab",
+    "note": "Climes: distant regions or climates of the earth.",
+    "source": "Merriam-Webster, “clime”, https://www.merriam-webster.com/dictionary/clime",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-005",
+    "anchor": "diffusing a perpetual splendour",
+    "layer": "vocab",
+    "note": "Diffusing: spreading light or radiance broadly outward.",
+    "source": "Merriam-Webster, “diffuse”, https://www.merriam-webster.com/dictionary/diffuse",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-006",
+    "anchor": "satiate",
+    "layer": "vocab",
+    "note": "Satiate: to satisfy a desire completely and to the full.",
+    "source": "Merriam-Webster, “satiate”, https://www.merriam-webster.com/dictionary/satiate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-007",
+    "anchor": "passage near the pole",
+    "layer": "history",
+    "note": "European explorers long sought an Arctic Northeast or Northwest maritime passage shortening voyages to the Pacific and East Asia.",
+    "source": "Wikipedia, “Northeast Passage”, https://en.wikipedia.org/wiki/Northeast_Passage",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-008",
+    "anchor": "secret of the magnet",
+    "layer": "history",
+    "note": "Eighteenth-century navigators hoped polar expeditions would explain magnetic variation and compass dip; the North Magnetic Pole was reached in 1831.",
+    "source": "Wikipedia, “North magnetic pole”, https://en.wikipedia.org/wiki/North_magnetic_pole",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-009",
+    "anchor": "North Pacific Ocean",
+    "layer": "place",
+    "note": "The northern expanse of the Pacific between Asia and North America, which Arctic navigators hoped to enter via Bering Strait.",
+    "source": "Wikipedia, “Pacific Ocean”, https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-010",
+    "anchor": "dying injunction",
+    "layer": "vocab",
+    "note": "Injunction: an authoritative final command or solemn binding order.",
+    "source": "Merriam-Webster, “injunction”, https://www.merriam-webster.com/dictionary/injunction",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-011",
+    "anchor": "perused",
+    "layer": "vocab",
+    "note": "Perused: read through carefully and absorbed intently.",
+    "source": "Merriam-Webster, “peruse”, https://www.merriam-webster.com/dictionary/peruse",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-012",
+    "anchor": "Homer and Shakespeare",
+    "layer": "allusion",
+    "note": "The ancient Greek epic poet of the Iliad and Odyssey alongside the English Renaissance dramatist (1564–1616), twin peaks of poetic fame.",
+    "source": "Wikipedia, “Homer”, https://en.wikipedia.org/wiki/Homer",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-013",
+    "anchor": "inuring",
+    "layer": "vocab",
+    "note": "Inuring: toughening oneself to cold and hardship through steady endurance.",
+    "source": "Merriam-Webster, “inure”, https://www.merriam-webster.com/dictionary/inure",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-014",
+    "anchor": "North Sea",
+    "layer": "place",
+    "note": "The shallow marginal sea of the Atlantic Ocean lying between Great Britain, Scandinavia, and northern Europe.",
+    "source": "Wikipedia, “North Sea”, https://en.wikipedia.org/wiki/North_Sea",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-015",
+    "anchor": "Greenland whaler",
+    "layer": "history",
+    "note": "English and Dutch whaling ships sailed each spring to the Arctic pack ice off Greenland to hunt bowhead whales for oil.",
+    "source": "Wikipedia, “Whaling”, https://en.wikipedia.org/wiki/Whaling",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-016",
+    "anchor": "in their sledges",
+    "layer": "history",
+    "note": "Russian winter couriers traveled in horse-drawn sleighs that glided smoothly and rapidly across packed snow along frozen post routes.",
+    "source": "Wikipedia, “Sled”, https://en.wikipedia.org/wiki/Sled",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-017",
+    "anchor": "English stagecoach",
+    "layer": "history",
+    "note": "Public horse-drawn passenger coaches running scheduled intercity postal stages over Britain’s cobbled and macadamized turnpike highways.",
+    "source": "Wikipedia, “Stagecoach”, https://en.wikipedia.org/wiki/Stagecoach",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-018",
+    "anchor": "post-road",
+    "layer": "vocab",
+    "note": "Post-road: an official highway equipped with relay stations for changing mail horses.",
+    "source": "Wikipedia, “Post road”, https://en.wikipedia.org/wiki/Post_road",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-019",
+    "anchor": "Archangel",
+    "layer": "place",
+    "note": "Arkhangelsk, Russia’s principal port on the White Sea (founded 1584), long the northern gateway for English Arctic expeditions.",
+    "source": "Wikipedia, “Arkhangelsk”, https://en.wikipedia.org/wiki/Arkhangelsk",
+    "status": "draft",
+    "checker": null
+  }
+]

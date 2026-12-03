@@ -1,0 +1,155 @@
+[
+  {
+    "id": "ch6-001",
+    "anchor": "on Belrive,",
+    "layer": "place",
+    "note": "Bellerive, a lakeside village northeast of Geneva on Lake Geneva’s eastern bank, near Cologny where Mary Shelley wrote Frankenstein.",
+    "source": "Wikipedia, “Geneva”, https://en.wikipedia.org/wiki/Geneva",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-002",
+    "anchor": "a league",
+    "layer": "history",
+    "note": "An old European measure of traveling distance, roughly equal to three miles or five kilometers on land.",
+    "source": "Wikipedia, “League (unit)”, https://en.wikipedia.org/wiki/League_(unit)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-003",
+    "anchor": "heroes of Roncesvalles",
+    "layer": "allusion",
+    "note": "Recalls the 778 Battle of Roncevaux Pass in the Pyrenees, immortalized in The Song of Roland as Charlemagne’s paladins fought to the death.",
+    "source": "Wikipedia, “Battle of Roncevaux Pass”, https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-004",
+    "anchor": "Round Table of King Arthur",
+    "layer": "allusion",
+    "note": "The legendary chivalric fellowship of King Arthur’s knights gathered around the Round Table in medieval British romance.",
+    "source": "Wikipedia, “Round Table”, https://en.wikipedia.org/wiki/Round_Table",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-005",
+    "anchor": "holy sepulchre",
+    "layer": "history",
+    "note": "The tomb shrine of Jesus in Jerusalem, which medieval European Crusading knights fought to seize from Muslim control.",
+    "source": "Wikipedia, “Church of the Holy Sepulchre”, https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-006",
+    "anchor": "Thonon",
+    "layer": "place",
+    "note": "Thonon-les-Bains, a scenic lakeside spa town across Lake Geneva on the southern shore in Savoy.",
+    "source": "Wikipedia, “Thonon-les-Bains”, https://en.wikipedia.org/wiki/Thonon-les-Bains",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-007",
+    "anchor": "works of Cornelius Agrippa.",
+    "layer": "history",
+    "note": "Heinrich Cornelius Agrippa (1486–1535), German Renaissance scholar and physician whose treatise De occulta philosophia catalogued Renaissance ritual magic and alchemy.",
+    "source": "Wikipedia, “Heinrich Cornelius Agrippa”, https://en.wikipedia.org/wiki/Heinrich_Cornelius_Agrippa",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-008",
+    "anchor": "chimerical",
+    "layer": "vocab",
+    "note": "Chimerical: wildly fanciful, unreal, and impossible to achieve.",
+    "source": "Merriam-Webster, “chimerical”, https://www.merriam-webster.com/dictionary/chimerical",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-009",
+    "anchor": "afterwards of Paracelsus",
+    "layer": "history",
+    "note": "Swiss-German Renaissance physician Theophrastus von Hohenheim (1493–1541), pioneer of chemical medicine and early medical alchemy.",
+    "source": "Wikipedia, “Paracelsus”, https://en.wikipedia.org/wiki/Paracelsus",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-010",
+    "anchor": "and Albertus Magnus.",
+    "layer": "history",
+    "note": "Thirteenth-century German Dominican friar and scholar (c. 1200–1280) to whom later medieval and Renaissance books of alchemy were widely attributed.",
+    "source": "Wikipedia, “Albertus Magnus”, https://en.wikipedia.org/wiki/Albertus_Magnus",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-011",
+    "anchor": "child picking up shells",
+    "layer": "allusion",
+    "note": "Echoes Sir Isaac Newton’s famous late remark comparing himself to a boy playing with pebbles and shells beside the vast ocean of truth.",
+    "source": "Wikipedia, “Isaac Newton”, https://en.wikipedia.org/wiki/Isaac_Newton",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-012",
+    "anchor": "tyros",
+    "layer": "vocab",
+    "note": "Tyros: raw beginners or novices in an art or science.",
+    "source": "Merriam-Webster, “tyro”, https://www.merriam-webster.com/dictionary/tyro",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-013",
+    "anchor": "philosopher’s stone",
+    "layer": "history",
+    "note": "Fabled alchemical substance believed to transmute base metals into gold and brew the elixir of immortality.",
+    "source": "Wikipedia, “Philosopher's stone”, https://en.wikipedia.org/wiki/Philosopher%27s_stone",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-014",
+    "anchor": "elixir of life",
+    "layer": "history",
+    "note": "Legendary alchemical potion believed by medieval and Renaissance writers to cure all sickness and prolong human life indefinitely.",
+    "source": "Wikipedia, “Elixir of life”, https://en.wikipedia.org/wiki/Elixir_of_life",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-015",
+    "anchor": "unadept",
+    "layer": "vocab",
+    "note": "Unadept: uninitiated and lacking expert mastery in a craft.",
+    "source": "Wiktionary, “unadept”, https://en.wiktionary.org/wiki/unadept",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-016",
+    "anchor": "mountains of Jura",
+    "layer": "place",
+    "note": "The Jura Mountains, a wooded limestone range arcing northwest of Lake Geneva along the French-Swiss border.",
+    "source": "Wikipedia, “Jura Mountains”, https://en.wikipedia.org/wiki/Jura_Mountains",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-017",
+    "anchor": "electricity and galvanism",
+    "layer": "history",
+    "note": "Eighteenth-century electrical research by Luigi Galvani—and later Giovanni Aldini’s 1803 London trials jolting human corpses with voltaic piles—sparked debate over reanimating dead tissue.",
+    "source": "Wikipedia, “Galvanism”, https://en.wikipedia.org/wiki/Galvanism",
+    "status": "draft",
+    "checker": null
+  }
+]
