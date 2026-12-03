@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ch18-001",
+    "anchor": "extravagant",
+    "layer": "vocab",
+    "note": "Extravagant: spending far more money than necessary.",
+    "source": "Merriam-Webster, “extravagant”, https://www.merriam-webster.com/dictionary/extravagant",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-002",
+    "anchor": "sprays of jessamine",
+    "layer": "vocab",
+    "note": "Jessamine: jasmine, a climbing southern vine bearing strongly fragrant blossoms.",
+    "source": "Merriam-Webster, “jessamine”, https://www.merriam-webster.com/dictionary/jessamine",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-003",
+    "anchor": "banquette",
+    "layer": "history",
+    "note": "In New Orleans, the traditional local word for a paved or wooden sidewalk raised slightly above muddy streets.",
+    "source": "Wikipedia, “Banquette”, https://en.wikipedia.org/wiki/Banquette",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-004",
+    "anchor": "alacrity",
+    "layer": "vocab",
+    "note": "Alacrity: cheerful quickness and eagerness to act.",
+    "source": "Merriam-Webster, “alacrity”, https://www.merriam-webster.com/dictionary/alacrity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-005",
+    "anchor": "antagonistic",
+    "layer": "vocab",
+    "note": "Antagonistic: hostile, unfriendly, and working against a person.",
+    "source": "Merriam-Webster, “antagonistic”, https://www.merriam-webster.com/dictionary/antagonistic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-006",
+    "anchor": "blunders",
+    "layer": "vocab",
+    "note": "Blunders: clumsy, careless mistakes made in work or manners.",
+    "source": "Merriam-Webster, “blunder”, https://www.merriam-webster.com/dictionary/blunder",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-007",
+    "anchor": "discreditable",
+    "layer": "vocab",
+    "note": "Discreditable: poorly done enough to bring embarrassment or shame.",
+    "source": "Merriam-Webster, “discreditable”, https://www.merriam-webster.com/dictionary/discreditable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-008",
+    "anchor": "inutility",
+    "layer": "vocab",
+    "note": "Inutility: complete uselessness; having no practical good.",
+    "source": "Merriam-Webster, “inutility”, https://www.merriam-webster.com/dictionary/inutility",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-009",
+    "anchor": "within the porte cochère",
+    "layer": "history",
+    "note": "A roofed carriage passageway built through a New Orleans townhouse facade leading into a shaded private courtyard and side stairs.",
+    "source": "Wikipedia, “Porte-cochère”, https://en.wikipedia.org/wiki/Porte-cochère",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-010",
+    "anchor": "soirée musicale",
+    "layer": "vocab",
+    "note": "French: an evening gathering for chamber music played by hosts and guests in a home parlor.",
+    "source": "Wiktionary, “soirée”, https://en.wiktionary.org/wiki/soirée",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-011",
+    "anchor": "negligé",
+    "layer": "vocab",
+    "note": "Negligé: a soft, flowing indoor morning gown worn comfortably at home.",
+    "source": "Merriam-Webster, “negligee”, https://www.merriam-webster.com/dictionary/negligee",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-012",
+    "anchor": "with Laidpore",
+    "layer": "vocab",
+    "note": "Edna’s fictional art teacher or respected New Orleans portraitist and dealer.",
+    "source": "Merriam-Webster, “atelier”, https://www.merriam-webster.com/dictionary/atelier",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-013",
+    "anchor": "complacency",
+    "layer": "vocab",
+    "note": "Complacency: smug or self-satisfied pleasure in one’s own work.",
+    "source": "Merriam-Webster, “complacency”, https://www.merriam-webster.com/dictionary/complacency",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-014",
+    "anchor": "the salt of the earth",
+    "layer": "allusion",
+    "note": "From Jesus’s Sermon on the Mount (Matthew 5:13): “Ye are the salt of the earth,” meaning people of solid, trustworthy goodness.",
+    "source": "The Bible (King James Version), Matthew 5:13, https://www.gutenberg.org/ebooks/10",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-015",
+    "anchor": "Better a dinner of herbs",
+    "layer": "allusion",
+    "note": "From Proverbs 15:17: “Better is a dinner of herbs where love is, than a stalled ox and hatred therewith.”",
+    "source": "The Bible (King James Version), Proverbs 15:17, https://www.gutenberg.org/ebooks/10",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-016",
+    "anchor": "advised a tonic",
+    "layer": "history",
+    "note": "Nineteenth-century doctors routinely prescribed bitter herbal or iron-rich liquid medicines called tonics to restore appetite and energy.",
+    "source": "Wikipedia, “Tonic”, https://en.wikipedia.org/wiki/Tonic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-017",
+    "anchor": "ennui",
+    "layer": "vocab",
+    "note": "Ennui: deep weariness and boredom from feeling trapped in dull routine.",
+    "source": "Merriam-Webster, “ennui”, https://www.merriam-webster.com/dictionary/ennui",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-018",
+    "anchor": "commiseration",
+    "layer": "vocab",
+    "note": "Commiseration: pity or sorrow felt for another person’s state.",
+    "source": "Merriam-Webster, “commiseration”, https://www.merriam-webster.com/dictionary/commiseration",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-019",
+    "anchor": "taste of life’s delirium",
+    "layer": "vocab",
+    "note": "Delirium: feverish, overwhelming excitement that carries reason away.",
+    "source": "Merriam-Webster, “delirium”, https://www.merriam-webster.com/dictionary/delirium",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch18-020",
+    "anchor": "extraneous impression",
+    "layer": "vocab",
+    "note": "Extraneous: coming from outside; not connected to what was asked.",
+    "source": "Merriam-Webster, “extraneous”, https://www.merriam-webster.com/dictionary/extraneous",
+    "status": "draft",
+    "checker": null
+  }
+]

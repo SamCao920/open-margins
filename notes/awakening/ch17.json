@@ -1,0 +1,218 @@
+[
+  {
+    "id": "ch17-001",
+    "anchor": "Esplanade Street",
+    "layer": "place",
+    "note": "Esplanade Avenue, a grand oak-lined boulevard forming the northern border of the French Quarter, lined with double cottages and mansions of prosperous Creole families.",
+    "source": "Wikipedia, “Esplanade Avenue, New Orleans”, https://en.wikipedia.org/wiki/Esplanade_Avenue,_New_Orleans",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-002",
+    "anchor": "double cottage",
+    "layer": "history",
+    "note": "A traditional New Orleans Creole house type featuring symmetrical rooms on both sides of a central hall or porch, built high off damp ground.",
+    "source": "Wikipedia, “Creole cottage”, https://en.wikipedia.org/wiki/Creole_cottage",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-003",
+    "anchor": "jalousies",
+    "layer": "vocab",
+    "note": "Jalousies: wooden louvered window shutters angled to block hot sunlight while letting breezes enter.",
+    "source": "Merriam-Webster, “jalousie”, https://www.merriam-webster.com/dictionary/jalousie",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-004",
+    "anchor": "scrupulously neat",
+    "layer": "vocab",
+    "note": "Scrupulously: carefully and thoroughly, with strict attention to detail.",
+    "source": "Merriam-Webster, “scrupulous”, https://www.merriam-webster.com/dictionary/scrupulous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-005",
+    "anchor": "heavy damask",
+    "layer": "vocab",
+    "note": "Damask: fine, reversible patterned linen cloth used for formal dining-room tablecloths.",
+    "source": "Merriam-Webster, “damask”, https://www.merriam-webster.com/dictionary/damask",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-006",
+    "anchor": "household gods",
+    "layer": "allusion",
+    "note": "In ancient Roman religion, Lares and Penates were small protective gods kept by the family hearth; the phrase means cherished home possessions.",
+    "source": "Wikipedia, “Lares”, https://en.wikipedia.org/wiki/Lares",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-007",
+    "anchor": "reception day",
+    "layer": "history",
+    "note": "In polite Victorian society, upper-class women stayed home one fixed weekday afternoon (“at-home” day) dressed to receive formal fifteen-minute calls from visitors leaving engraved calling cards.",
+    "source": "Wikipedia, “Visiting card”, https://en.wikipedia.org/wiki/Visiting_card",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-008",
+    "anchor": "religiously",
+    "layer": "vocab",
+    "note": "Religiously: with strict regularity, never missing a single week.",
+    "source": "Merriam-Webster, “religiously”, https://www.merriam-webster.com/dictionary/religiously",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-009",
+    "anchor": "consternation",
+    "layer": "vocab",
+    "note": "Consternation: sudden dismay and shocked disbelief.",
+    "source": "Merriam-Webster, “consternation”, https://www.merriam-webster.com/dictionary/consternation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-010",
+    "anchor": "vinegar cruet",
+    "layer": "vocab",
+    "note": "Cruet: a small glass bottle with a stopper for table vinegar or oil.",
+    "source": "Merriam-Webster, “cruet”, https://www.merriam-webster.com/dictionary/cruet",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-011",
+    "anchor": "appeased",
+    "layer": "vocab",
+    "note": "Appeased: calmed down or pacified after anger.",
+    "source": "Merriam-Webster, “appease”, https://www.merriam-webster.com/dictionary/appease",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-012",
+    "anchor": "cayenne pepper",
+    "layer": "vocab",
+    "note": "Cayenne: a fiery red pepper spice made from dried chili pods, staple in Creole cooking.",
+    "source": "Merriam-Webster, “cayenne”, https://www.merriam-webster.com/dictionary/cayenne",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-013",
+    "anchor": "les convenances",
+    "layer": "vocab",
+    "note": "French: social conventions; proper manners and polite expectations.",
+    "source": "Wiktionary, “convenances”, https://en.wiktionary.org/wiki/convenances",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-014",
+    "anchor": "deal in futures",
+    "layer": "history",
+    "note": "Contracts agreeing to buy or sell cotton at a set price on a future delivery date, traded heavily on the New Orleans Cotton Exchange.",
+    "source": "Wikipedia, “Futures contract”, https://en.wikipedia.org/wiki/Futures_contract",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-015",
+    "anchor": "Carrolton",
+    "layer": "place",
+    "note": "Carrollton, a leafy residential town upriver from central New Orleans (annexed by the city in 1874) along the St. Charles streetcar line.",
+    "source": "Wikipedia, “Carrollton, New Orleans”, https://en.wikipedia.org/wiki/Carrollton,_New_Orleans",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-016",
+    "anchor": "fuming",
+    "layer": "vocab",
+    "note": "Fuming: boiling inwardly with quiet irritation.",
+    "source": "Merriam-Webster, “fume”, https://www.merriam-webster.com/dictionary/fume",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-017",
+    "anchor": "trifles",
+    "layer": "vocab",
+    "note": "Trifles: small matters of little real importance.",
+    "source": "Merriam-Webster, “trifle”, https://www.merriam-webster.com/dictionary/trifle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-018",
+    "anchor": "tardy rebuke",
+    "layer": "vocab",
+    "note": "Tardy: arriving late, well after the mistake happened.",
+    "source": "Merriam-Webster, “tardy”, https://www.merriam-webster.com/dictionary/tardy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-019",
+    "anchor": "harassed",
+    "layer": "vocab",
+    "note": "Harassed: worn down and troubled by constant petty demands.",
+    "source": "Merriam-Webster, “harass”, https://www.merriam-webster.com/dictionary/harass",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-020",
+    "anchor": "indisposed",
+    "layer": "vocab",
+    "note": "Indisposed: unwell or unable to see visitors—a polite social excuse.",
+    "source": "Merriam-Webster, “indisposed”, https://www.merriam-webster.com/dictionary/indisposed",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-021",
+    "anchor": "tortuous outlines",
+    "layer": "vocab",
+    "note": "Tortuous: winding, twisted, and tangled into dark shapes.",
+    "source": "Merriam-Webster, “tortuous”, https://www.merriam-webster.com/dictionary/tortuous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-022",
+    "anchor": "devoid even of hope",
+    "layer": "vocab",
+    "note": "Devoid: completely empty or lacking.",
+    "source": "Merriam-Webster, “devoid”, https://www.merriam-webster.com/dictionary/devoid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-023",
+    "anchor": "make an indenture",
+    "layer": "vocab",
+    "note": "Indenture: a dent or nick pressed into metal.",
+    "source": "Merriam-Webster, “indenture”, https://www.merriam-webster.com/dictionary/indenture",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-024",
+    "anchor": "din of breaking glass",
+    "layer": "vocab",
+    "note": "Din: a loud, jarring crash of noise.",
+    "source": "Merriam-Webster, “din”, https://www.merriam-webster.com/dictionary/din",
+    "status": "draft",
+    "checker": null
+  }
+]

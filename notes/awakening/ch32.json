@@ -1,0 +1,146 @@
+[
+  {
+    "id": "ch32-001",
+    "anchor": "unqualified disapproval",
+    "layer": "vocab",
+    "note": "Unqualified: total and complete, with no softening exceptions.",
+    "source": "Merriam-Webster, “unqualified”, https://www.merriam-webster.com/dictionary/unqualified",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch32-002",
+    "anchor": "remonstrance",
+    "layer": "vocab",
+    "note": "Remonstrance: an earnest protest against someone’s improper act.",
+    "source": "Merriam-Webster, “remonstrance”, https://www.merriam-webster.com/dictionary/remonstrance",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch32-003",
+    "anchor": "noised about",
+    "layer": "vocab",
+    "note": "Noised about: spread quickly through business gossip across town.",
+    "source": "Merriam-Webster, “noise”, https://www.merriam-webster.com/dictionary/noise",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch32-004",
+    "anchor": "their ménage",
+    "layer": "vocab",
+    "note": "Ménage: a French-derived word for the household establishment and way of running a home.",
+    "source": "Merriam-Webster, “menage”, https://www.merriam-webster.com/dictionary/menage",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch32-005",
+    "anchor": "incalculable mischief",
+    "layer": "vocab",
+    "note": "Mischief: serious harm or damage done to a reputation.",
+    "source": "Merriam-Webster, “mischief”, https://www.merriam-webster.com/dictionary/mischief",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch32-006",
+    "anchor": "most minute instructions",
+    "layer": "vocab",
+    "note": "Minute: extremely detailed, tiny, and thorough.",
+    "source": "Merriam-Webster, “minute”, https://www.merriam-webster.com/dictionary/minute",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch32-007",
+    "anchor": "to the artisans",
+    "layer": "vocab",
+    "note": "Artisans: skilled carpenters, plasterers, and painters.",
+    "source": "Merriam-Webster, “artisan”, https://www.merriam-webster.com/dictionary/artisan",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch32-008",
+    "anchor": "small snuggery",
+    "layer": "vocab",
+    "note": "Snuggery: a small, cozy private room used for smoking or quiet reading.",
+    "source": "Merriam-Webster, “snuggery”, https://www.merriam-webster.com/dictionary/snuggery",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch32-009",
+    "anchor": "to be frescoing",
+    "layer": "history",
+    "note": "Decorative wall and ceiling painting done on wet plaster, fashionable in ornate nineteenth-century New Orleans dining rooms and parlors.",
+    "source": "Wikipedia, “Fresco”, https://en.wikipedia.org/wiki/Fresco",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch32-010",
+    "anchor": "sumptuous alterations",
+    "layer": "vocab",
+    "note": "Sumptuous: splendid, costly, and richly decorated.",
+    "source": "Merriam-Webster, “sumptuous”, https://www.merriam-webster.com/dictionary/sumptuous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch32-011",
+    "anchor": "to balk his intentions",
+    "layer": "vocab",
+    "note": "Balk: to stop or block someone from carrying out a plan.",
+    "source": "Merriam-Webster, “balk”, https://www.merriam-webster.com/dictionary/balk",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch32-012",
+    "anchor": "ruddy cheeks",
+    "layer": "vocab",
+    "note": "Ruddy: glowing pink and healthy from outdoor sun and wind.",
+    "source": "Merriam-Webster, “ruddy”, https://www.merriam-webster.com/dictionary/ruddy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch32-013",
+    "anchor": "picking pecans",
+    "layer": "history",
+    "note": "Native sweet nut trees cultivated widely along Mississippi River plantations in southern Louisiana, harvested in autumn and gathered through winter.",
+    "source": "Wikipedia, “Pecan”, https://en.wikipedia.org/wiki/Pecan",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch32-014",
+    "anchor": "laying the cane",
+    "layer": "history",
+    "note": "Planting seed stalks of sugarcane horizontally in plowed furrows during late winter—standard seasonal fieldwork on Louisiana sugar plantations.",
+    "source": "Wikipedia, “Sugarcane”, https://en.wikipedia.org/wiki/Sugarcane",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch32-015",
+    "anchor": "pessimistic foreboding",
+    "layer": "vocab",
+    "note": "Foreboding: a gloomy feeling that something bad is going to happen.",
+    "source": "Merriam-Webster, “foreboding”, https://www.merriam-webster.com/dictionary/foreboding",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch32-016",
+    "anchor": "dismantled condition",
+    "layer": "vocab",
+    "note": "Dismantled: stripped bare of furniture and drapes.",
+    "source": "Merriam-Webster, “dismantle”, https://www.merriam-webster.com/dictionary/dismantle",
+    "status": "draft",
+    "checker": null
+  }
+]

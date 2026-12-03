@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch21-001",
+    "anchor": "crescent of the river, the masts",
+    "layer": "place",
+    "note": "New Orleans’ historic nickname “The Crescent City” comes from the sweeping bend of the Mississippi River hugging the French Quarter.",
+    "source": "Wikipedia, “New Orleans”, https://en.wikipedia.org/wiki/New_Orleans",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch21-002",
+    "anchor": "big chimneys of the Mississippi",
+    "layer": "history",
+    "note": "Tall twin smokestacks rising above sternwheel and sidewheel steamboats moored along the curving crescent levee of New Orleans.",
+    "source": "Wikipedia, “Steamboats of the Mississippi”, https://en.wikipedia.org/wiki/Steamboats_of_the_Mississippi",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch21-003",
+    "anchor": "prunella gaiter",
+    "layer": "history",
+    "note": "A high, button-up or elastic-sided ankle shoe made of heavy dark woolen cloth called prunella, popular among frugal women.",
+    "source": "Wikipedia, “Prunella (cloth)”, https://en.wikipedia.org/wiki/Prunella_(cloth)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch21-004",
+    "anchor": "la belle dame",
+    "layer": "vocab",
+    "note": "French: “the beautiful lady,” spoken in playful affection.",
+    "source": "Wiktionary, “belle”, https://en.wiktionary.org/wiki/belle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch21-005",
+    "anchor": "executing a sort of double theme",
+    "layer": "allusion",
+    "note": "Chopin playfully has the pianist tap Edna’s hand like a musical fugue or two-part invention built from two interwoven melodies.",
+    "source": "Wikipedia, “Fugue”, https://en.wikipedia.org/wiki/Fugue",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch21-006",
+    "anchor": "quizzical look",
+    "layer": "vocab",
+    "note": "Quizzical: amused, curious, and slightly puzzled.",
+    "source": "Merriam-Webster, “quizzical”, https://www.merriam-webster.com/dictionary/quizzical",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch21-007",
+    "anchor": "repairing forthwith",
+    "layer": "vocab",
+    "note": "Forthwith: right away; without any delay.",
+    "source": "Merriam-Webster, “forthwith”, https://www.merriam-webster.com/dictionary/forthwith",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch21-008",
+    "anchor": "Impromptu of Chopin’s",
+    "layer": "allusion",
+    "note": "Frédéric Chopin wrote four famous solo piano pieces called Impromptus—most famously the Fantaisie-Impromptu in C-sharp minor—known for turbulent passages around a lyrical middle section.",
+    "source": "Wikipedia, “Frédéric Chopin”, https://en.wikipedia.org/wiki/Frédéric_Chopin",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch21-009",
+    "anchor": "have pretensions",
+    "layer": "vocab",
+    "note": "Pretensions: lofty claims to special talent or greatness.",
+    "source": "Merriam-Webster, “pretension”, https://www.merriam-webster.com/dictionary/pretension",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch21-010",
+    "anchor": "captivated",
+    "layer": "vocab",
+    "note": "Captivated: charmed and completely won over.",
+    "source": "Merriam-Webster, “captivate”, https://www.merriam-webster.com/dictionary/captivate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch21-011",
+    "anchor": "appearance of deformity",
+    "layer": "vocab",
+    "note": "Deformity: twisted, unnatural shape of body or limbs.",
+    "source": "Merriam-Webster, “deformity”, https://www.merriam-webster.com/dictionary/deformity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch21-012",
+    "anchor": "quivering love notes of Isolde’s song",
+    "layer": "allusion",
+    "note": "The “Liebestod” (“Love-Death”), the soaring final aria from Richard Wagner’s opera Tristan und Isolde (1865), in which Isolde sings of dissolving into eternity over Tristan’s body.",
+    "source": "Wikipedia, “Liebestod”, https://en.wikipedia.org/wiki/Liebestod",
+    "status": "draft",
+    "checker": null
+  }
+]

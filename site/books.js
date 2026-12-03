@@ -61,5 +61,13 @@ window.OMBOOKS = {
     textNote: 'The dedication and the epigraph are not included in the reader.',
     blurb: 'A young Midwesterner rents a small house on Long Island next to the mansion of a mysterious millionaire who throws lavish parties every weekend.',
     meta: 'The complete novel, in nine chapters'
+  },
+  'awakening': {
+    form: 'Novel', notes: 672,
+    title: 'The Awakening', coverTitle: 'The<br>Awakening', sub: 'A Novel', author: 'Kate Chopin', year: 1899, chapters: 39,
+    unit: 'Chapter', cloth: '#1f4f58', gutenberg: 160, coverClass: 'long',
+    textNote: 'Published with Selected Short Stories in the Project Gutenberg file; only the novel is included here.',
+    blurb: 'On a summer island off the Louisiana coast, a young New Orleans wife and mother begins to question the conventions that govern her life.',
+    meta: 'The complete novel, in thirty-nine chapters'
   }
 };

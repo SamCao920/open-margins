@@ -1,0 +1,236 @@
+[
+  {
+    "id": "ch8-001",
+    "anchor": "Tiens!",
+    "layer": "vocab",
+    "note": "French: “Well, look at that!”—expressing sudden surprise or amusement.",
+    "source": "Wiktionary, “tiens”, https://en.wiktionary.org/wiki/tiens",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-002",
+    "anchor": "Voilà que Madame Ratignolle est jalouse!",
+    "layer": "vocab",
+    "note": "French: “Look here, Madame Ratignolle is jealous!”",
+    "source": "Wiktionary, “voilà”, https://en.wiktionary.org/wiki/voilà",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-003",
+    "anchor": "solicitation",
+    "layer": "vocab",
+    "note": "Solicitation: an earnest, anxious request or urging.",
+    "source": "Merriam-Webster, “solicitation”, https://www.merriam-webster.com/dictionary/solicitation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-004",
+    "anchor": "blunder",
+    "layer": "vocab",
+    "note": "Blunder: a careless and embarrassing mistake.",
+    "source": "Merriam-Webster, “blunder”, https://www.merriam-webster.com/dictionary/blunder",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-005",
+    "anchor": "law and the gospel",
+    "layer": "allusion",
+    "note": "An idiom combining Moses’s Law and the Christian Gospels to mean an unquestionable moral rule that admits no exception.",
+    "source": "Wikipedia, “Law and Gospel”, https://en.wikipedia.org/wiki/Law_and_Gospel",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-006",
+    "anchor": "vehemently",
+    "layer": "vocab",
+    "note": "Vehemently: with fierce energy and strong emotion.",
+    "source": "Merriam-Webster, “vehement”, https://www.merriam-webster.com/dictionary/vehement",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-007",
+    "anchor": "intercourse",
+    "layer": "vocab",
+    "note": "Intercourse: everyday social exchange and conversation between people.",
+    "source": "Merriam-Webster, “intercourse”, https://www.merriam-webster.com/dictionary/intercourse",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-008",
+    "anchor": "Ma foi!",
+    "layer": "vocab",
+    "note": "French: “My word! Upon my faith!”—used to add emphasis.",
+    "source": "Wiktionary, “ma foi”, https://en.wiktionary.org/wiki/ma_foi",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-009",
+    "anchor": "Biloxi",
+    "layer": "place",
+    "note": "A historic resort town on the Mississippi Gulf Coast east of Grand Isle, frequented by New Orleans families and foreign visitors.",
+    "source": "Wikipedia, “Biloxi, Mississippi”, https://en.wikipedia.org/wiki/Biloxi,_Mississippi",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-010",
+    "anchor": "tenor of the French Opera",
+    "layer": "place",
+    "note": "The French Opera House on Bourbon Street in New Orleans, opened in 1859, was the premier center for French grand opera in North America.",
+    "source": "Wikipedia, “French Opera House”, https://en.wikipedia.org/wiki/French_Opera_House",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-011",
+    "anchor": "Au revoir.",
+    "layer": "vocab",
+    "note": "French: “Until we meet again; good-by for now.”",
+    "source": "Merriam-Webster, “au revoir”, https://www.merriam-webster.com/dictionary/au%20revoir",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-012",
+    "anchor": "cup of bouillon",
+    "layer": "vocab",
+    "note": "Bouillon: a clear, savory broth made by simmering beef or chicken.",
+    "source": "Merriam-Webster, “bouillon”, https://www.merriam-webster.com/dictionary/bouillon",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-013",
+    "anchor": "toddy with a drop of Angostura",
+    "layer": "history",
+    "note": "A mixed drink of liquor, sugar, and water flavored with Angostura bitters—a sharp herbal concentrate invented in Venezuela and used as a stomach tonic.",
+    "source": "Wikipedia, “Angostura bitters”, https://en.wikipedia.org/wiki/Angostura_bitters",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-014",
+    "anchor": "acceded to",
+    "layer": "vocab",
+    "note": "Acceded: agreed or consented willingly to a suggestion.",
+    "source": "Merriam-Webster, “accede”, https://www.merriam-webster.com/dictionary/accede",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-015",
+    "anchor": "Sèvres cup",
+    "layer": "history",
+    "note": "Fine French porcelain made at the historic royal factory in Sèvres near Paris, prized in wealthy Creole households.",
+    "source": "Wikipedia, “Manufacture nationale de Sèvres”, https://en.wikipedia.org/wiki/Manufacture_nationale_de_Sèvres",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-016",
+    "anchor": "bon garçon",
+    "layer": "vocab",
+    "note": "French: “a good boy” or “a decent, kind-hearted young fellow.”",
+    "source": "Wiktionary, “garçon”, https://en.wiktionary.org/wiki/garçon",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-017",
+    "anchor": "tread upon blue ether",
+    "layer": "vocab",
+    "note": "Ether: the clear upper sky or heavenly air, as if walking on clouds.",
+    "source": "Merriam-Webster, “ether”, https://www.merriam-webster.com/dictionary/ether",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-018",
+    "anchor": "jaded",
+    "layer": "vocab",
+    "note": "Jaded: worn out, exhausted, and drained of energy.",
+    "source": "Merriam-Webster, “jaded”, https://www.merriam-webster.com/dictionary/jaded",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-019",
+    "anchor": "broad dormer windows",
+    "layer": "vocab",
+    "note": "Dormer: a vertical window built out through a sloping roof.",
+    "source": "Merriam-Webster, “dormer”, https://www.merriam-webster.com/dictionary/dormer",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-020",
+    "anchor": "treadle",
+    "layer": "vocab",
+    "note": "Treadle: a foot pedal pumped up and down to power an early sewing machine.",
+    "source": "Merriam-Webster, “treadle”, https://www.merriam-webster.com/dictionary/treadle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-021",
+    "anchor": "imperiling",
+    "layer": "vocab",
+    "note": "Imperiling: putting in danger of injury or sickness.",
+    "source": "Merriam-Webster, “imperil”, https://www.merriam-webster.com/dictionary/imperil",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-022",
+    "anchor": "desultory conversation",
+    "layer": "vocab",
+    "note": "Desultory: rambling casually from one topic to another without a clear plan.",
+    "source": "Merriam-Webster, “desultory”, https://www.merriam-webster.com/dictionary/desultory",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-023",
+    "anchor": "lend her the Goncourt",
+    "layer": "allusion",
+    "note": "The French brothers Edmond and Jules de Goncourt, whose realist novels and candid Parisian diaries were widely read and debated in the late nineteenth century.",
+    "source": "Wikipedia, “Goncourt brothers”, https://en.wikipedia.org/wiki/Goncourt_brothers",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-024",
+    "anchor": "tête montée",
+    "layer": "vocab",
+    "note": "French: “hothead”; literally a mounted or excited head—quick-tempered and stubborn.",
+    "source": "Wiktionary, “tête montée”, https://en.wiktionary.org/wiki/tête_montée",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-025",
+    "anchor": "middle-aged gentleman",
+    "layer": "vocab",
+    "note": "Middle-aged: between youth and old age, roughly forty to sixty.",
+    "source": "Merriam-Webster, “middle aged”, https://www.merriam-webster.com/dictionary/middle-aged",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch8-026",
+    "anchor": "Vera Cruz",
+    "layer": "place",
+    "note": "Veracruz, Mexico’s main Gulf Coast seaport east of Mexico City, connected by steamship lines directly to New Orleans.",
+    "source": "Wikipedia, “Veracruz”, https://en.wikipedia.org/wiki/Veracruz",
+    "status": "draft",
+    "checker": null
+  }
+]

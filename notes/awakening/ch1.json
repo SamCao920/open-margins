@@ -1,0 +1,236 @@
+[
+  {
+    "id": "ch1-001",
+    "anchor": "Allez vous-en! Allez vous-en!",
+    "layer": "vocab",
+    "note": "French: “Go away! Get out!” (from the verb s’en aller, to go away).",
+    "source": "Wiktionary, “s'en aller”, https://en.wiktionary.org/wiki/s'en_aller",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-002",
+    "anchor": "Sapristi!",
+    "layer": "vocab",
+    "note": "Sapristi: an old French mild exclamation of annoyance or surprise, roughly “Good grief!”",
+    "source": "Wiktionary, “sapristi”, https://en.wiktionary.org/wiki/sapristi",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-003",
+    "anchor": "fluty notes",
+    "layer": "vocab",
+    "note": "Fluty: clear, soft, and musical in tone, like a flute.",
+    "source": "Merriam-Webster, “fluty”, https://www.merriam-webster.com/dictionary/fluty",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-004",
+    "anchor": "persistence",
+    "layer": "vocab",
+    "note": "Persistence: the refusal to stop or give up; continuing stubbornly.",
+    "source": "Merriam-Webster, “persistence”, https://www.merriam-webster.com/dictionary/persistence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-005",
+    "anchor": "gallery",
+    "layer": "history",
+    "note": "In Louisiana houses, a roofed porch extending along the outside of a building, designed to shade rooms from the summer sun and catch breezes.",
+    "source": "Wikipedia, “Porch”, https://en.wikipedia.org/wiki/Porch#Gallery",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-006",
+    "anchor": "wicker rocker",
+    "layer": "vocab",
+    "note": "Wicker: woven plant stems or twigs used to make lightweight porch chairs.",
+    "source": "Merriam-Webster, “wicker”, https://www.merriam-webster.com/dictionary/wicker",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-007",
+    "anchor": "Grand Isle",
+    "layer": "place",
+    "note": "A narrow barrier island on the Gulf of Mexico in southern Louisiana, about fifty miles south of New Orleans, popular as a summer beach resort.",
+    "source": "Wikipedia, “Grand Isle, Louisiana”, https://en.wikipedia.org/wiki/Grand_Isle,_Louisiana",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-008",
+    "anchor": "market reports",
+    "layer": "history",
+    "note": "Daily newspaper summaries of cotton, sugar, grain, and stock prices; as a New Orleans broker, Léonce Pontellier follows commodity and securities markets closely.",
+    "source": "Wikipedia, “New Orleans”, https://en.wikipedia.org/wiki/New_Orleans",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-009",
+    "anchor": "duet from “Zampa”",
+    "layer": "allusion",
+    "note": "Zampa (1831) is a popular French comic opera by Ferdinand Hérold; piano duet arrangements of its lively overture were standard parlor music in nineteenth-century homes.",
+    "source": "Wikipedia, “Zampa”, https://en.wikipedia.org/wiki/Zampa",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-010",
+    "anchor": "bustling in and out",
+    "layer": "vocab",
+    "note": "Bustling: moving busily and noisily from one task to another.",
+    "source": "Merriam-Webster, “bustle”, https://www.merriam-webster.com/dictionary/bustle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-011",
+    "anchor": "clad always in white",
+    "layer": "vocab",
+    "note": "Clad: dressed or clothed in a particular garment.",
+    "source": "Merriam-Webster, “clad”, https://www.merriam-webster.com/dictionary/clad",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-012",
+    "anchor": "demurely",
+    "layer": "vocab",
+    "note": "Demurely: in a quiet, modest, and serious way.",
+    "source": "Merriam-Webster, “demure”, https://www.merriam-webster.com/dictionary/demure",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-013",
+    "anchor": "telling her beads",
+    "layer": "history",
+    "note": "Praying the Catholic rosary by counting beads held in the fingers, saying a prayer for each bead along the loop.",
+    "source": "Wikipedia, “Rosary”, https://en.wikipedia.org/wiki/Rosary",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-014",
+    "anchor": "pension",
+    "layer": "vocab",
+    "note": "Pension: a French word for a small boardinghouse or family-run guest hotel.",
+    "source": "Merriam-Webster, “pension”, https://www.merriam-webster.com/dictionary/pension",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-015",
+    "anchor": "Chênière Caminada",
+    "layer": "place",
+    "note": "A historic coastal fishing settlement on a barrier peninsula just west of Grand Isle, inhabited mainly by French-speaking Cajuns and Isleños until destroyed by the 1893 hurricane.",
+    "source": "Wikipedia, “Cheniere Caminada, Louisiana”, https://en.wikipedia.org/wiki/Cheniere_Caminada,_Louisiana",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-016",
+    "anchor": "lugger",
+    "layer": "history",
+    "note": "A small sailing boat carrying lugsails—four-sided sails hung from a slanted spar—widely used for fishing, freight, and passenger trips along Louisiana’s shallow bays.",
+    "source": "Wikipedia, “Lugger”, https://en.wikipedia.org/wiki/Lugger",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-017",
+    "anchor": "under the water-oaks",
+    "layer": "place",
+    "note": "Water oaks are common coastal Southern shade trees (Quercus nigra) with spreading branches that thrive in sandy Gulf lowlands.",
+    "source": "Wikipedia, “Quercus nigra”, https://en.wikipedia.org/wiki/Quercus_nigra",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-018",
+    "anchor": "quadroon",
+    "layer": "history",
+    "note": "In nineteenth-century Louisiana, a legal and social term for a person of one-quarter Black and three-quarters white ancestry.",
+    "source": "Wikipedia, “Quadroon”, https://en.wikipedia.org/wiki/Quadroon",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-019",
+    "anchor": "meditative air",
+    "layer": "vocab",
+    "note": "Meditative: deeply absorbed in quiet thought.",
+    "source": "Merriam-Webster, “meditative”, https://www.merriam-webster.com/dictionary/meditative",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-020",
+    "anchor": "yellow camomile",
+    "layer": "vocab",
+    "note": "Camomile: a daisylike coastal plant with yellow flowers growing wild along the beach path.",
+    "source": "Merriam-Webster, “chamomile”, https://www.merriam-webster.com/dictionary/chamomile",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-021",
+    "anchor": "folly",
+    "layer": "vocab",
+    "note": "Folly: foolishness; an unwise and risky act.",
+    "source": "Merriam-Webster, “folly”, https://www.merriam-webster.com/dictionary/folly",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-022",
+    "anchor": "fawn sleeves",
+    "layer": "vocab",
+    "note": "Fawn: a light grayish-brown color, like a young deer.",
+    "source": "Merriam-Webster, “fawn”, https://www.merriam-webster.com/dictionary/fawn",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-023",
+    "anchor": "half a mind",
+    "layer": "vocab",
+    "note": "Half a mind: a slight inclination or intention to do something.",
+    "source": "Merriam-Webster, “mind”, https://www.merriam-webster.com/dictionary/mind",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-024",
+    "anchor": "Klein’s hotel",
+    "layer": "place",
+    "note": "John F. Klein’s Ocean House hotel and bathing pavilion stood near Grand Isle, a popular gathering spot where men from New Orleans played billiards and cards.",
+    "source": "Wikipedia, “Grand Isle, Louisiana”, https://en.wikipedia.org/wiki/Grand_Isle,_Louisiana",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-025",
+    "anchor": "billiards",
+    "layer": "vocab",
+    "note": "Billiards: an indoor table game played by striking heavy balls with a long wooden cue.",
+    "source": "Merriam-Webster, “billiards”, https://www.merriam-webster.com/dictionary/billiards",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-026",
+    "anchor": "bonbons",
+    "layer": "vocab",
+    "note": "Bonbons: small, bite-sized sweets or cream-filled candies.",
+    "source": "Merriam-Webster, “bonbon”, https://www.merriam-webster.com/dictionary/bonbon",
+    "status": "draft",
+    "checker": null
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch24-001",
+    "anchor": "interpose",
+    "layer": "vocab",
+    "note": "Interpose: to step in between two arguing sides with authority.",
+    "source": "Merriam-Webster, “interpose”, https://www.merriam-webster.com/dictionary/interpose",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-002",
+    "anchor": "too lenient by far",
+    "layer": "vocab",
+    "note": "Lenient: mild, gentle, and permissive rather than strict.",
+    "source": "Merriam-Webster, “lenient”, https://www.merriam-webster.com/dictionary/lenient",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-003",
+    "anchor": "coercion",
+    "layer": "vocab",
+    "note": "Coercion: forcing someone to obey through threats or pressure.",
+    "source": "Merriam-Webster, “coercion”, https://www.merriam-webster.com/dictionary/coercion",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-004",
+    "anchor": "ardent attachment",
+    "layer": "vocab",
+    "note": "Ardent: warm, loyal, and deeply devoted.",
+    "source": "Merriam-Webster, “ardent”, https://www.merriam-webster.com/dictionary/ardent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-005",
+    "anchor": "perambulated around",
+    "layer": "vocab",
+    "note": "Perambulated: walked unhurriedly around inspecting every corner.",
+    "source": "Merriam-Webster, “perambulate”, https://www.merriam-webster.com/dictionary/perambulate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-006",
+    "anchor": "larder",
+    "layer": "vocab",
+    "note": "Larder: a pantry or cool room where household groceries and meat are stored.",
+    "source": "Merriam-Webster, “larder”, https://www.merriam-webster.com/dictionary/larder",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-007",
+    "anchor": "candelabra",
+    "layer": "vocab",
+    "note": "Candelabra: ornate branched candlesticks holding several candles at once.",
+    "source": "Merriam-Webster, “candelabrum”, https://www.merriam-webster.com/dictionary/candelabrum",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-008",
+    "anchor": "upon her mettle",
+    "layer": "vocab",
+    "note": "On one’s mettle: pushed to show one’s very best effort and skill.",
+    "source": "Merriam-Webster, “mettle”, https://www.merriam-webster.com/dictionary/mettle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-009",
+    "anchor": "à point",
+    "layer": "vocab",
+    "note": "French: cooked “to the exact right degree,” neither underdone nor overcooked.",
+    "source": "Wiktionary, “à point”, https://en.wiktionary.org/wiki/à_point",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-010",
+    "anchor": "marron glacé",
+    "layer": "vocab",
+    "note": "Marron glacé: a French confection of roasted chestnut glazed in boiled sugar syrup.",
+    "source": "Merriam-Webster, “marron glacé”, https://www.merriam-webster.com/dictionary/marron",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-011",
+    "anchor": "read Emerson",
+    "layer": "allusion",
+    "note": "Ralph Waldo Emerson (1803–1882), American transcendentalist essayist celebrated for essays such as “Self-Reliance,” urging individuals to trust their own inner judgment over convention.",
+    "source": "Wikipedia, “Ralph Waldo Emerson”, https://en.wikipedia.org/wiki/Ralph_Waldo_Emerson",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-012",
+    "anchor": "the eiderdown",
+    "layer": "vocab",
+    "note": "Eiderdown: a thick, warm bed quilt stuffed with soft down feathers from the eider duck.",
+    "source": "Merriam-Webster, “eiderdown”, https://www.merriam-webster.com/dictionary/eiderdown",
+    "status": "draft",
+    "checker": null
+  }
+]

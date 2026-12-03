@@ -192,5 +192,31 @@ window.OMCOVERS = (function () {
       halo + C(74, 58, 4.6, '#2eb872') + C(74, 58, 2.4, '#b8ffd6')) };
   })();
 
+  // THE AWAKENING: a full moon rising low over the Gulf, lateen sail and calm waves.
+  (function () {
+    let sh = '';
+    for (let y = 66; y <= 102; y += 6) {
+      const w = 22 - (y - 66) * .42;
+      sh += R(f(50 - w / 2), y, f(w), 1.6, '#d9a45b', ' opacity="' + f(.68 - (y - 66) * .014) + '"');
+    }
+    out['awakening'] = { paper: '#ede3cf', ink: '#17323a', svg: svg('aw',
+      R(0, 0, 100, 112, '#1f4f58') +
+      '<g mask="url(#ma-aw)"><rect width="100" height="66" fill="url(#dt-aw)" style="color:#2e6f7a" opacity=".65"/></g>' +
+      C(50, 42, 24, 'none', ' stroke="#d9a45b" stroke-width=".6" opacity=".32"') +
+      C(50, 42, 16, 'none', ' stroke="#d9a45b" stroke-width=".8" opacity=".5"') +
+      C(50, 42, 10.5, '#d9a45b') +
+      C(50, 42, 8.2, '#f2d9aa', ' opacity=".7"') +
+      P('M16 56 L26 24 L31 54 Z', '#ede3cf') +
+      P('M28 54 L36 33 L39 53 Z', '#d9c8a9', ' opacity=".9"') +
+      P('M12 58 Q26 63 42 57 L38 62 H16 Z', '#10252b') +
+      sea(61, 2.1, 14, 1, '#26616c', '#ede3cf') +
+      sea(70, 2.3, 16, -2, '#1d4d57', '#ede3cf') +
+      sea(80, 2.6, 18, 3, '#173d46', '#ede3cf') +
+      sea(91, 2.9, 20, -1, '#102c33', '#ede3cf') +
+      sh +
+      C(80, 72, 1.8, '#efe4cc') +
+      P('M0 105 C28 96 72 96 100 105 V112 H0 Z', '#0e242a')) };
+  })();
+
   return out;
 })();

@@ -41,6 +41,7 @@
     <li>Herman Melville, <em>Billy Budd, Sailor (An Inside Narrative)</em> (written 1888 to 1891, first published 1924). The Constable and Company edition (London, 1924), Penn State Electronic Classics copy, <a href="https://archive.org/details/melville_herman_1819_1891_billy_budd">archive.org/details/melville_herman_1819_1891_billy_budd</a>. Public domain. Line-end hyphens were rejoined and the thirty chapters split into files; the later scholarly text (Hayford and Sealts, 1962) is not used.</li>
     <li>Francis Turner Palgrave, ed., <em>The Golden Treasury of the Best Songs and Lyrical Poems in the English Language</em> (1861), Fourth Book (poems 166 to 288). Project Gutenberg eBook #19221, <a href="https://www.gutenberg.org/ebooks/19221">gutenberg.org/ebooks/19221</a>. Public domain. The poems are regrouped by poet and kept in Palgrave’s numbering and his titles (set in title case); apostrophes and quotation marks are set curly and double hyphens as dashes; his author lines, notes, and the other three books are not included.</li>
     <li>F. Scott Fitzgerald, <em>The Great Gatsby</em> (1925). Project Gutenberg eBook #64317, <a href="https://www.gutenberg.org/ebooks/64317">gutenberg.org/ebooks/64317</a>. Public domain. Split into its nine chapters from the HTML edition to preserve italics; wording, spelling, and punctuation are unchanged, with hair spaces and word joiners removed and precomposed ellipses set as three dots for typing mode; the dedication and the epigraph are not shown.</li>
+    <li>Kate Chopin, <em>The Awakening</em> (1899). Project Gutenberg eBook #160, <a href="https://www.gutenberg.org/ebooks/160">gutenberg.org/ebooks/160</a>. Public domain. Split into its thirty-nine chapters from the HTML edition to preserve italics; wording, spelling, and punctuation are unchanged; the short stories bundled in the same Project Gutenberg file are not included.</li>
   </ul>
 
   <h2>Reference works cited in the notes</h2>
@@ -50,7 +51,7 @@
   <div id="uncited"></div>
 
   <h2>Plates</h2>
-  <p>All ten paintings and engravings are in the public domain. The photographs and scans come from Wikimedia Commons, resized for the web.</p>
+  <p>All eleven paintings and engravings are in the public domain. The photographs and scans come from Wikimedia Commons, resized for the web.</p>
   <ul class="source-list">
     <li>Carl Spitzweg, <em>The Bookworm</em>, c. 1850. Museum Georg Schäfer, Schweinfurt. <a href="https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_-_%22The_Bookworm%22.jpg">Wikimedia Commons</a>.</li>
     <li>Jean-Honoré Fragonard, <em>Young Girl Reading</em>, c. 1770. National Gallery of Art, Washington. <a href="https://commons.wikimedia.org/wiki/File:Fragonard%2C_The_Reader.jpg">Wikimedia Commons</a>.</li>
@@ -62,6 +63,7 @@
     <li>Joseph Severn, <em>Shelley Composing Prometheus Unbound in the Baths of Caracalla</em>. <a href="https://commons.wikimedia.org/wiki/File:Joseph_Severn_%281793-1879%29_-_Shelley_Composing_%E2%80%98Prometheus_Unbound%E2%80%99_in_the_Baths_of_Caracalla_-_2006.L2_-_Dove_Cottage.jpg">Wikimedia Commons</a>.</li>
     <li>Edwin Lord Weeks, <em>The Barge of the Maharaja of Benares</em>. <a href="https://commons.wikimedia.org/wiki/File:Weeks_Edwin_The_Barge_Of_The_Maharaja_Of_Benares.jpg">Wikimedia Commons</a>.</li>
     <li>Julian Alden Weir, <em>The Plaza: Nocturne</em>, 1911. Hirshhorn Museum and Sculpture Garden, Washington. <a href="https://commons.wikimedia.org/wiki/File:Julien_Alden_Weir_-_The_Plaza%2C_Nocturne_%281911%29.jpg">Wikimedia Commons</a>.</li>
+    <li>Winslow Homer, <em>Summer Night</em>, 1890. Musée d’Orsay, Paris. <a href="https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_Summer_Night%2C_1890.jpg">Wikimedia Commons</a>.</li>
   </ul>
 
   <h2>Type</h2>
@@ -122,8 +124,10 @@
     { name: 'R. J. Wilkinson, A Malay-English Dictionary (1901)', test: /^R\. J\. Wilkinson/, href: 'https://archive.org/details/aeg2034.0001.001.umich.edu',
       about: 'Malay words and titles. Public domain; scanned at the Internet Archive.' },
     { name: 'Wikipedia', test: /^Wikipedia/, href: 'https://en.wikipedia.org/',
-      about: 'Twentieth-century American places, historical events, songs, and public figures.' },
-    { name: 'Other works', test: /./, about: 'Scripture, Shakespeare, Homer, Virgil, Cicero, Goethe, Maria Edgeworth (all from Project Gutenberg), museums, archives, and a statute.' }
+      about: 'Places, historical events, songs, customs, and public figures.' },
+    { name: 'Wiktionary', test: /^Wiktionary/, href: 'https://en.wiktionary.org/',
+      about: 'French and regional Creole expressions and loanwords.' },
+    { name: 'Other works', test: /./, about: 'Scripture, Shakespeare, Swinburne, Homer, Virgil, Cicero, Goethe, Maria Edgeworth (all from Project Gutenberg or Wikisource), museums, archives, and a statute.' }
   ];
   const cited = groups.map(() => []);
   const uncited = [];

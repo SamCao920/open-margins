@@ -1,0 +1,146 @@
+[
+  {
+    "id": "ch2-001",
+    "anchor": "captivating",
+    "layer": "vocab",
+    "note": "Captivating: charming enough to hold someone’s attention completely.",
+    "source": "Merriam-Webster, “captivate”, https://www.merriam-webster.com/dictionary/captivate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-002",
+    "anchor": "subtle play of features",
+    "layer": "vocab",
+    "note": "Subtle: delicate and not obvious; hard to notice right away.",
+    "source": "Merriam-Webster, “subtle”, https://www.merriam-webster.com/dictionary/subtle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-003",
+    "anchor": "engaging",
+    "layer": "vocab",
+    "note": "Engaging: pleasant, warm, and appealing to other people.",
+    "source": "Merriam-Webster, “engaging”, https://www.merriam-webster.com/dictionary/engaging",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-004",
+    "anchor": "clean-shaved",
+    "layer": "vocab",
+    "note": "Clean-shaved: having the beard and mustache completely shaved off, unlike older men in beards.",
+    "source": "Merriam-Webster, “clean shaven”, https://www.merriam-webster.com/dictionary/clean-shaven",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-005",
+    "anchor": "open countenance",
+    "layer": "vocab",
+    "note": "Countenance: a person’s face or facial expression.",
+    "source": "Merriam-Webster, “countenance”, https://www.merriam-webster.com/dictionary/countenance",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-006",
+    "anchor": "languor",
+    "layer": "vocab",
+    "note": "Languor: dreamy tiredness or peaceful stillness on a hot day.",
+    "source": "Merriam-Webster, “languor”, https://www.merriam-webster.com/dictionary/languor",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-007",
+    "anchor": "incessantly",
+    "layer": "vocab",
+    "note": "Incessantly: continuing without stopping; nonstop.",
+    "source": "Merriam-Webster, “incessant”, https://www.merriam-webster.com/dictionary/incessant",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-008",
+    "anchor": "“The Poet and the Peasant.”",
+    "layer": "allusion",
+    "note": "Dichter und Bauer (1846), a bustling overture by Austrian composer Franz von Suppé, very popular in nineteenth-century salon arrangements for four-hand piano.",
+    "source": "Wikipedia, “Dichter und Bauer”, https://en.wikipedia.org/wiki/Dichter_und_Bauer",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-009",
+    "anchor": "mercantile house",
+    "layer": "history",
+    "note": "A commercial trading firm that buys, ships, and sells goods—in New Orleans, typically cotton, sugar, or coffee—across domestic and Latin American markets.",
+    "source": "Wikipedia, “Mercantile”, https://en.wikipedia.org/wiki/Mercantile",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-010",
+    "anchor": "correspondent",
+    "layer": "vocab",
+    "note": "Correspondent: an office worker who writes business letters, often in foreign languages.",
+    "source": "Merriam-Webster, “correspondent”, https://www.merriam-webster.com/dictionary/correspondent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-011",
+    "anchor": "Quartier Français",
+    "layer": "place",
+    "note": "French: “French Quarter,” the historic colonial core of New Orleans centered along the Mississippi River, home to established French-speaking Creole families.",
+    "source": "Wikipedia, “French Quarter”, https://en.wikipedia.org/wiki/French_Quarter",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-012",
+    "anchor": "birthright",
+    "layer": "vocab",
+    "note": "Birthright: a right or privilege a person feels entitled to from birth.",
+    "source": "Merriam-Webster, “birthright”, https://www.merriam-webster.com/dictionary/birthright",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-013",
+    "anchor": "blue-grass country",
+    "layer": "place",
+    "note": "Central Kentucky around Lexington, famous for its fertile limestone pastures of Kentucky bluegrass and thoroughbred horse farms.",
+    "source": "Wikipedia, “Poa pratensis”, https://en.wikipedia.org/wiki/Poa_pratensis",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-014",
+    "anchor": "small infusion",
+    "layer": "vocab",
+    "note": "Infusion: a small amount mixed or introduced into something else.",
+    "source": "Merriam-Webster, “infusion”, https://www.merriam-webster.com/dictionary/infusion",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-015",
+    "anchor": "dilution",
+    "layer": "vocab",
+    "note": "Dilution: the weakening of something pure by mixing it with other elements.",
+    "source": "Merriam-Webster, “dilution”, https://www.merriam-webster.com/dictionary/dilution",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-016",
+    "anchor": "New Orleans club men",
+    "layer": "history",
+    "note": "Members of exclusive private men’s social clubs in New Orleans, such as the Boston Club or Pickwick Club, where wealthy brokers and planters met for cards and conversation.",
+    "source": "Wikipedia, “New Orleans”, https://en.wikipedia.org/wiki/New_Orleans",
+    "status": "draft",
+    "checker": null
+  }
+]
