@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ch12-001",
+    "anchor": "ere the dusk",
+    "layer": "vocab",
+    "note": "Ere: literary or archaic preposition meaning “before.”",
+    "source": "Merriam-Webster, “ere”, https://www.merriam-webster.com/dictionary/ere",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-002",
+    "anchor": "insidious",
+    "layer": "vocab",
+    "note": "Insidious: advancing stealthily or treacherously to entrap without warning.",
+    "source": "Merriam-Webster, “insidious”, https://www.merriam-webster.com/dictionary/insidious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-003",
+    "anchor": "convulsively",
+    "layer": "vocab",
+    "note": "Convulsively: with sudden, tight, involuntary spasms of fear.",
+    "source": "Merriam-Webster, “convulsive”, https://www.merriam-webster.com/dictionary/convulsive",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-004",
+    "anchor": "turfy bole",
+    "layer": "vocab",
+    "note": "Bole: the thick main trunk of a tree near the roots.",
+    "source": "Merriam-Webster, “bole”, https://www.merriam-webster.com/dictionary/bole",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-005",
+    "anchor": "carbuncles",
+    "layer": "vocab",
+    "note": "Carbuncles: deep fiery-red polished garnet stones gleaming in darkness.",
+    "source": "Wiktionary, “carbuncle”, https://en.wiktionary.org/wiki/carbuncle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-006",
+    "anchor": "a slumbrous murmur that",
+    "layer": "vocab",
+    "note": "Slumbrous: drowsy, hushed, and lulling the listener toward sleep.",
+    "source": "Merriam-Webster, “slumbrous”, https://www.merriam-webster.com/dictionary/slumbrous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-007",
+    "anchor": "bitterness of death",
+    "layer": "allusion",
+    "note": "Echoes 1 Samuel 15:32 in the King James Bible, where King Agag says, “Surely the bitterness of death is past.”",
+    "source": "Wikipedia, “Agag”, https://en.wikipedia.org/wiki/Agag",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-008",
+    "anchor": "succulent",
+    "layer": "vocab",
+    "note": "Succulent: soft, moist, and yielding beneath pressure.",
+    "source": "Merriam-Webster, “succulent”, https://www.merriam-webster.com/dictionary/succulent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-009",
+    "anchor": "exultation",
+    "layer": "vocab",
+    "note": "Exultation: fierce, triumphant excitement in battle or victory.",
+    "source": "Merriam-Webster, “exultation”, https://www.merriam-webster.com/dictionary/exultation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-010",
+    "anchor": "agape",
+    "layer": "vocab",
+    "note": "Agape: open-mouthed and stunned with disbelief.",
+    "source": "Merriam-Webster, “agape”, https://www.merriam-webster.com/dictionary/agape",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-011",
+    "anchor": "tumulus",
+    "layer": "vocab",
+    "note": "Tumulus: an ancient artificial mound of earth raised over a grave.",
+    "source": "Wiktionary, “tumulus”, https://en.wiktionary.org/wiki/tumulus",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-012",
+    "anchor": "scorched hawthorn",
+    "layer": "vocab",
+    "note": "Hawthorn: thorny British tree or shrub prized in hedgerows for white May blossoms.",
+    "source": "Merriam-Webster, “hawthorn”, https://www.merriam-webster.com/dictionary/hawthorn",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-013",
+    "anchor": "elude",
+    "layer": "vocab",
+    "note": "Elude: to slip away from or dodge someone closing in.",
+    "source": "Merriam-Webster, “elude”, https://www.merriam-webster.com/dictionary/elude",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-014",
+    "anchor": "pulsated",
+    "layer": "vocab",
+    "note": "Pulsated: throbbed or glowed with regular, rhythmic beats.",
+    "source": "Merriam-Webster, “pulsate”, https://www.merriam-webster.com/dictionary/pulsate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-015",
+    "anchor": "wretchedness",
+    "layer": "vocab",
+    "note": "Wretchedness: deep misery, desolation, and sorrow.",
+    "source": "Merriam-Webster, “wretchedness”, https://www.merriam-webster.com/dictionary/wretchedness",
+    "status": "draft",
+    "checker": null
+  }
+]

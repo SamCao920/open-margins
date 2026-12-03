@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch3-001",
+    "anchor": "the Linnæan",
+    "layer": "history",
+    "note": "The Linnean Society of London (founded 1788 at Burlington House), Britain’s leading scientific society for natural history and biological taxonomy.",
+    "source": "Wikipedia, “Linnean Society of London”, https://en.wikipedia.org/wiki/Linnean_Society_of_London",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-002",
+    "anchor": "Tübingen",
+    "layer": "place",
+    "note": "Ancient university city in southwestern Germany, noted in the nineteenth century for natural science and scholarship.",
+    "source": "Wikipedia, “Tübingen”, https://en.wikipedia.org/wiki/T%C3%BCbingen",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-003",
+    "anchor": "Richmond",
+    "layer": "place",
+    "note": "Richmond upon Thames, a suburban town on the River Thames southwest of central London where the Time Traveller lives.",
+    "source": "Wikipedia, “Richmond, London”, https://en.wikipedia.org/wiki/Richmond,_London",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-004",
+    "anchor": "tattered",
+    "layer": "vocab",
+    "note": "Tattered: torn, ragged, and hanging in shreds.",
+    "source": "Merriam-Webster, “tattered”, https://www.merriam-webster.com/dictionary/tattered",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-005",
+    "anchor": "deportment",
+    "layer": "vocab",
+    "note": "Deportment: outward bearing, posture, and manner of conduct.",
+    "source": "Merriam-Webster, “deportment”, https://www.merriam-webster.com/dictionary/deportment",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-006",
+    "anchor": "peptone",
+    "layer": "vocab",
+    "note": "Peptone: soluble partially digested protein used in physiology and bacteriology.",
+    "source": "Wikipedia, “Peptone”, https://en.wikipedia.org/wiki/Peptone",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-007",
+    "anchor": "anachronism",
+    "layer": "vocab",
+    "note": "Anachronism: something appearing out of its proper era in history.",
+    "source": "Merriam-Webster, “anachronism”, https://www.merriam-webster.com/dictionary/anachronism",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-008",
+    "anchor": "Amateur Cadger",
+    "layer": "vocab",
+    "note": "Cadger: British slang for a street beggar, scrounger, or opportunistic sponger.",
+    "source": "Wiktionary, “cadger”, https://en.wiktionary.org/wiki/cadger",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-009",
+    "anchor": "with a crossing",
+    "layer": "history",
+    "note": "A Victorian crossing-sweeper swept mud and manure off London street crossings with a broom in hopes of small coins from pedestrians.",
+    "source": "Wikipedia, “Crossing sweeper”, https://en.wikipedia.org/wiki/Crossing_sweeper",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-010",
+    "anchor": "Nebuchadnezzar phases",
+    "layer": "allusion",
+    "note": "In the Biblical Book of Daniel (chapter 4), Babylonian king Nebuchadnezzar II loses his wits and grazes on grass outdoors like cattle.",
+    "source": "Wikipedia, “Nebuchadnezzar II”, https://en.wikipedia.org/wiki/Nebuchadnezzar_II",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-011",
+    "anchor": "little Rosebery",
+    "layer": "history",
+    "note": "Archibald Primrose, 5th Earl of Rosebery (1847–1929), the short-tenured Liberal Prime Minister of the United Kingdom from 1894 to 1895.",
+    "source": "Wikipedia, “Archibald Primrose, 5th Earl of Rosebery”, https://en.wikipedia.org/wiki/Archibald_Primrose,_5th_Earl_of_Rosebery",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-012",
+    "anchor": "Chose",
+    "layer": "vocab",
+    "note": "Chose: French for “thing,” used facetiously as a generic placeholder name like Blank.",
+    "source": "Wiktionary, “chose”, https://en.wiktionary.org/wiki/chose",
+    "status": "draft",
+    "checker": null
+  }
+]

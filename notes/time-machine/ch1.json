@@ -1,0 +1,128 @@
+[
+  {
+    "id": "ch1-001",
+    "anchor": "recondite",
+    "layer": "vocab",
+    "note": "Recondite: obscure, little-known, or difficult for ordinary readers to grasp.",
+    "source": "Merriam-Webster, “recondite”, https://www.merriam-webster.com/dictionary/recondite",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-002",
+    "anchor": "trammels",
+    "layer": "vocab",
+    "note": "Trammels: shackles, limits, or artificial barriers that restrict movement.",
+    "source": "Merriam-Webster, “trammel”, https://www.merriam-webster.com/dictionary/trammel",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-003",
+    "anchor": "argumentative",
+    "layer": "vocab",
+    "note": "Argumentative: quarrelsome; habitually eager to dispute or contradict others.",
+    "source": "Merriam-Webster, “argumentative”, https://www.merriam-webster.com/dictionary/argumentative",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-004",
+    "anchor": "fecundity",
+    "layer": "vocab",
+    "note": "Fecundity: mental fruitfulness; the power to produce abundant ideas.",
+    "source": "Merriam-Webster, “fecundity”, https://www.merriam-webster.com/dictionary/fecundity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-005",
+    "anchor": "controvert",
+    "layer": "vocab",
+    "note": "Controvert: to oppose with reasoning; to refute or disprove a claim.",
+    "source": "Merriam-Webster, “controvert”, https://www.merriam-webster.com/dictionary/controvert",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-006",
+    "anchor": "Simon Newcomb",
+    "layer": "history",
+    "note": "Canadian-American astronomer and mathematician Simon Newcomb (1835–1909), who popularized four-dimensional and non-Euclidean geometry in an influential December 1893 lecture.",
+    "source": "Wikipedia, “Simon Newcomb”, https://en.wikipedia.org/wiki/Simon_Newcomb",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-007",
+    "anchor": "New York Mathematical Society",
+    "layer": "history",
+    "note": "Founded in 1888 at Columbia College, New York, this mathematical society renamed itself the American Mathematical Society in July 1894.",
+    "source": "Wikipedia, “American Mathematical Society”, https://en.wikipedia.org/wiki/American_Mathematical_Society",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-008",
+    "anchor": "paradox",
+    "layer": "vocab",
+    "note": "Paradox: a statement that seems self-contradictory or absurd yet proves sound.",
+    "source": "Merriam-Webster, “paradox”, https://www.merriam-webster.com/dictionary/paradox",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-009",
+    "anchor": "anachronisms",
+    "layer": "vocab",
+    "note": "Anachronisms: persons, objects, or customs placed in the wrong historical period.",
+    "source": "Merriam-Webster, “anachronism”, https://www.merriam-webster.com/dictionary/anachronism",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-010",
+    "anchor": "Battle of Hastings",
+    "layer": "history",
+    "note": "Fought on October 14, 1066, in Sussex, England, where William, Duke of Normandy, defeated King Harold II and launched the Norman Conquest.",
+    "source": "Wikipedia, “Battle of Hastings”, https://en.wikipedia.org/wiki/Battle_of_Hastings",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-011",
+    "anchor": "plough you for the Little-go",
+    "layer": "history",
+    "note": "The Little-go was Cambridge University’s Previous Examination, a required preliminary test in classics and mathematics; in British student slang, “plough” meant to fail an exam.",
+    "source": "Wikipedia, “Previous Examination”, https://en.wikipedia.org/wiki/Previous_Examination",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-012",
+    "anchor": "Homer and Plato",
+    "layer": "allusion",
+    "note": "Ancient Greek epic poet Homer (c. 8th century BCE) and Athenian philosopher Plato (c. 428–348 BCE), whose works anchored Victorian classical education.",
+    "source": "Wikipedia, “Homer”, https://en.wikipedia.org/wiki/Homer",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-013",
+    "anchor": "communistic",
+    "layer": "vocab",
+    "note": "Communistic: organized so property and resources are shared jointly rather than owned privately.",
+    "source": "Merriam-Webster, “communistic”, https://www.merriam-webster.com/dictionary/communistic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-014",
+    "anchor": "Burslem",
+    "layer": "place",
+    "note": "An industrial ceramics town in Staffordshire, England, part of the Potteries district where Wells briefly lived in 1888.",
+    "source": "Wikipedia, “Burslem”, https://en.wikipedia.org/wiki/Burslem",
+    "status": "draft",
+    "checker": null
+  }
+]

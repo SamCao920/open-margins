@@ -1,0 +1,101 @@
+[
+  {
+    "id": "ch7-001",
+    "anchor": "gibbous",
+    "layer": "vocab",
+    "note": "Gibbous: describing the moon when more than half lit but not yet full.",
+    "source": "Wiktionary, “gibbous”, https://en.wiktionary.org/wiki/gibbous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-002",
+    "anchor": "leprous face",
+    "layer": "vocab",
+    "note": "Leprous: patchy, pale, and mottled like skin scarred by leprosy.",
+    "source": "Merriam-Webster, “leprous”, https://www.merriam-webster.com/dictionary/leprous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-003",
+    "anchor": "stolid",
+    "layer": "vocab",
+    "note": "Stolid: calm, impassive, and slow to show emotion or concern.",
+    "source": "Merriam-Webster, “stolid”, https://www.merriam-webster.com/dictionary/stolid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-004",
+    "anchor": "malachite tables",
+    "layer": "history",
+    "note": "Malachite is a vivid green copper carbonate mineral long sawn into slabs for inlaid tables and palace stonework.",
+    "source": "Wikipedia, “Malachite”, https://en.wikipedia.org/wiki/Malachite",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-005",
+    "anchor": "splutter",
+    "layer": "vocab",
+    "note": "Splutter: to utter hasty, confused sounds when flustered.",
+    "source": "Merriam-Webster, “splutter”, https://www.merriam-webster.com/dictionary/splutter",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-006",
+    "anchor": "inarticulate",
+    "layer": "vocab",
+    "note": "Inarticulate: unable to speak clear words; making broken or indistinct sounds.",
+    "source": "Merriam-Webster, “inarticulate”, https://www.merriam-webster.com/dictionary/inarticulate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-007",
+    "anchor": "repugnance",
+    "layer": "vocab",
+    "note": "Repugnance: intense disgust, aversion, or loathing.",
+    "source": "Merriam-Webster, “repugnance”, https://www.merriam-webster.com/dictionary/repugnance",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-008",
+    "anchor": "complacency",
+    "layer": "vocab",
+    "note": "Complacency: calm self-satisfaction mixed with unawareness of danger.",
+    "source": "Merriam-Webster, “complacency”, https://www.merriam-webster.com/dictionary/complacency",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-009",
+    "anchor": "monomania",
+    "layer": "vocab",
+    "note": "Monomania: obsessive fixation on one single idea or object.",
+    "source": "Merriam-Webster, “monomania”, https://www.merriam-webster.com/dictionary/monomania",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-010",
+    "anchor": "Occidental",
+    "layer": "vocab",
+    "note": "Occidental: belonging to the Western world—Europe and the Americas.",
+    "source": "Merriam-Webster, “occidental”, https://www.merriam-webster.com/dictionary/occidental",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-011",
+    "anchor": "furtively",
+    "layer": "vocab",
+    "note": "Furtively: stealthily and secretively, trying to escape notice.",
+    "source": "Merriam-Webster, “furtively”, https://www.merriam-webster.com/dictionary/furtively",
+    "status": "draft",
+    "checker": null
+  }
+]

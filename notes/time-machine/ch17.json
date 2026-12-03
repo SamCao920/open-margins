@@ -1,0 +1,101 @@
+[
+  {
+    "id": "ch17-001",
+    "anchor": "Age of Unpolished Stone",
+    "layer": "history",
+    "note": "The Paleolithic or Old Stone Age, before Neolithic ground stone tools, characterized by flaked flint tools and early human hunter-gatherers.",
+    "source": "Wikipedia, “Paleolithic”, https://en.wikipedia.org/wiki/Paleolithic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-002",
+    "anchor": "abysses",
+    "layer": "vocab",
+    "note": "Abysses: unfathomably deep ocean trenches or chasms.",
+    "source": "Merriam-Webster, “abyss”, https://www.merriam-webster.com/dictionary/abyss",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-003",
+    "anchor": "Cretaceous Sea",
+    "layer": "history",
+    "note": "The Cretaceous period (c. 145–66 million years ago), when warm high seas laid down the thick white chalk cliffs across Europe.",
+    "source": "Wikipedia, “Cretaceous”, https://en.wikipedia.org/wiki/Cretaceous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-004",
+    "anchor": "grotesque",
+    "layer": "vocab",
+    "note": "Grotesque: bizarre, distorted, or uncannily strange in shape.",
+    "source": "Merriam-Webster, “grotesque”, https://www.merriam-webster.com/dictionary/grotesque",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-005",
+    "anchor": "saurians",
+    "layer": "vocab",
+    "note": "Saurians: Victorian scientific term for lizards and extinct reptile-like beasts.",
+    "source": "Merriam-Webster, “saurian”, https://www.merriam-webster.com/dictionary/saurian",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-006",
+    "anchor": "Jurassic times",
+    "layer": "history",
+    "note": "The middle Mesozoic period (c. 201–145 million years ago), celebrated in Victorian paleontology for dinosaurs, ichthyosaurs, and marine reefs.",
+    "source": "Wikipedia, “Jurassic”, https://en.wikipedia.org/wiki/Jurassic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-007",
+    "anchor": "plesiosaurus",
+    "layer": "history",
+    "note": "Plesiosaurus, a long-necked, four-flippered Mesozoic marine reptile first described scientifically from English Jurassic fossils in the 1820s.",
+    "source": "Wikipedia, “Plesiosaurus”, https://en.wikipedia.org/wiki/Plesiosaurus",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-008",
+    "anchor": "Oolitic",
+    "layer": "history",
+    "note": "Victorian British geology name for Middle and Upper Jurassic rocks rich in oolite (“egg-stone”) limestone used in English buildings.",
+    "source": "Wikipedia, “Oolite”, https://en.wikipedia.org/wiki/Oolite",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-009",
+    "anchor": "saline",
+    "layer": "vocab",
+    "note": "Saline: heavily salty or briny.",
+    "source": "Merriam-Webster, “saline”, https://www.merriam-webster.com/dictionary/saline",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-010",
+    "anchor": "Triassic Age",
+    "layer": "history",
+    "note": "Earliest period of the Mesozoic Era (c. 252–201 million years ago), marked by arid continents and widespread salt-rich basins.",
+    "source": "Wikipedia, “Triassic”, https://en.wikipedia.org/wiki/Triassic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch17-011",
+    "anchor": "discord",
+    "layer": "vocab",
+    "note": "Discord: bitter disagreement or clash among people.",
+    "source": "Merriam-Webster, “discord”, https://www.merriam-webster.com/dictionary/discord",
+    "status": "draft",
+    "checker": null
+  }
+]
