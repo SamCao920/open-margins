@@ -1,0 +1,128 @@
+[
+  {
+    "id": "ch7-001",
+    "anchor": "university of Ingolstadt",
+    "layer": "place",
+    "note": "Major Bavarian university founded in 1472 on the Danube, renowned in the late eighteenth century for Enlightenment medicine and Adam Weishaupt’s Illuminati.",
+    "source": "Wikipedia, “University of Ingolstadt”, https://en.wikipedia.org/wiki/University_of_Ingolstadt",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-002",
+    "anchor": "scarlet fever",
+    "layer": "history",
+    "note": "Acute bacterial infection marked by crimson rash, sore throat, and high fever, often fatal in the eighteenth century before modern antibiotics.",
+    "source": "Wikipedia, “Scarlet fever”, https://en.wikipedia.org/wiki/Scarlet_fever",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-003",
+    "anchor": "malignity of the distemper",
+    "layer": "vocab",
+    "note": "Malignity: deadly virulence and severity; distemper: a dangerous infectious illness.",
+    "source": "Merriam-Webster, “malignity”, https://www.merriam-webster.com/dictionary/malignity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-004",
+    "anchor": "prognosticated",
+    "layer": "vocab",
+    "note": "Prognosticated: predicted the outcome of an illness from symptoms.",
+    "source": "Merriam-Webster, “prognosticate”, https://www.merriam-webster.com/dictionary/prognosticate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-005",
+    "anchor": "the chaise",
+    "layer": "vocab",
+    "note": "Chaise: a light, enclosed horse-drawn traveling carriage.",
+    "source": "Merriam-Webster, “chaise”, https://www.merriam-webster.com/dictionary/chaise",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-006",
+    "anchor": "“old familiar faces,”",
+    "layer": "allusion",
+    "note": "Quotes the mournful refrain of Charles Lamb’s 1798 poem “The Old Familiar Faces” lamenting lost friends and loved ones.",
+    "source": "Wikipedia, “The Old Familiar Faces”, https://en.wikipedia.org/wiki/The_Old_Familiar_Faces",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-007",
+    "anchor": "uncouth man",
+    "layer": "vocab",
+    "note": "Uncouth: rough, awkward, and unpolished in speech and manners.",
+    "source": "Merriam-Webster, “uncouth”, https://www.merriam-webster.com/dictionary/uncouth",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-008",
+    "anchor": "reprobated",
+    "layer": "vocab",
+    "note": "Reprobated: condemned sharply as worthless or absurd.",
+    "source": "Merriam-Webster, “reprobate”, https://www.merriam-webster.com/dictionary/reprobate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-009",
+    "anchor": "chimeras",
+    "layer": "vocab",
+    "note": "Chimeras: impossible fantasies or wild illusions.",
+    "source": "Merriam-Webster, “chimera”, https://www.merriam-webster.com/dictionary/chimera",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-010",
+    "anchor": "a panegyric",
+    "layer": "vocab",
+    "note": "Panegyric: an enthusiastic, formal speech praising a subject or achievement.",
+    "source": "Merriam-Webster, “panegyric”, https://www.merriam-webster.com/dictionary/panegyric",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-011",
+    "anchor": "microscope or crucible",
+    "layer": "history",
+    "note": "Core tools of modern natural philosophy: optical magnifiers and heat-resistant pots used to melt or assay chemical substances.",
+    "source": "Wikipedia, “Crucible”, https://en.wikipedia.org/wiki/Crucible",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-012",
+    "anchor": "how the blood circulates",
+    "layer": "history",
+    "note": "Refers to English physician William Harvey’s 1628 discovery showing that the heart pumps blood continuously around the body.",
+    "source": "Wikipedia, “William Harvey”, https://en.wikipedia.org/wiki/William_Harvey",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-013",
+    "anchor": "indefatigable zeal",
+    "layer": "vocab",
+    "note": "Indefatigable: tireless, unflagging, and never exhausted by labor.",
+    "source": "Merriam-Webster, “indefatigable”, https://www.merriam-webster.com/dictionary/indefatigable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch7-014",
+    "anchor": "affability",
+    "layer": "vocab",
+    "note": "Affability: warm openness, kindness, and approachable courtesy.",
+    "source": "Merriam-Webster, “affable”, https://www.merriam-webster.com/dictionary/affable",
+    "status": "draft",
+    "checker": null
+  }
+]

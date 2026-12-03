@@ -1,0 +1,83 @@
+[
+  {
+    "id": "ch16-001",
+    "anchor": "delicious viands",
+    "layer": "vocab",
+    "note": "Viands: appetizing food dishes and provisions.",
+    "source": "Merriam-Webster, “viand”, https://www.merriam-webster.com/dictionary/viand",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-002",
+    "anchor": "enigmatic",
+    "layer": "vocab",
+    "note": "Enigmatic: baffling, cryptic, and hard to fathom.",
+    "source": "Merriam-Webster, “enigmatic”, https://www.merriam-webster.com/dictionary/enigmatic",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-003",
+    "anchor": "revolutions of the moon",
+    "layer": "history",
+    "note": "Complete cycles of lunar phases—roughly 29.5 days each—historically used to measure passing months without calendars.",
+    "source": "Wikipedia, “Lunar month”, https://en.wikipedia.org/wiki/Lunar_month",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-004",
+    "anchor": "rude gait",
+    "layer": "vocab",
+    "note": "Gait: manner of walking, striding, or bearing oneself.",
+    "source": "Merriam-Webster, “gait”, https://www.merriam-webster.com/dictionary/gait",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-005",
+    "anchor": "outhouse",
+    "layer": "vocab",
+    "note": "Outhouse: a small shed or storage building standing beside a cottage.",
+    "source": "Merriam-Webster, “outhouse”, https://www.merriam-webster.com/dictionary/outhouse",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-006",
+    "anchor": "conjectured",
+    "layer": "vocab",
+    "note": "Conjectured: guessed or deduced from observed clues.",
+    "source": "Merriam-Webster, “conjecture”, https://www.merriam-webster.com/dictionary/conjecture",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-007",
+    "anchor": "exhilarated me",
+    "layer": "vocab",
+    "note": "Exhilarated: filled with lively excitement and soaring hope.",
+    "source": "Merriam-Webster, “exhilarate”, https://www.merriam-webster.com/dictionary/exhilarate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-008",
+    "anchor": "ass and the lap-dog",
+    "layer": "allusion",
+    "note": "Refers to Aesop’s fable “The Donkey and the Lapdog,” where a clumsy donkey is beaten for mimicking a pampered pet.",
+    "source": "Wikipedia, “Aesop's Fables”, https://en.wikipedia.org/wiki/Aesop%27s_Fables",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch16-009",
+    "anchor": "signification",
+    "layer": "vocab",
+    "note": "Signification: the exact intended sense or meaning of spoken words.",
+    "source": "Merriam-Webster, “signification”, https://www.merriam-webster.com/dictionary/signification",
+    "status": "draft",
+    "checker": null
+  }
+]

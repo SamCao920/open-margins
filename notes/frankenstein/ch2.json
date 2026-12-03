@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch2-001",
+    "anchor": "possessed of dauntless",
+    "layer": "vocab",
+    "note": "Dauntless: fearless, bold, and incapable of being intimidated.",
+    "source": "Merriam-Webster, “dauntless”, https://www.merriam-webster.com/dictionary/dauntless",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-002",
+    "anchor": "assailed by disappointment",
+    "layer": "vocab",
+    "note": "Assailed: struck hard and troubled deeply by sudden setbacks.",
+    "source": "Merriam-Webster, “assail”, https://www.merriam-webster.com/dictionary/assail",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-003",
+    "anchor": "capacious mind",
+    "layer": "vocab",
+    "note": "Capacious: broad, open, and able to hold vast knowledge.",
+    "source": "Merriam-Webster, “capacious”, https://www.merriam-webster.com/dictionary/capacious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-004",
+    "anchor": "on a common",
+    "layer": "history",
+    "note": "Unenclosed shared village pastureland typical of rural England before nineteenth-century parliamentary enclosure acts fenced off public commons.",
+    "source": "Wikipedia, “Common land”, https://en.wikipedia.org/wiki/Common_land",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-005",
+    "anchor": "keeping;",
+    "layer": "history",
+    "note": "Eighteenth-century painters’ term for compositional and tonal harmony unifying every detail of a picture in due proportion.",
+    "source": "Wiktionary, “keeping”, https://en.wiktionary.org/wiki/keeping",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-006",
+    "anchor": "dross",
+    "layer": "vocab",
+    "note": "Dross: worthless waste, scum, or base impurities.",
+    "source": "Merriam-Webster, “dross”, https://www.merriam-webster.com/dictionary/dross",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-007",
+    "anchor": "sum in prize-money,",
+    "layer": "history",
+    "note": "Wartime cash rewards paid out by admiralty courts to officers and sailors from the sale of captured enemy ships.",
+    "source": "Wikipedia, “Prize money”, https://en.wikipedia.org/wiki/Prize_money",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-008",
+    "anchor": "the suppliant",
+    "layer": "vocab",
+    "note": "Suppliant: someone begging humbly and earnestly for mercy or aid.",
+    "source": "Merriam-Webster, “suppliant”, https://www.merriam-webster.com/dictionary/suppliant",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-009",
+    "anchor": "inexorable",
+    "layer": "vocab",
+    "note": "Inexorable: rigid, relentless, and impossible to soften with pleas.",
+    "source": "Merriam-Webster, “inexorable”, https://www.merriam-webster.com/dictionary/inexorable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-010",
+    "anchor": "“the land of mist and snow,”",
+    "layer": "allusion",
+    "note": "Echoes Samuel Taylor Coleridge’s 1798 ballad The Rime of the Ancient Mariner, in which a vessel is driven into Antarctic icefields.",
+    "source": "Wikipedia, “The Rime of the Ancient Mariner”, https://en.wikipedia.org/wiki/The_Rime_of_the_Ancient_Mariner",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-011",
+    "anchor": "“Ancient Mariner.”",
+    "layer": "allusion",
+    "note": "Coleridge’s 1798 narrative poem about a sailor haunted after shooting an albatross at sea and fated to retell his warning.",
+    "source": "Wikipedia, “The Rime of the Ancient Mariner”, https://en.wikipedia.org/wiki/The_Rime_of_the_Ancient_Mariner",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-012",
+    "anchor": "cape of Africa or America",
+    "layer": "place",
+    "note": "Refers to returning around the Cape of Good Hope (Africa) or Cape Horn (South America) after crossing the Arctic into the Pacific.",
+    "source": "Wikipedia, “Cape of Good Hope”, https://en.wikipedia.org/wiki/Cape_of_Good_Hope",
+    "status": "draft",
+    "checker": null
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ch3-001",
+    "anchor": "merchantman",
+    "layer": "vocab",
+    "note": "Merchantman: an unarmed commercial sailing ship hauling trade cargo.",
+    "source": "Merriam-Webster, “merchantman”, https://www.merriam-webster.com/dictionary/merchantman",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-002",
+    "anchor": "high latitude",
+    "layer": "vocab",
+    "note": "High latitude: far northward near the Arctic Circle and polar ice.",
+    "source": "Merriam-Webster, “latitude”, https://www.merriam-webster.com/dictionary/latitude",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-003",
+    "anchor": "southern gales",
+    "layer": "vocab",
+    "note": "Gales: strong, steady winds driving a sailing vessel briskly northward.",
+    "source": "Merriam-Webster, “gale”, https://www.merriam-webster.com/dictionary/gale",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-004",
+    "anchor": "springing of a leak",
+    "layer": "history",
+    "note": "Seam separation between wooden hull planks under heavy ocean strain, forcing wooden-ship crews to work manual bilge pumps continuously.",
+    "source": "Wikipedia, “Bilge”, https://en.wikipedia.org/wiki/Bilge",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-005",
+    "anchor": "pathless seas",
+    "layer": "vocab",
+    "note": "Pathless: trackless and unmarked, without charted roads or trails.",
+    "source": "Merriam-Webster, “pathless”, https://www.merriam-webster.com/dictionary/pathless",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch3-006",
+    "anchor": "Wherefore",
+    "layer": "vocab",
+    "note": "Wherefore: older formal word asking “for what reason?” or “why?”",
+    "source": "Merriam-Webster, “wherefore”, https://www.merriam-webster.com/dictionary/wherefore",
+    "status": "draft",
+    "checker": null
+  }
+]

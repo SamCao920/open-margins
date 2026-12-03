@@ -1,0 +1,83 @@
+[
+  {
+    "id": "ch25-001",
+    "anchor": "unfavourable augury",
+    "layer": "vocab",
+    "note": "Augury: an omen or sign indicating coming danger or guilt.",
+    "source": "Merriam-Webster, “augury”, https://www.merriam-webster.com/dictionary/augury",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch25-002",
+    "anchor": "an apothecary",
+    "layer": "history",
+    "note": "Medical practitioner who compounded herbal and mineral remedies and attended patients in provincial towns lacking physicians.",
+    "source": "Wikipedia, “Apothecary”, https://en.wikipedia.org/wiki/Apothecary",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch25-003",
+    "anchor": "gaolers, turnkeys, bolts,",
+    "layer": "history",
+    "note": "Archaic English term for jailers and prison warders carrying keys to lock and guard cells.",
+    "source": "Wikipedia, “Prison officer”, https://en.wikipedia.org/wiki/Prison_officer",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch25-004",
+    "anchor": "cheeks livid",
+    "layer": "vocab",
+    "note": "Livid: ashen, bruised, or deathly pale gray-blue in color.",
+    "source": "Merriam-Webster, “livid”, https://www.merriam-webster.com/dictionary/livid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch25-005",
+    "anchor": "season of the assizes",
+    "layer": "history",
+    "note": "Semi-annual county criminal court sessions across Ireland and Britain presided over by visiting high-court circuit judges.",
+    "source": "Wikipedia, “Assizes”, https://en.wikipedia.org/wiki/Assizes",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch25-006",
+    "anchor": "grand jury rejected",
+    "layer": "history",
+    "note": "Under British and Irish law, a grand jury reviewed prosecution evidence privately and dismissed weak bills without a public trial.",
+    "source": "Wikipedia, “Grand jury”, https://en.wikipedia.org/wiki/Grand_jury",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch25-007",
+    "anchor": "maladie du pays",
+    "layer": "vocab",
+    "note": "Maladie du pays: French expression meaning acute, aching homesickness.",
+    "source": "Wiktionary, “maladie du pays”, https://en.wiktionary.org/wiki/maladie_du_pays",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch25-008",
+    "anchor": "Havre-de-Grace",
+    "layer": "place",
+    "note": "Le Havre (historically Havre-de-Grâce), France’s major English Channel port at the mouth of the Seine.",
+    "source": "Wikipedia, “Le Havre”, https://en.wikipedia.org/wiki/Le_Havre",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch25-009",
+    "anchor": "laudanum",
+    "layer": "history",
+    "note": "Tincture of opium dissolved in alcohol, commonly prescribed by eighteenth- and nineteenth-century doctors as a sedative and painkiller.",
+    "source": "Wikipedia, “Laudanum”, https://en.wikipedia.org/wiki/Laudanum",
+    "status": "draft",
+    "checker": null
+  }
+]

@@ -288,5 +288,29 @@ window.OMCOVERS = (function () {
       P('M0 106 C28 98 72 98 100 106 V112 H0 Z', '#0e0b16')) };
   })();
 
+  // FRANKENSTEIN: Alpine aiguilles above a sea of mist, crescent moon, and forked lightning.
+  (function () {
+    let halo = '';
+    for (let i = 0; i < 4; i++) halo += C(24, 24, 8 + i * 5, 'none', ' stroke="#efe6cc" stroke-width="' + f(.65 - i * .12) + '" opacity="' + f(.32 - i * .07) + '"');
+    out['frankenstein'] = { paper: '#ece4d0', ink: '#1a2627', svg: svg('fr',
+      R(0, 0, 100, 112, '#1d2b2d') +
+      '<g mask="url(#ma-fr)"><rect width="100" height="74" fill="url(#dt-fr)" style="color:#365052" opacity=".64"/></g>' +
+      halo +
+      C(24, 24, 5.2, '#efe6cc') +
+      C(26.6, 22.8, 4.6, '#1d2b2d') +
+      P('M73 5 L62 24 L69 25 L56 49 L61 50 L49 69 L65 48 L59 47 L73 23 L66 22 Z', '#f2cf66') +
+      L('M72 7 L64 23 L69.5 24.5 L57.5 48.5', '#fff4cc', .85, ' opacity=".9"') +
+      P('M0 78 L16 54 L27 61 L42 36 L55 56 L66 44 L80 58 L92 48 L100 56 V80 H0 Z', '#131e1f') +
+      P('M42 36 L47 47 L43 56 L55 56 Z', '#c8d3cf', ' opacity=".75"') +
+      P('M66 44 L71 53 L68 62 L80 58 Z', '#ece4d0', ' opacity=".65"') +
+      P('M16 54 L20 63 L27 61 Z', '#91a4a2', ' opacity=".55"') +
+      P('M-4 76 Q18 68 40 75 T80 73 T104 77 V112 H-4 Z', '#8ea19f', ' opacity=".85"') +
+      P('M-4 83 Q22 76 48 82 T92 80 T104 84 V112 H-4 Z', '#d6d2c4', ' opacity=".78"') +
+      P('M-4 91 Q28 84 56 90 T104 88 V112 H-4 Z', '#3e5354') +
+      P('M-4 99 Q26 93 58 98 T104 96 V112 H-4 Z', '#213133') +
+      P('M0 101 L15 80 L25 91 L35 84 L46 112 H0 Z', '#0e1617') +
+      P('M76 112 L89 87 L100 94 V112 Z', '#0e1617')) };
+  })();
+
   return out;
 })();

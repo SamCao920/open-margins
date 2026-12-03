@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ch24-001",
+    "anchor": "sophisms",
+    "layer": "vocab",
+    "note": "Sophisms: clever, plausible-sounding arguments intended to deceive.",
+    "source": "Merriam-Webster, “sophism”, https://www.merriam-webster.com/dictionary/sophism",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-002",
+    "anchor": "smothered voice",
+    "layer": "vocab",
+    "note": "Smothered: muffled, choked, and held down with suppressed fury.",
+    "source": "Merriam-Webster, “smother”, https://www.merriam-webster.com/dictionary/smother",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-003",
+    "anchor": "arrowy swiftness",
+    "layer": "vocab",
+    "note": "Arrowy: darting cleanly and rapidly forward like an arrow.",
+    "source": "Merriam-Webster, “arrowy”, https://www.merriam-webster.com/dictionary/arrowy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-004",
+    "anchor": "insatiate revenge",
+    "layer": "vocab",
+    "note": "Insatiate: incapable of being satisfied; endlessly hungry for vengeance.",
+    "source": "Merriam-Webster, “insatiate”, https://www.merriam-webster.com/dictionary/insatiate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-005",
+    "anchor": "a little skiff",
+    "layer": "vocab",
+    "note": "Skiff: a small, light wooden open boat driven by oars or sail.",
+    "source": "Merriam-Webster, “skiff”, https://www.merriam-webster.com/dictionary/skiff",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-006",
+    "anchor": "small promontory",
+    "layer": "vocab",
+    "note": "Promontory: a high rocky point of land jutting into the sea.",
+    "source": "Merriam-Webster, “promontory”, https://www.merriam-webster.com/dictionary/promontory",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-007",
+    "anchor": "extreme debility",
+    "layer": "vocab",
+    "note": "Debility: severe bodily weakness and exhaustion.",
+    "source": "Merriam-Webster, “debility”, https://www.merriam-webster.com/dictionary/debility",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch24-008",
+    "anchor": "Kirwin is a magistrate",
+    "layer": "history",
+    "note": "Irish county justices of the peace examined suspects, recorded sworn witness depositions, and committed prisoners for county assize trials.",
+    "source": "Wikipedia, “Magistrate”, https://en.wikipedia.org/wiki/Magistrate",
+    "status": "draft",
+    "checker": null
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch19-001",
+    "anchor": "deprecate",
+    "layer": "vocab",
+    "note": "Deprecate: to express strong moral disapproval of.",
+    "source": "Merriam-Webster, “deprecate”, https://www.merriam-webster.com/dictionary/deprecate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-002",
+    "anchor": "leathern portmanteau",
+    "layer": "vocab",
+    "note": "Portmanteau: a hinged leather traveling suitcase or cloakbag.",
+    "source": "Merriam-Webster, “portmanteau”, https://www.merriam-webster.com/dictionary/portmanteau",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-003",
+    "anchor": "consisted of Paradise Lost,",
+    "layer": "allusion",
+    "note": "John Milton’s 1667 blank-verse epic poem recounting Satan’s fall from Heaven, creation, and the temptation of Adam and Eve.",
+    "source": "Wikipedia, “Paradise Lost”, https://en.wikipedia.org/wiki/Paradise_Lost",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-004",
+    "anchor": "volume of Plutarch’s Lives,",
+    "layer": "allusion",
+    "note": "Greek biographer Plutarch’s Parallel Lives (c. 100 CE), pairing biographies of noble Greek and Roman statesmen and generals.",
+    "source": "Wikipedia, “Parallel Lives”, https://en.wikipedia.org/wiki/Parallel_Lives",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-005",
+    "anchor": "and the Sorrows of Werter.",
+    "layer": "allusion",
+    "note": "Johann Wolfgang von Goethe’s 1774 epistolary novel The Sorrows of Young Werther, famed across Europe for intense sensibility and Werther’s suicide.",
+    "source": "Wikipedia, “The Sorrows of Young Werther”, https://en.wikipedia.org/wiki/The_Sorrows_of_Young_Werther",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-006",
+    "anchor": "are canvassed",
+    "layer": "vocab",
+    "note": "Canvassed: examined, debated, and weighed carefully from every angle.",
+    "source": "Merriam-Webster, “canvass”, https://www.merriam-webster.com/dictionary/canvass",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-007",
+    "anchor": "path of my departure",
+    "layer": "allusion",
+    "note": "Echoes Percy Bysshe Shelley’s “Mutability” (“The path of its departure still is free”), quoted earlier by Victor on Montanvert.",
+    "source": "Wikipedia, “Alastor, or The Spirit of Solitude”, https://en.wikipedia.org/wiki/Alastor,_or_The_Spirit_of_Solitude",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-008",
+    "anchor": "Numa, Solon, and Lycurgus",
+    "layer": "history",
+    "note": "Legendary or early lawgivers of Rome, Athens, and Sparta celebrated in Plutarch’s Lives for establishing peaceful civic laws.",
+    "source": "Wikipedia, “Lycurgus of Sparta”, https://en.wikipedia.org/wiki/Lycurgus_of_Sparta",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-009",
+    "anchor": "Romulus and Theseus",
+    "layer": "allusion",
+    "note": "Mythic warrior-founders of Rome and Athens profiled in the opening pair of Plutarch’s Parallel Lives.",
+    "source": "Wikipedia, “Romulus”, https://en.wikipedia.org/wiki/Romulus",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-010",
+    "anchor": "decipher",
+    "layer": "vocab",
+    "note": "Decipher: to read and make out difficult handwriting or symbols.",
+    "source": "Merriam-Webster, “decipher”, https://www.merriam-webster.com/dictionary/decipher",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-011",
+    "anchor": "filthy type",
+    "layer": "vocab",
+    "note": "Type: here, a degraded imitation, counterpart, or model.",
+    "source": "Merriam-Webster, “type”, https://www.merriam-webster.com/dictionary/type",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch19-012",
+    "anchor": "Adam’s supplication",
+    "layer": "allusion",
+    "note": "Alludes to Paradise Lost (Book VIII), where Adam begs God for a partner equal to him in reason and companionship.",
+    "source": "Wikipedia, “Paradise Lost”, https://en.wikipedia.org/wiki/Paradise_Lost",
+    "status": "draft",
+    "checker": null
+  }
+]

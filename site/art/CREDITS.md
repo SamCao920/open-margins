@@ -1,6 +1,6 @@
 # Paintings and engravings
 
-All thirteen images are in the public domain (their painters died more than a century
+All fourteen images are in the public domain (their painters died more than a century
 ago). The photographs and scans were downloaded from Wikimedia Commons, where they are marked
 public domain, by `.github/workflows/fetch-art.yml`, then resized for the web.
 
@@ -19,3 +19,4 @@ public domain, by `.github/workflows/fetch-art.yml`, then resized for the web.
 | summernight-*.jpg | Winslow Homer, *Summer Night* (1890), Musée d’Orsay, Paris, a frontispiece for The Awakening | https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_Summer_Night%2C_1890.jpg |
 | westminster-*.jpg | John Atkinson Grimshaw, *Reflections on the Thames, Westminster* (1880), Leeds Art Gallery, a frontispiece for Dr. Jekyll and Mr. Hyde | https://commons.wikimedia.org/wiki/File:Reflections_on_the_Thames,_Westminster_-_Grimshaw,_John_Atkinson.jpg |
 | liberty-*.jpg | Eastman Johnson, *A Ride for Liberty — The Fugitive Slaves* (1862), Brooklyn Museum, a frontispiece for Narrative of the Life of Frederick Douglass | https://commons.wikimedia.org/wiki/File:Eastman_Johnson_-_A_Ride_for_Liberty_--_The_Fugitive_Slaves_-_Google_Art_Project.jpg |
+| wanderer-*.jpg | Caspar David Friedrich, *Wanderer above the Sea of Fog* (c. 1818), Kunsthalle Hamburg, a frontispiece for Frankenstein | https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg |

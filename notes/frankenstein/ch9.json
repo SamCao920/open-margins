@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ch9-001",
+    "anchor": "delineate",
+    "layer": "vocab",
+    "note": "Delineate: to portray, sketch, or describe clearly in detail.",
+    "source": "Merriam-Webster, “delineate”, https://www.merriam-webster.com/dictionary/delineate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-002",
+    "anchor": "lassitude",
+    "layer": "vocab",
+    "note": "Lassitude: heavy physical weariness and drained energy.",
+    "source": "Merriam-Webster, “lassitude”, https://www.merriam-webster.com/dictionary/lassitude",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-003",
+    "anchor": "demoniacal corpse",
+    "layer": "vocab",
+    "note": "Demoniacal: devilish, fiendish, and terrifyingly unnatural.",
+    "source": "Merriam-Webster, “demoniac”, https://www.merriam-webster.com/dictionary/demoniac",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-004",
+    "anchor": "Dante",
+    "layer": "allusion",
+    "note": "Florentine poet Dante Alighieri (1265–1321), whose Inferno imagined grotesque circles of tortured sinners in Hell.",
+    "source": "Wikipedia, “Dante Alighieri”, https://en.wikipedia.org/wiki/Dante_Alighieri",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-005",
+    "anchor": "Like one who, on",
+    "layer": "allusion",
+    "note": "Quotes Part VI (lines 446–451) of Samuel Taylor Coleridge’s 1798 poem The Rime of the Ancient Mariner.",
+    "source": "Wikipedia, “The Rime of the Ancient Mariner”, https://en.wikipedia.org/wiki/The_Rime_of_the_Ancient_Mariner",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-006",
+    "anchor": "diligences",
+    "layer": "history",
+    "note": "Heavy, sturdy four-wheeled continental European public stagecoaches that carried travelers and mail along post roads.",
+    "source": "Wiktionary, “diligence”, https://en.wiktionary.org/wiki/diligence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-007",
+    "anchor": "The Vicar of Wakefield",
+    "layer": "allusion",
+    "note": "Quotes Chapter 20 of Oliver Goldsmith’s 1766 novel, where a Dutch college principal in Louvain boasts of wealth without classical Greek.",
+    "source": "Wikipedia, “The Vicar of Wakefield”, https://en.wikipedia.org/wiki/The_Vicar_of_Wakefield",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-008",
+    "anchor": "ten thousand florins",
+    "layer": "history",
+    "note": "Dutch gold or silver guilders (florins); ten thousand guilders annually represented comfortable upper-middle-class wealth in eighteenth-century Europe.",
+    "source": "Wikipedia, “Dutch guilder”, https://en.wikipedia.org/wiki/Dutch_guilder",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-009",
+    "anchor": "pertinacity",
+    "layer": "vocab",
+    "note": "Pertinacity: stubborn persistence and refusal to let go of a topic.",
+    "source": "Merriam-Webster, “pertinacious”, https://www.merriam-webster.com/dictionary/pertinacious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch9-010",
+    "anchor": "convalescence",
+    "layer": "vocab",
+    "note": "Convalescence: the gradual stage of recovering strength after severe illness.",
+    "source": "Merriam-Webster, “convalescence”, https://www.merriam-webster.com/dictionary/convalescence",
+    "status": "draft",
+    "checker": null
+  }
+]

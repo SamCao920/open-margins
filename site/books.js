@@ -86,5 +86,14 @@ window.OMBOOKS = {
     textNote: 'Published in 1845 as Narrative of the Life of Frederick Douglass, an American Slave; the preface by William Lloyd Garrison, the letter from Wendell Phillips, and the appendix are not included in the reader.',
     blurb: 'Born enslaved on Maryland’s Eastern Shore, Frederick Douglass recounts his bondage, self-education, and flight to freedom.',
     meta: 'The complete narrative, in eleven chapters'
+  },
+  'frankenstein': {
+    form: 'Novel', notes: 347,
+    title: 'Frankenstein', coverTitle: 'Frankenstein', sub: 'Or, The Modern Prometheus', author: 'Mary Shelley', year: 1818, chapters: 28,
+    unit: 'Section', cloth: '#243536', gutenberg: 84, coverClass: 'long',
+    titles: ['Letter I', 'Letter II', 'Letter III', 'Letter IV', 'Chapter I', 'Chapter II', 'Chapter III', 'Chapter IV', 'Chapter V', 'Chapter VI', 'Chapter VII', 'Chapter VIII', 'Chapter IX', 'Chapter X', 'Chapter XI', 'Chapter XII', 'Chapter XIII', 'Chapter XIV', 'Chapter XV', 'Chapter XVI', 'Chapter XVII', 'Chapter XVIII', 'Chapter XIX', 'Chapter XX', 'Chapter XXI', 'Chapter XXII', 'Chapter XXIII', 'Chapter XXIV'],
+    textNote: 'First published in 1818; this is the revised third-edition text of 1831 (with Elizabeth Lavenza introduced as an adopted child rather than Victor’s blood cousin), set in the reader across twenty-eight sections (Letters I–IV and Chapters I–XXIV).',
+    blurb: 'Obsessed with uncovering the secret of animation, a young Genevan scientist brings a sentient being to life—and abandons his creation to grief and vengeance.',
+    meta: 'The complete 1831 novel, in four letters and twenty-four chapters'
   }
 };

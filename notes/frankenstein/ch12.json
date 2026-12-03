@@ -1,0 +1,119 @@
+[
+  {
+    "id": "ch12-001",
+    "anchor": "exculpated",
+    "layer": "vocab",
+    "note": "Exculpated: cleared completely from criminal guilt or blame.",
+    "source": "Merriam-Webster, “exculpate”, https://www.merriam-webster.com/dictionary/exculpate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-002",
+    "anchor": "execrated",
+    "layer": "vocab",
+    "note": "Execrated: cursed, loathed, and publicly denounced in horror.",
+    "source": "Merriam-Webster, “execrate”, https://www.merriam-webster.com/dictionary/execrate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-003",
+    "anchor": "Chêne",
+    "layer": "place",
+    "note": "Chêne-Bougeries, a rural village roughly one league east of Geneva along the route toward Savoy.",
+    "source": "Wikipedia, “Chêne-Bougeries”, https://en.wikipedia.org/wiki/Ch%C3%AAne-Bougeries",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-004",
+    "anchor": "the bauble",
+    "layer": "vocab",
+    "note": "Bauble: a pretty trinket or small decorative ornament.",
+    "source": "Merriam-Webster, “bauble”, https://www.merriam-webster.com/dictionary/bauble",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-005",
+    "anchor": "ballots had been thrown",
+    "layer": "history",
+    "note": "Eighteenth-century Genevan criminal judges voted secretly with colored balls—casting black balls to convict a defendant.",
+    "source": "Wikipedia, “Blackballing”, https://en.wikipedia.org/wiki/Blackballing",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-006",
+    "anchor": "ten innocent should suffer",
+    "layer": "allusion",
+    "note": "Inverts English jurist William Blackstone’s 1765 maxim: “better that ten guilty persons escape, than that one innocent suffer.”",
+    "source": "Wikipedia, “Blackstone's ratio”, https://en.wikipedia.org/wiki/Blackstone%27s_ratio",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-007",
+    "anchor": "manacled",
+    "layer": "vocab",
+    "note": "Manacled: chained at the wrists with iron handcuffs.",
+    "source": "Merriam-Webster, “manacle”, https://www.merriam-webster.com/dictionary/manacle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-008",
+    "anchor": "obtain absolution",
+    "layer": "history",
+    "note": "In Roman Catholic theology, a priest’s formal pardon forgiving confessed sins on behalf of the Church.",
+    "source": "Wikipedia, “Absolution”, https://en.wikipedia.org/wiki/Absolution",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-009",
+    "anchor": "excommunication",
+    "layer": "history",
+    "note": "Formal ecclesiastical censure excluding a baptized Roman Catholic from receiving sacred sacraments and Church communion.",
+    "source": "Wikipedia, “Excommunication”, https://en.wikipedia.org/wiki/Excommunication",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-010",
+    "anchor": "obdurate",
+    "layer": "vocab",
+    "note": "Obdurate: stubbornly unrepentant and hardened in refusal.",
+    "source": "Merriam-Webster, “obdurate”, https://www.merriam-webster.com/dictionary/obdurate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-011",
+    "anchor": "ignominy and perdition",
+    "layer": "vocab",
+    "note": "Ignominy: bitter public disgrace; perdition: eternal damnation of the soul.",
+    "source": "Merriam-Webster, “ignominy”, https://www.merriam-webster.com/dictionary/ignominy",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-012",
+    "anchor": "never-dying worm",
+    "layer": "allusion",
+    "note": "Echoes Jesus’s image of Hell in Mark 9:44 and Isaiah 66:24 (“where their worm dieth not”).",
+    "source": "Wikipedia, “Gospel of Mark”, https://en.wikipedia.org/wiki/Gospel_of_Mark",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch12-013",
+    "anchor": "perish on the scaffold",
+    "layer": "history",
+    "note": "In eighteenth-century Geneva and Europe, condemned murderers were executed publicly on a raised timber platform called a scaffold.",
+    "source": "Wikipedia, “Scaffold (execution site)”, https://en.wikipedia.org/wiki/Scaffold_(execution_site)",
+    "status": "draft",
+    "checker": null
+  }
+]

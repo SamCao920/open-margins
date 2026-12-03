@@ -1,0 +1,155 @@
+[
+  {
+    "id": "ch28-001",
+    "anchor": "my adjuration",
+    "layer": "vocab",
+    "note": "Adjuration: a solemn oath or appeal invoking sacred witnesses.",
+    "source": "Merriam-Webster, “adjuration”, https://www.merriam-webster.com/dictionary/adjuration",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch28-002",
+    "anchor": "furies possessed me",
+    "layer": "allusion",
+    "note": "In classical mythology, the Erinyes (Furies) were relentless underworld spirits of vengeance pursuing oath-breakers and kin-slayers.",
+    "source": "Wikipedia, “Erinyes”, https://en.wikipedia.org/wiki/Erinyes",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch28-003",
+    "anchor": "Black Sea",
+    "layer": "place",
+    "note": "Large inland sea between southeastern Europe and Anatolia reached from the Mediterranean via the Dardanelles and Bosphorus.",
+    "source": "Wikipedia, “Black Sea”, https://en.wikipedia.org/wiki/Black_Sea",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch28-004",
+    "anchor": "wilds of Tartary",
+    "layer": "place",
+    "note": "Historical European name for the vast Eurasian interior steppe and Siberian plains eastward from Russia.",
+    "source": "Wikipedia, “Tartary”, https://en.wikipedia.org/wiki/Tartary",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch28-005",
+    "anchor": "a repast",
+    "layer": "vocab",
+    "note": "Repast: a simple meal or welcome supply of food.",
+    "source": "Merriam-Webster, “repast”, https://www.merriam-webster.com/dictionary/repast",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch28-006",
+    "anchor": "to which I am impassive",
+    "layer": "vocab",
+    "note": "Impassive: insensible, numb, and unaffected by freezing cold or pain.",
+    "source": "Merriam-Webster, “impassive”, https://www.merriam-webster.com/dictionary/impassive",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch28-007",
+    "anchor": "Greeks wept for joy",
+    "layer": "allusion",
+    "note": "Recalls Xenophon’s Anabasis (“Thalatta! Thalatta!”), when the Ten Thousand Greek soldiers wept upon sighting the Black Sea (though Shelley writes “Mediterranean”).",
+    "source": "Wikipedia, “Anabasis (Xenophon)”, https://en.wikipedia.org/wiki/Anabasis_(Xenophon)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch28-008",
+    "anchor": "Frozen Ocean",
+    "layer": "place",
+    "note": "An eighteenth-century European cartographic name for the ice-choked Arctic Ocean bordering northern Russia and Siberia.",
+    "source": "Wikipedia, “Arctic Ocean”, https://en.wikipedia.org/wiki/Arctic_Ocean",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch28-009",
+    "anchor": "protraction of hope",
+    "layer": "vocab",
+    "note": "Protraction: weary dragging out or postponement of fulfillment.",
+    "source": "Merriam-Webster, “protraction”, https://www.merriam-webster.com/dictionary/protraction",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch28-010",
+    "anchor": "his asseverations",
+    "layer": "vocab",
+    "note": "Asseverations: solemn, earnest declarations of absolute truth.",
+    "source": "Merriam-Webster, “asseveration”, https://www.merriam-webster.com/dictionary/asseveration",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch28-011",
+    "anchor": "composing draught",
+    "layer": "history",
+    "note": "A soothing sedative sleeping potion, usually containing laudanum or opiates, administered by ship surgeons to ease dying patients.",
+    "source": "Wikipedia, “Laudanum”, https://en.wikipedia.org/wiki/Laudanum",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch28-012",
+    "anchor": "Evil thenceforth became",
+    "layer": "allusion",
+    "note": "Echoes Satan’s defiant vow in Book IV of Milton’s Paradise Lost (line 110): “Evil be thou my Good.”",
+    "source": "Wikipedia, “Paradise Lost”, https://en.wikipedia.org/wiki/Paradise_Lost",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch28-013",
+    "anchor": "now superfluous",
+    "layer": "vocab",
+    "note": "Superfluous: unnecessary, excessive, and coming too late to help.",
+    "source": "Merriam-Webster, “superfluous”, https://www.merriam-webster.com/dictionary/superfluous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch28-014",
+    "anchor": "opprobrium",
+    "layer": "vocab",
+    "note": "Opprobrium: intense public shame, disgrace, and scornful reproach.",
+    "source": "Merriam-Webster, “opprobrium”, https://www.merriam-webster.com/dictionary/opprobrium",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch28-015",
+    "anchor": "contumely",
+    "layer": "vocab",
+    "note": "Contumely: insulting arrogance and bitter contempt.",
+    "source": "Merriam-Webster, “contumely”, https://www.merriam-webster.com/dictionary/contumely",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch28-016",
+    "anchor": "immaculate beings",
+    "layer": "vocab",
+    "note": "Immaculate: pure, spotless, and wholly free from fault or sin.",
+    "source": "Merriam-Webster, “immaculate”, https://www.merriam-webster.com/dictionary/immaculate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch28-017",
+    "anchor": "collect my funeral pile",
+    "layer": "history",
+    "note": "Traditional outdoor wooden pyre built on open ground to cremate a dead body to ashes.",
+    "source": "Wikipedia, “Pyre”, https://en.wikipedia.org/wiki/Pyre",
+    "status": "draft",
+    "checker": null
+  }
+]
