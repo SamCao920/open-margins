@@ -1,0 +1,308 @@
+[
+  {
+    "id": "ch1-001",
+    "anchor": "Tuckahoe",
+    "layer": "place",
+    "note": "A rural creek and farming district in Talbot County on Maryland’s Eastern Shore, near Hillsborough and about twelve miles from Easton.",
+    "source": "Wikipedia, “Hillsboro, Maryland”, https://en.wikipedia.org/wiki/Hillsboro,_Maryland",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-002",
+    "anchor": "Easton",
+    "layer": "place",
+    "note": "The county seat and main market town of Talbot County on Maryland’s Eastern Shore, established in the eighteenth century.",
+    "source": "Wikipedia, “Easton, Maryland”, https://en.wikipedia.org/wiki/Easton,_Maryland",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-003",
+    "anchor": "Talbot county, Maryland",
+    "layer": "place",
+    "note": "A tidewater county on Maryland’s Eastern Shore bordering the Chesapeake Bay, filled in the early nineteenth century with grain and tobacco plantations worked by enslaved people.",
+    "source": "Wikipedia, “Talbot County, Maryland”, https://en.wikipedia.org/wiki/Talbot_County,_Maryland",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-004",
+    "anchor": "impertinent",
+    "layer": "vocab",
+    "note": "Impertinent: disrespectful, rude, and stepping outside one’s allowed place.",
+    "source": "Merriam-Webster, “impertinent”, https://www.merriam-webster.com/dictionary/impertinent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-005",
+    "anchor": "parentage",
+    "layer": "vocab",
+    "note": "Parentage: who a person’s mother and father are; family origin.",
+    "source": "Merriam-Webster, “parentage”, https://www.merriam-webster.com/dictionary/parentage",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-006",
+    "anchor": "hired out",
+    "layer": "history",
+    "note": "Slaveholders frequently rented enslaved workers by the year to neighboring farmers or tradesmen, collecting the wages paid for their labor.",
+    "source": "Wikipedia, “Slavery in the United States”, https://en.wikipedia.org/wiki/Slavery_in_the_United_States",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-007",
+    "anchor": "field hand",
+    "layer": "vocab",
+    "note": "Field hand: an enslaved laborer assigned to outdoor planting, hoeing, and harvest work.",
+    "source": "Merriam-Webster, “field hand”, https://www.merriam-webster.com/dictionary/field%20hand",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-008",
+    "anchor": "tidings",
+    "layer": "vocab",
+    "note": "Tidings: news, word, or report of an event.",
+    "source": "Merriam-Webster, “tidings”, https://www.merriam-webster.com/dictionary/tidings",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-009",
+    "anchor": "intimation",
+    "layer": "vocab",
+    "note": "Intimation: an indirect hint, clue, or quiet suggestion.",
+    "source": "Merriam-Webster, “intimation”, https://www.merriam-webster.com/dictionary/intimation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-010",
+    "anchor": "glaring odiousness",
+    "layer": "vocab",
+    "note": "Odiousness: extreme hatefulness and shameless cruelty.",
+    "source": "Merriam-Webster, “odious”, https://www.merriam-webster.com/dictionary/odious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-011",
+    "anchor": "follow the condition of their mothers",
+    "layer": "history",
+    "note": "Under the colonial legal doctrine partus sequitur ventrem (adopted in Virginia in 1662 and across the South), children of enslaved mothers were automatically enslaved regardless of their father.",
+    "source": "Wikipedia, “Partus sequitur ventrem”, https://en.wikipedia.org/wiki/Partus_sequitur_ventrem",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-012",
+    "anchor": "ordained",
+    "layer": "vocab",
+    "note": "Ordained: officially decreed and fixed by law.",
+    "source": "Merriam-Webster, “ordain”, https://www.merriam-webster.com/dictionary/ordain",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-013",
+    "anchor": "sustains to his slaves",
+    "layer": "vocab",
+    "note": "Sustains: here, holds or carries two relationships at once.",
+    "source": "Merriam-Webster, “sustain”, https://www.merriam-webster.com/dictionary/sustain",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-014",
+    "anchor": "deference",
+    "layer": "vocab",
+    "note": "Deference: polite submission or respectful yielding to someone’s wishes.",
+    "source": "Merriam-Webster, “deference”, https://www.merriam-webster.com/dictionary/deference",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-015",
+    "anchor": "human flesh-mongers",
+    "layer": "vocab",
+    "note": "Flesh-mongers: slave traders who buy and sell human beings.",
+    "source": "Merriam-Webster, “monger”, https://www.merriam-webster.com/dictionary/monger",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-016",
+    "anchor": "dictate of humanity",
+    "layer": "vocab",
+    "note": "Dictate: a prompting, command, or urging of conscience.",
+    "source": "Merriam-Webster, “dictate”, https://www.merriam-webster.com/dictionary/dictate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-017",
+    "anchor": "ply the gory lash",
+    "layer": "vocab",
+    "note": "Ply: to swing or wield vigorously; gory: bloody.",
+    "source": "Merriam-Webster, “ply”, https://www.merriam-webster.com/dictionary/ply",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-018",
+    "anchor": "lisp one word",
+    "layer": "vocab",
+    "note": "Lisp: here, to speak even a faint or hesitant word.",
+    "source": "Merriam-Webster, “lisp”, https://www.merriam-webster.com/dictionary/lisp",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-019",
+    "anchor": "parental partiality",
+    "layer": "vocab",
+    "note": "Partiality: special favoritism shown by a parent to his own child.",
+    "source": "Merriam-Webster, “partiality”, https://www.merriam-webster.com/dictionary/partiality",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-020",
+    "anchor": "one great statesman of the south",
+    "layer": "allusion",
+    "note": "Refers to Southern statesmen such as Thomas Jefferson (in Notes on the State of Virginia) who feared slavery’s moral and demographic consequences.",
+    "source": "Wikipedia, “Notes on the State of Virginia”, https://en.wikipedia.org/wiki/Notes_on_the_State_of_Virginia",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-021",
+    "anchor": "God cursed Ham",
+    "layer": "allusion",
+    "note": "In Genesis 9:20–27, Noah curses Ham’s son Canaan; pro-slavery writers falsely cited this story to claim Africans were divinely marked for enslavement.",
+    "source": "Wikipedia, “Curse of Ham”, https://en.wikipedia.org/wiki/Curse_of_Ham",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-022",
+    "anchor": "lineal descendants",
+    "layer": "vocab",
+    "note": "Lineal descendants: direct offspring tracing down an unbroken family line.",
+    "source": "Merriam-Webster, “lineal”, https://www.merriam-webster.com/dictionary/lineal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-023",
+    "anchor": "Chesapeake Bay",
+    "layer": "place",
+    "note": "The largest estuary in North America, dividing Maryland’s agricultural Eastern Shore from Baltimore and Annapolis on the western shore.",
+    "source": "Wikipedia, “Chesapeake Bay”, https://en.wikipedia.org/wiki/Chesapeake_Bay",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-024",
+    "anchor": "care of an overseer",
+    "layer": "history",
+    "note": "A white manager hired by a plantation owner to supervise field labor, enforce daily quotas, and administer whippings.",
+    "source": "Wikipedia, “Overseer”, https://en.wikipedia.org/wiki/Overseer",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-025",
+    "anchor": "profane swearer",
+    "layer": "vocab",
+    "note": "Profane: irreverent, foul-mouthed, and constantly cursing.",
+    "source": "Merriam-Webster, “profane”, https://www.merriam-webster.com/dictionary/profane",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-026",
+    "anchor": "a cowskin",
+    "layer": "history",
+    "note": "A stiff, tapering whip made from twisted dried cowhide, widely used by enslavers and overseers to flog enslaved people.",
+    "source": "Merriam-Webster, “cowskin”, https://www.merriam-webster.com/dictionary/cowskin",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-027",
+    "anchor": "heavy cudgel",
+    "layer": "vocab",
+    "note": "Cudgel: a short, thick wooden club used for beating.",
+    "source": "Merriam-Webster, “cudgel”, https://www.merriam-webster.com/dictionary/cudgel",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-028",
+    "anchor": "extraordinary barbarity",
+    "layer": "vocab",
+    "note": "Barbarity: savage, extreme, and merciless cruelty.",
+    "source": "Merriam-Webster, “barbarity”, https://www.merriam-webster.com/dictionary/barbarity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-029",
+    "anchor": "a joist",
+    "layer": "vocab",
+    "note": "Joist: a sturdy horizontal wooden beam supporting a floor or ceiling.",
+    "source": "Merriam-Webster, “joist”, https://www.merriam-webster.com/dictionary/joist",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-030",
+    "anchor": "such outrages",
+    "layer": "vocab",
+    "note": "Outrages: shocking acts of violent cruelty and abuse.",
+    "source": "Merriam-Webster, “outrage”, https://www.merriam-webster.com/dictionary/outrage",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-031",
+    "anchor": "conjecture",
+    "layer": "vocab",
+    "note": "Conjecture: guessing or forming a conclusion without direct proof.",
+    "source": "Merriam-Webster, “conjecture”, https://www.merriam-webster.com/dictionary/conjecture",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-032",
+    "anchor": "a d——d b—-h",
+    "layer": "history",
+    "note": "Nineteenth-century printers masked profanities such as “damned bitch” with dashes to maintain print decorum while quoting the master’s verbal abuse.",
+    "source": "Wikipedia, “Expurgation”, https://en.wikipedia.org/wiki/Expurgation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-033",
+    "anchor": "infernal purpose",
+    "layer": "vocab",
+    "note": "Infernal: fiendish, cruel, and worthy of hell.",
+    "source": "Merriam-Webster, “infernal”, https://www.merriam-webster.com/dictionary/infernal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch1-034",
+    "anchor": "outskirts of the plantation",
+    "layer": "vocab",
+    "note": "Outskirts: the distant outer borders of an estate, far from the main house.",
+    "source": "Merriam-Webster, “outskirts”, https://www.merriam-webster.com/dictionary/outskirts",
+    "status": "draft",
+    "checker": null
+  }
+]

@@ -1,0 +1,686 @@
+[
+  {
+    "id": "ch10-001",
+    "anchor": "unbroken oxen",
+    "layer": "vocab",
+    "note": "Unbroken: not yet trained to pull a cart under a yoke.",
+    "source": "Merriam-Webster, “unbroken”, https://www.merriam-webster.com/dictionary/unbroken",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-002",
+    "anchor": "which was the in-hand ox",
+    "layer": "history",
+    "note": "In a yoked pair of oxen, the left (“in-hand” or “near”) ox walked closest to the driver, while the right (“off-hand”) ox walked opposite.",
+    "source": "Wikipedia, “Ox”, https://en.wikipedia.org/wiki/Ox",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-003",
+    "anchor": "very few rods",
+    "layer": "vocab",
+    "note": "Rod: an old land measure equal to 16.5 feet (about 5 meters).",
+    "source": "Merriam-Webster, “rod”, https://www.merriam-webster.com/dictionary/rod",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-004",
+    "anchor": "full tilt",
+    "layer": "vocab",
+    "note": "Full tilt: at top speed, recklessly crashing forward.",
+    "source": "Merriam-Webster, “full tilt”, https://www.merriam-webster.com/dictionary/full%20tilt",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-005",
+    "anchor": "gum-tree",
+    "layer": "vocab",
+    "note": "Gum-tree: sweetgum or blackgum tree, yielding tough, flexible switches.",
+    "source": "Merriam-Webster, “sweetgum”, https://www.merriam-webster.com/dictionary/sweetgum",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-006",
+    "anchor": "trifle away",
+    "layer": "vocab",
+    "note": "Trifle away: to waste foolishly or carelessly.",
+    "source": "Merriam-Webster, “trifle”, https://www.merriam-webster.com/dictionary/trifle",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-007",
+    "anchor": "saving-fodder time",
+    "layer": "history",
+    "note": "Late-summer harvest work when farmhands stripped leaves from tall cornstalks and bundled them to dry as winter livestock feed.",
+    "source": "Wikipedia, “Fodder”, https://en.wikipedia.org/wiki/Fodder",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-008",
+    "anchor": "binding blades",
+    "layer": "vocab",
+    "note": "Blades: long stripped corn leaves tied into bundles for winter animal feed.",
+    "source": "Merriam-Webster, “blade”, https://www.merriam-webster.com/dictionary/blade",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-009",
+    "anchor": "wood-fence",
+    "layer": "vocab",
+    "note": "Wood-fence: a zigzag split-rail wooden fence bordering farm fields.",
+    "source": "Merriam-Webster, “rail fence”, https://www.merriam-webster.com/dictionary/rail%20fence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-010",
+    "anchor": "forte",
+    "layer": "vocab",
+    "note": "Forte: a person’s strongest skill or specialty.",
+    "source": "Merriam-Webster, “forte”, https://www.merriam-webster.com/dictionary/forte",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-011",
+    "anchor": "perpetrating",
+    "layer": "vocab",
+    "note": "Perpetrating: carrying out wicked or deceitful deeds.",
+    "source": "Merriam-Webster, “perpetrate”, https://www.merriam-webster.com/dictionary/perpetrate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-012",
+    "anchor": "discordant manner",
+    "layer": "vocab",
+    "note": "Discordant: harsh, clashing, and painfully out of tune.",
+    "source": "Merriam-Webster, “discordant”, https://www.merriam-webster.com/dictionary/discordant",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-013",
+    "anchor": "confinement",
+    "layer": "vocab",
+    "note": "Confinement: the period of childbirth and lying-in recovery.",
+    "source": "Merriam-Webster, “confinement”, https://www.merriam-webster.com/dictionary/confinement",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-014",
+    "anchor": "bitterest dregs",
+    "layer": "vocab",
+    "note": "Dregs: the foul, bitter sediment at the bottom of a cup.",
+    "source": "Merriam-Webster, “dregs”, https://www.merriam-webster.com/dictionary/dregs",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-015",
+    "anchor": "languished",
+    "layer": "vocab",
+    "note": "Languished: drooped, weakened, and wasted away.",
+    "source": "Merriam-Webster, “languish”, https://www.merriam-webster.com/dictionary/languish",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-016",
+    "anchor": "beast-like stupor",
+    "layer": "vocab",
+    "note": "Stupor: a numb, dazed state dulled past clear thought.",
+    "source": "Merriam-Webster, “stupor”, https://www.merriam-webster.com/dictionary/stupor",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-017",
+    "anchor": "an apostrophe",
+    "layer": "vocab",
+    "note": "Apostrophe: a speech addressed directly to an absent person or object.",
+    "source": "Merriam-Webster, “apostrophe”, https://www.merriam-webster.com/dictionary/apostrophe",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-018",
+    "anchor": "gentle gale",
+    "layer": "vocab",
+    "note": "Gale: here, a brisk, steady sailing breeze (older poetic sense).",
+    "source": "Merriam-Webster, “gale”, https://www.merriam-webster.com/dictionary/gale",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-019",
+    "anchor": "turbid waters",
+    "layer": "vocab",
+    "note": "Turbid: muddy, cloudy, and churned up.",
+    "source": "Merriam-Webster, “turbid”, https://www.merriam-webster.com/dictionary/turbid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-020",
+    "anchor": "ague as the fever",
+    "layer": "history",
+    "note": "Malaria and other wetland fevers were called “ague and fever” for their alternating bouts of violent shivering chills and burning heat.",
+    "source": "Wikipedia, “Malaria”, https://en.wikipedia.org/wiki/Malaria",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-021",
+    "anchor": "turn my canoe adrift",
+    "layer": "vocab",
+    "note": "Turn adrift: push a boat loose into the tide so pursuers cannot trace it.",
+    "source": "Merriam-Webster, “adrift”, https://www.merriam-webster.com/dictionary/adrift",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-022",
+    "anchor": "an epoch",
+    "layer": "vocab",
+    "note": "Epoch: a decisive turning point starting a new chapter of life.",
+    "source": "Merriam-Webster, “epoch”, https://www.merriam-webster.com/dictionary/epoch",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-023",
+    "anchor": "fanning wheat",
+    "layer": "history",
+    "note": "Separating harvested grain kernels from husks (“chaff”) with a hand-cranked wooden fanning mill inside a barn or yard.",
+    "source": "Wikipedia, “Winnowing”, https://en.wikipedia.org/wiki/Winnowing",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-024",
+    "anchor": "the hopper",
+    "layer": "vocab",
+    "note": "Hopper: a funnel-shaped wooden box feeding grain into a mill.",
+    "source": "Merriam-Webster, “hopper”, https://www.merriam-webster.com/dictionary/hopper",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-025",
+    "anchor": "treading-yard",
+    "layer": "history",
+    "note": "A packed earth or plank yard where horses walked over cut wheat sheaves to tread out the grain before fanning.",
+    "source": "Wikipedia, “Threshing”, https://en.wikipedia.org/wiki/Threshing",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-026",
+    "anchor": "hickory slat",
+    "layer": "vocab",
+    "note": "Slat: a narrow flat strip of tough hickory wood.",
+    "source": "Merriam-Webster, “slat”, https://www.merriam-webster.com/dictionary/slat",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-027",
+    "anchor": "overhauled by him",
+    "layer": "vocab",
+    "note": "Overhauled: caught up with and overtaken.",
+    "source": "Merriam-Webster, “overhaul”, https://www.merriam-webster.com/dictionary/overhaul",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-028",
+    "anchor": "dose of salts",
+    "layer": "history",
+    "note": "Epsom salts or Glauber’s salt, a harsh purgative laxative kept as a standard farm remedy in the nineteenth century.",
+    "source": "Wikipedia, “Magnesium sulfate”, https://en.wikipedia.org/wiki/Magnesium_sulfate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-029",
+    "anchor": "certain root,",
+    "layer": "history",
+    "note": "An African American folk charm—related to High John the Conqueror root in hoodoo tradition—carried in a pocket for protection against whippings and harm.",
+    "source": "Wikipedia, “High John the Conqueror”, https://en.wikipedia.org/wiki/High_John_the_Conqueror",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-030",
+    "anchor": "whence came",
+    "layer": "vocab",
+    "note": "Whence: from where or from what source.",
+    "source": "Merriam-Webster, “whence”, https://www.merriam-webster.com/dictionary/whence",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-031",
+    "anchor": "courage quailed",
+    "layer": "vocab",
+    "note": "Quailed: faltered and shrank back in fear.",
+    "source": "Merriam-Webster, “quail”, https://www.merriam-webster.com/dictionary/quail",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-032",
+    "anchor": "constable to the whipping-post",
+    "layer": "history",
+    "note": "County constables arrested accused people and enforced public whippings at town whipping-posts beside the county courthouse.",
+    "source": "Wikipedia, “Whipping post”, https://en.wikipedia.org/wiki/Whipping_post",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-033",
+    "anchor": "staid, sober",
+    "layer": "vocab",
+    "note": "Staid: steady, quiet, and serious in habits.",
+    "source": "Merriam-Webster, “staid”, https://www.merriam-webster.com/dictionary/staid",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-034",
+    "anchor": "horse-collars",
+    "layer": "vocab",
+    "note": "Horse-collars: padded leather rings fitted around a draft horse’s neck to pull a harness.",
+    "source": "Merriam-Webster, “horse collar”, https://www.merriam-webster.com/dictionary/horse%20collar",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-035",
+    "anchor": "spirit of insurrection",
+    "layer": "vocab",
+    "note": "Insurrection: armed uprising or open rebellion against rulers.",
+    "source": "Merriam-Webster, “insurrection”, https://www.merriam-webster.com/dictionary/insurrection",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-036",
+    "anchor": "safety-valves",
+    "layer": "history",
+    "note": "Steam engines used spring-weighted safety valves to vent dangerous pressure before boilers exploded; Douglass compares plantation Christmas drinking to this pressure valve.",
+    "source": "Wikipedia, “Safety valve”, https://en.wikipedia.org/wiki/Safety_valve",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-037",
+    "anchor": "depths of dissipation",
+    "layer": "vocab",
+    "note": "Dissipation: reckless indulgence in heavy drinking and excess.",
+    "source": "Merriam-Webster, “dissipation”, https://www.merriam-webster.com/dictionary/dissipation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-038",
+    "anchor": "wallowing",
+    "layer": "vocab",
+    "note": "Wallowing: rolling helplessly in filth or drunkenness.",
+    "source": "Merriam-Webster, “wallow”, https://www.merriam-webster.com/dictionary/wallow",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-039",
+    "anchor": "fasting",
+    "layer": "vocab",
+    "note": "Fasting: going hungry or without food.",
+    "source": "Merriam-Webster, “fast”, https://www.merriam-webster.com/dictionary/fast",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-040",
+    "anchor": "sanctifier",
+    "layer": "vocab",
+    "note": "Sanctifier: something used to make an evil deed look holy and righteous.",
+    "source": "Merriam-Webster, “sanctify”, https://www.merriam-webster.com/dictionary/sanctify",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-041",
+    "anchor": "Reformed Methodist Church",
+    "layer": "history",
+    "note": "An early nineteenth-century branch of Methodism on Maryland’s Eastern Shore; Douglass sharply contrasts its ministers’ revival piety with their daily cruelty.",
+    "source": "Wikipedia, “Methodism”, https://en.wikipedia.org/wiki/Methodism",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-042",
+    "anchor": "button-hole lower",
+    "layer": "vocab",
+    "note": "Take down a button-hole lower: to humble or knock down a peg.",
+    "source": "Wiktionary, “take down a peg”, https://en.wiktionary.org/wiki/take_down_a_peg",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-043",
+    "anchor": "vindicate his conduct",
+    "layer": "vocab",
+    "note": "Vindicate: to defend or clear oneself of blame.",
+    "source": "Merriam-Webster, “vindicate”, https://www.merriam-webster.com/dictionary/vindicate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-044",
+    "anchor": "indeed presumptuous",
+    "layer": "vocab",
+    "note": "Presumptuous: overstepping bounds with bold arrogance.",
+    "source": "Merriam-Webster, “presumptuous”, https://www.merriam-webster.com/dictionary/presumptuous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-045",
+    "anchor": "love-feast",
+    "layer": "history",
+    "note": "A traditional Methodist worship meal where congregants shared bread and water and spoke openly of their religious experiences.",
+    "source": "Wikipedia, “Agape feast”, https://en.wikipedia.org/wiki/Agape_feast",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-046",
+    "anchor": "ardently",
+    "layer": "vocab",
+    "note": "Ardently: eagerly, warmly, and with intense devotion.",
+    "source": "Merriam-Webster, “ardent”, https://www.merriam-webster.com/dictionary/ardent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-047",
+    "anchor": "thirty-nine lashes",
+    "layer": "history",
+    "note": "Drawn from Deuteronomy 25:3 (“forty stripes he may give him, and not exceed”), thirty-nine lashes became the standard statutory whipping limit in Southern laws.",
+    "source": "Wikipedia, “Deuteronomy 25”, https://en.wikipedia.org/wiki/Deuteronomy_25",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-048",
+    "anchor": "my agency",
+    "layer": "vocab",
+    "note": "Agency: active help, effort, or means.",
+    "source": "Merriam-Webster, “agency”, https://www.merriam-webster.com/dictionary/agency",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-049",
+    "anchor": "imbue their minds",
+    "layer": "vocab",
+    "note": "Imbue: to fill or inspire deeply with a feeling or conviction.",
+    "source": "Merriam-Webster, “imbue”, https://www.merriam-webster.com/dictionary/imbue",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-050",
+    "anchor": "frightful liability",
+    "layer": "vocab",
+    "note": "Liability: constant legal risk or exposure to capture.",
+    "source": "Merriam-Webster, “liability”, https://www.merriam-webster.com/dictionary/liability",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-051",
+    "anchor": "rather bear those ills we had",
+    "layer": "allusion",
+    "note": "Quotes Hamlet’s “To be, or not to be” soliloquy in Shakespeare’s Hamlet (3.1.81–82), weighing familiar suffering against unknown dangers.",
+    "source": "Wikipedia, “To be, or not to be”, https://en.wikipedia.org/wiki/To_be,_or_not_to_be",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-052",
+    "anchor": "Patrick Henry",
+    "layer": "allusion",
+    "note": "American Revolutionary orator whose March 1775 Virginia convention speech famously declared, “Give me liberty, or give me death!”",
+    "source": "Wikipedia, “Patrick Henry”, https://en.wikipedia.org/wiki/Patrick_Henry",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-053",
+    "anchor": "wrote several protections",
+    "layer": "history",
+    "note": "Written travel passes forged in an enslaver’s name authorizing enslaved bearers to travel toward Baltimore without arrest by patrols.",
+    "source": "Wikipedia, “Slave pass”, https://en.wikipedia.org/wiki/Slave_pass",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-054",
+    "anchor": "in a “scrape,”",
+    "layer": "vocab",
+    "note": "Scrape: a troublesome predicament, fight, or jam.",
+    "source": "Merriam-Webster, “scrape”, https://www.merriam-webster.com/dictionary/scrape",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-055",
+    "anchor": "hinder concert",
+    "layer": "vocab",
+    "note": "Concert: united agreement or coordinated action together.",
+    "source": "Merriam-Webster, “concert”, https://www.merriam-webster.com/dictionary/concert",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-056",
+    "anchor": "fiends from perdition",
+    "layer": "vocab",
+    "note": "Perdition: hell and eternal damnation.",
+    "source": "Merriam-Webster, “perdition”, https://www.merriam-webster.com/dictionary/perdition",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-057",
+    "anchor": "into Alabama",
+    "layer": "place",
+    "note": "A booming Deep South cotton state where enslaved people transported from Maryland faced brutal labor and permanent exile from kin.",
+    "source": "Wikipedia, “Alabama”, https://en.wikipedia.org/wiki/Alabama",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-058",
+    "anchor": "Fell’s Point",
+    "layer": "place",
+    "note": "Baltimore’s bustling maritime shipbuilding district on the Patapsco harbor, home to shipyards, dry docks, and caulkers.",
+    "source": "Wikipedia, “Fells Point, Baltimore”, https://en.wikipedia.org/wiki/Fells_Point,_Baltimore",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-059",
+    "anchor": "learn how to calk",
+    "layer": "history",
+    "note": "Caulking (spelled “calking” in nineteenth-century America) was the skilled trade of driving tarred hemp rope (oakum) into wooden ship seams to make hulls watertight.",
+    "source": "Wikipedia, “Caulking”, https://en.wikipedia.org/wiki/Caulking",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-060",
+    "anchor": "man-of-war brigs",
+    "layer": "history",
+    "note": "Fast two-masted square-rigged warships; Baltimore shipyards were renowned for building swift brigs for foreign navies including Mexico.",
+    "source": "Wikipedia, “Brig”, https://en.wikipedia.org/wiki/Brig",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-061",
+    "anchor": "beck and call",
+    "layer": "vocab",
+    "note": "Beck and call: complete readiness to obey every instant command.",
+    "source": "Merriam-Webster, “beck and call”, https://www.merriam-webster.com/dictionary/beck%20and%20call",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-062",
+    "anchor": "cant this timber",
+    "layer": "vocab",
+    "note": "Cant: to tilt, roll, or tip a heavy beam onto its side.",
+    "source": "Merriam-Webster, “cant”, https://www.merriam-webster.com/dictionary/cant",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-063",
+    "anchor": "end of this fall",
+    "layer": "vocab",
+    "note": "Fall: the hauling rope of a ship-yard pulley block and tackle.",
+    "source": "Merriam-Webster, “fall”, https://www.merriam-webster.com/dictionary/fall",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-064",
+    "anchor": "cold chisel",
+    "layer": "vocab",
+    "note": "Cold chisel: a tempered steel chisel for cutting cold metal.",
+    "source": "Merriam-Webster, “cold chisel”, https://www.merriam-webster.com/dictionary/cold%20chisel",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-065",
+    "anchor": "bear a hand",
+    "layer": "vocab",
+    "note": "Bear a hand: nautical command meaning to lend help quickly.",
+    "source": "Merriam-Webster, “bear a hand”, https://www.merriam-webster.com/dictionary/bear%20a%20hand",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-066",
+    "anchor": "steam-box",
+    "layer": "history",
+    "note": "A long sealed wooden box piped with hot steam to soften thick oak ship planks so carpenters could bend them around a hull.",
+    "source": "Wikipedia, “Steam bending”, https://en.wikipedia.org/wiki/Steam_bending",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-067",
+    "anchor": "bowse",
+    "layer": "vocab",
+    "note": "Bowse: nautical verb meaning to haul hard with ropes and tackle.",
+    "source": "Merriam-Webster, “bowse”, https://www.merriam-webster.com/dictionary/bowse",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-068",
+    "anchor": "heat up some pitch",
+    "layer": "vocab",
+    "note": "Pitch: thick melted pine tar poured over caulked seams to waterproof wooden hulls.",
+    "source": "Merriam-Webster, “pitch”, https://www.merriam-webster.com/dictionary/pitch",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-069",
+    "anchor": "knocked off",
+    "layer": "vocab",
+    "note": "Knocked off: stopped work together in a sudden strike.",
+    "source": "Merriam-Webster, “knock off”, https://www.merriam-webster.com/dictionary/knock%20off",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-070",
+    "anchor": "the journeymen",
+    "layer": "history",
+    "note": "Fully trained craftsmen who had completed apprenticeships and earned regular daily wages, distinct from apprentices like Douglass.",
+    "source": "Wikipedia, “Journeyman”, https://en.wikipedia.org/wiki/Journeyman",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-071",
+    "anchor": "hectoring",
+    "layer": "vocab",
+    "note": "Hectoring: bullying, badgering, and intimidating cruelly.",
+    "source": "Merriam-Webster, “hector”, https://www.merriam-webster.com/dictionary/hector",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-072",
+    "anchor": "handspikes",
+    "layer": "vocab",
+    "note": "Handspikes: stout wooden or iron bars used as levers to shift heavy timbers.",
+    "source": "Merriam-Webster, “handspike”, https://www.merriam-webster.com/dictionary/handspike",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-073",
+    "anchor": "Lynch law",
+    "layer": "history",
+    "note": "Extrajudicial mob violence and execution without trial, named after Virginia justice Charles Lynch and used to terrorize Black people without legal recourse.",
+    "source": "Wikipedia, “Lynching”, https://en.wikipedia.org/wiki/Lynching",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-074",
+    "anchor": "Esquire Watson’s",
+    "layer": "history",
+    "note": "“Esquire” was the customary honorific for local magistrates and justices of the peace authorized to issue criminal warrants.",
+    "source": "Wikipedia, “Esquire”, https://en.wikipedia.org/wiki/Esquire",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-075",
+    "anchor": "mallet and irons",
+    "layer": "history",
+    "note": "Ship caulkers used a distinctive long-headed wooden mallet and chisel-like steel caulking irons to pack oakum tightly between planks.",
+    "source": "Wikipedia, “Caulking”, https://en.wikipedia.org/wiki/Caulking",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch10-076",
+    "anchor": "grim-visaged",
+    "layer": "allusion",
+    "note": "Echoes Shakespeare’s history play Richard III (1.1.9), “Grim-visag’d war hath smooth’d his wrinkled front,” meaning fierce-looking.",
+    "source": "Wikipedia, “Richard III (play)”, https://en.wikipedia.org/wiki/Richard_III_(play)",
+    "status": "draft",
+    "checker": null
+  }
+]

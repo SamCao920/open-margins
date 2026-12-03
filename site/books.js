@@ -78,5 +78,13 @@ window.OMBOOKS = {
     textNote: 'Published in 1886 as Strange Case of Dr Jekyll and Mr Hyde; the dedication to Katharine de Mattos is not included in the reader.',
     blurb: 'A London lawyer investigates the strange link between his respectable friend Dr. Henry Jekyll and the violent, mysterious Edward Hyde.',
     meta: 'The complete novella, in ten chapters'
+  },
+  'frederick-douglass': {
+    form: 'Memoir', notes: 328,
+    title: 'Narrative of the Life of Frederick Douglass', coverTitle: 'Narrative of the Life<br>of Frederick Douglass', sub: 'An American Slave', author: 'Frederick Douglass', year: 1845, chapters: 11,
+    unit: 'Chapter', cloth: '#2b2438', gutenberg: 23, coverClass: 'xlong',
+    textNote: 'Published in 1845 as Narrative of the Life of Frederick Douglass, an American Slave; the preface by William Lloyd Garrison, the letter from Wendell Phillips, and the appendix are not included in the reader.',
+    blurb: 'Born enslaved on Maryland’s Eastern Shore, Frederick Douglass recounts his bondage, self-education, and flight to freedom.',
+    meta: 'The complete narrative, in eleven chapters'
   }
 };
