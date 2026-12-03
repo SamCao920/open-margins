@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ch11-001",
+    "anchor": "Wandsworth and Battersea",
+    "layer": "place",
+    "note": "Adjoining riverside districts on the south bank of the Thames downriver from Richmond toward central London.",
+    "source": "Wikipedia, “Wandsworth”, https://en.wikipedia.org/wiki/Wandsworth",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-002",
+    "anchor": "Megatherium",
+    "layer": "history",
+    "note": "Extinct elephant-sized South American ground sloth whose fossil skeleton was one of the prize displays of nineteenth-century natural history museums.",
+    "source": "Wikipedia, “Megatherium”, https://en.wikipedia.org/wiki/Megatherium",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-003",
+    "anchor": "Brontosaurus",
+    "layer": "history",
+    "note": "Huge long-necked sauropod dinosaur named by American paleontologist Othniel Charles Marsh in 1879 during the late-Victorian fossil rush.",
+    "source": "Wikipedia, “Brontosaurus”, https://en.wikipedia.org/wiki/Brontosaurus",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-004",
+    "anchor": "South Kensington",
+    "layer": "place",
+    "note": "London’s Victorian museum district, home to the Natural History Museum (opened 1881) and the South Kensington Museum (now the V&A and Science Museum).",
+    "source": "Wikipedia, “South Kensington”, https://en.wikipedia.org/wiki/South_Kensington",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-005",
+    "anchor": "saltpetre",
+    "layer": "history",
+    "note": "Potassium nitrate, the essential oxidizing salt mixed with charcoal and sulfur to make traditional black gunpowder.",
+    "source": "Wikipedia, “Potassium nitrate”, https://en.wikipedia.org/wiki/Potassium_nitrate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-006",
+    "anchor": "deliquesced",
+    "layer": "vocab",
+    "note": "Deliquesced: dissolved gradually into liquid by absorbing moisture from air.",
+    "source": "Wiktionary, “deliquesce”, https://en.wiktionary.org/wiki/deliquesce",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-007",
+    "anchor": "area‘ of a London house",
+    "layer": "history",
+    "note": "A sunken basement courtyard just below street pavement in Georgian and Victorian London townhouses, walled off by iron railings.",
+    "source": "Wikipedia, “Area (architecture)”, https://en.wikipedia.org/wiki/Area_(architecture)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-008",
+    "anchor": "signal-box",
+    "layer": "history",
+    "note": "A trackside British railway cabin where signalmen pulled tall manual iron levers to throw switches and semaphore signals.",
+    "source": "Wikipedia, “Signal box”, https://en.wikipedia.org/wiki/Signal_box",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-009",
+    "anchor": "derelict",
+    "layer": "vocab",
+    "note": "Derelict: abandoned and left to crumble into ruin.",
+    "source": "Merriam-Webster, “derelict”, https://www.merriam-webster.com/dictionary/derelict",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-010",
+    "anchor": "Philosophical Transactions",
+    "layer": "history",
+    "note": "Philosophical Transactions of the Royal Society, launched in London in 1665 and still the world’s oldest continuously published science journal.",
+    "source": "Wikipedia, “Philosophical Transactions of the Royal Society”, https://en.wikipedia.org/wiki/Philosophical_Transactions_of_the_Royal_Society",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-011",
+    "anchor": "The Land of the Leal",
+    "layer": "allusion",
+    "note": "“The Land o’ the Leal” (1798), a mournful Scottish song by Carolina, Lady Nairne about peaceful rest after death, set to a slow march.",
+    "source": "Wikipedia, “Carolina Nairne”, https://en.wikipedia.org/wiki/Carolina_Nairne",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-012",
+    "anchor": "cancan",
+    "layer": "history",
+    "note": "A lively, high-kicking French stage dance that became a sensation in Parisian music halls and cabarets from the 1840s onward.",
+    "source": "Wikipedia, “Cancan”, https://en.wikipedia.org/wiki/Cancan",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-013",
+    "anchor": "that was camphor",
+    "layer": "history",
+    "note": "A pungent, waxy crystalline solid distilled from camphor-laurel wood; used in nineteenth-century medicine and mothproofing, it burns brightly without wicks.",
+    "source": "Wikipedia, “Camphor”, https://en.wikipedia.org/wiki/Camphor",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-014",
+    "anchor": "sepia painting",
+    "layer": "vocab",
+    "note": "Sepia: reddish-brown pigment originally prepared from cuttlefish or squid ink sacs.",
+    "source": "Merriam-Webster, “sepia”, https://www.merriam-webster.com/dictionary/sepia",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-015",
+    "anchor": "fossil Belemnite",
+    "layer": "history",
+    "note": "Extinct squid-like Mesozoic cephalopods; in the 1820s, Dorset fossilist Mary Anning and Elizabeth Philpot revived millions-of-years-old fossilized belemnite ink for drawings.",
+    "source": "Wikipedia, “Belemnitida”, https://en.wikipedia.org/wiki/Belemnitida",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-016",
+    "anchor": "steatite",
+    "layer": "vocab",
+    "note": "Steatite: soapstone, a soft magnesium-rich rock easily carved into idols.",
+    "source": "Wiktionary, “steatite”, https://en.wiktionary.org/wiki/steatite",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-017",
+    "anchor": "lignite",
+    "layer": "vocab",
+    "note": "Lignite: soft brownish-black low-grade coal keeping traces of wood grain.",
+    "source": "Wiktionary, “lignite”, https://en.wiktionary.org/wiki/lignite",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-018",
+    "anchor": "Eureka",
+    "layer": "allusion",
+    "note": "Greek for “I have found it!”—traditionally shouted by the mathematician Archimedes on realizing how water displacement measures volume.",
+    "source": "Wikipedia, “Eureka (word)”, https://en.wikipedia.org/wiki/Eureka_(word)",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-019",
+    "anchor": "made my essay",
+    "layer": "vocab",
+    "note": "Essay: here meaning a practical test or trial attempt.",
+    "source": "Merriam-Webster, “essay”, https://www.merriam-webster.com/dictionary/essay",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch11-020",
+    "anchor": "turfed",
+    "layer": "vocab",
+    "note": "Turfed: carpeted smoothly with grassy sod.",
+    "source": "Merriam-Webster, “turf”, https://www.merriam-webster.com/dictionary/turf",
+    "status": "draft",
+    "checker": null
+  }
+]

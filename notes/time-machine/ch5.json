@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ch5-001",
+    "anchor": "Dresden china",
+    "layer": "history",
+    "note": "Delicate hard-paste porcelain figurines and tableware made near Dresden in Meissen, Germany, famed across Europe since the eighteenth century.",
+    "source": "Wikipedia, “Meissen porcelain”, https://en.wikipedia.org/wiki/Meissen_porcelain",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-002",
+    "anchor": "frugivorous",
+    "layer": "vocab",
+    "note": "Frugivorous: feeding exclusively or primarily on fruit.",
+    "source": "Wiktionary, “frugivorous”, https://en.wiktionary.org/wiki/frugivorous",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-003",
+    "anchor": "Phœnician",
+    "layer": "history",
+    "note": "Ancient seafaring Semitic civilization (c. 1500–300 BCE) based along the coast of modern Lebanon, renowned for trade, purple dye, and carved stonework.",
+    "source": "Wikipedia, “Phoenicia”, https://en.wikipedia.org/wiki/Phoenicia",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-004",
+    "anchor": "dilapidated",
+    "layer": "vocab",
+    "note": "Dilapidated: fallen into partial ruin through age, weather, or neglect.",
+    "source": "Merriam-Webster, “dilapidated”, https://www.merriam-webster.com/dictionary/dilapidated",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-005",
+    "anchor": "noun substantives",
+    "layer": "vocab",
+    "note": "Old-fashioned grammar term for nouns proper (naming things) versus descriptive adjectives.",
+    "source": "Merriam-Webster, “substantive”, https://www.merriam-webster.com/dictionary/substantive",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-006",
+    "anchor": "indolent",
+    "layer": "vocab",
+    "note": "Indolent: lazily relaxed, idle, and averse to effort.",
+    "source": "Merriam-Webster, “indolent”, https://www.merriam-webster.com/dictionary/indolent",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-007",
+    "anchor": "Ichthyosaurus",
+    "layer": "history",
+    "note": "Extinct dolphin-shaped Jurassic marine reptile whose skeletons, unearthed along England’s Dorset coast, helped popularize prehistoric extinction in Victorian science.",
+    "source": "Wikipedia, “Ichthyosaurus”, https://en.wikipedia.org/wiki/Ichthyosaurus",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch5-008",
+    "anchor": "garments",
+    "layer": "vocab",
+    "note": "Garments: articles of clothing or outer dress.",
+    "source": "Merriam-Webster, “garment”, https://www.merriam-webster.com/dictionary/garment",
+    "status": "draft",
+    "checker": null
+  }
+]

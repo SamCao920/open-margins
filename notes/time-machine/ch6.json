@@ -1,0 +1,101 @@
+[
+  {
+    "id": "ch6-001",
+    "anchor": "Thames had shifted",
+    "layer": "place",
+    "note": "Southern England’s main river flowing past Richmond and central London toward the North Sea, wandering slightly over millennia.",
+    "source": "Wikipedia, “River Thames”, https://en.wikipedia.org/wiki/River_Thames",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-002",
+    "anchor": "under a cupola",
+    "layer": "vocab",
+    "note": "Cupola: a small domed roof or rounded turret crowning a structure.",
+    "source": "Merriam-Webster, “cupola”, https://www.merriam-webster.com/dictionary/cupola",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-003",
+    "anchor": "obelisk",
+    "layer": "vocab",
+    "note": "Obelisk: a tall, four-sided tapering stone monument ending in a pointed pyramid.",
+    "source": "Merriam-Webster, “obelisk”, https://www.merriam-webster.com/dictionary/obelisk",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-004",
+    "anchor": "precocious",
+    "layer": "vocab",
+    "note": "Precocious: showing advanced mental or physical traits unusually early.",
+    "source": "Merriam-Webster, “precocious”, https://www.merriam-webster.com/dictionary/precocious",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-005",
+    "anchor": "ameliorating",
+    "layer": "vocab",
+    "note": "Ameliorating: making harsh or troublesome conditions better and easier.",
+    "source": "Merriam-Webster, “ameliorate”, https://www.merriam-webster.com/dictionary/ameliorate",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-006",
+    "anchor": "subjugation",
+    "layer": "vocab",
+    "note": "Subjugation: complete conquest or bringing under forced control.",
+    "source": "Merriam-Webster, “subjugation”, https://www.merriam-webster.com/dictionary/subjugation",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-007",
+    "anchor": "horticulture",
+    "layer": "vocab",
+    "note": "Horticulture: the science and practice of cultivating gardens, fruits, and flowers.",
+    "source": "Merriam-Webster, “horticulture”, https://www.merriam-webster.com/dictionary/horticulture",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-008",
+    "anchor": "rotundity",
+    "layer": "vocab",
+    "note": "Rotundity: rounded fullness or plumpness of build.",
+    "source": "Merriam-Webster, “rotundity”, https://www.merriam-webster.com/dictionary/rotundity",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-009",
+    "anchor": "connubial",
+    "layer": "vocab",
+    "note": "Connubial: relating to marriage or the bond between spouses.",
+    "source": "Merriam-Webster, “connubial”, https://www.merriam-webster.com/dictionary/connubial",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-010",
+    "anchor": "eroticism",
+    "layer": "vocab",
+    "note": "Eroticism: sexual feeling, desire, or sensuous attraction.",
+    "source": "Merriam-Webster, “eroticism”, https://www.merriam-webster.com/dictionary/eroticism",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch6-011",
+    "anchor": "languor",
+    "layer": "vocab",
+    "note": "Languor: dreamy listlessness or lack of physical drive.",
+    "source": "Merriam-Webster, “languor”, https://www.merriam-webster.com/dictionary/languor",
+    "status": "draft",
+    "checker": null
+  }
+]

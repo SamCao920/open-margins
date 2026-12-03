@@ -1,0 +1,83 @@
+[
+  {
+    "id": "ch2-001",
+    "anchor": "octagonal",
+    "layer": "vocab",
+    "note": "Octagonal: eight-sided in shape or ground plan.",
+    "source": "Merriam-Webster, “octagonal”, https://www.merriam-webster.com/dictionary/octagonal",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-002",
+    "anchor": "sconces",
+    "layer": "vocab",
+    "note": "Sconces: wall-mounted brackets designed to hold candles or lamps.",
+    "source": "Merriam-Webster, “sconce”, https://www.merriam-webster.com/dictionary/sconce",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-003",
+    "anchor": "below the threshold",
+    "layer": "history",
+    "note": "Nineteenth-century psychophysics measured the sensory threshold (limen)—the minimum intensity needed before a physical stimulus registers in conscious awareness.",
+    "source": "Wikipedia, “Gustav Fechner”, https://en.wikipedia.org/wiki/Gustav_Fechner",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-004",
+    "anchor": "unhinged",
+    "layer": "vocab",
+    "note": "Unhinged: mentally unstable, disorganized, or knocked off balance.",
+    "source": "Merriam-Webster, “unhinged”, https://www.merriam-webster.com/dictionary/unhinged",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-005",
+    "anchor": "rock crystal",
+    "layer": "vocab",
+    "note": "Rock crystal: pure, transparent, colorless quartz prism used in precision optics.",
+    "source": "Wikipedia, “Quartz”, https://en.wikipedia.org/wiki/Quartz",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-006",
+    "anchor": "quack",
+    "layer": "vocab",
+    "note": "Quack: an ignorant pretender who falsely claims scientific or medical skill.",
+    "source": "Merriam-Webster, “quack”, https://www.merriam-webster.com/dictionary/quack",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-007",
+    "anchor": "interminable",
+    "layer": "vocab",
+    "note": "Interminable: seemingly endless or tiresomely drawn out.",
+    "source": "Merriam-Webster, “interminable”, https://www.merriam-webster.com/dictionary/interminable",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-008",
+    "anchor": "light a spill",
+    "layer": "vocab",
+    "note": "Spill: a thin rolled strip of paper or wood sliver used to light pipes.",
+    "source": "Wiktionary, “spill”, https://en.wiktionary.org/wiki/spill",
+    "status": "draft",
+    "checker": null
+  },
+  {
+    "id": "ch2-009",
+    "anchor": "ghost you showed us",
+    "layer": "history",
+    "note": "Victorian theaters and parlors staged spectral apparitions like Pepper’s ghost (1862), projecting offstage actors onto angled glass panes.",
+    "source": "Wikipedia, “Pepper’s ghost”, https://en.wikipedia.org/wiki/Pepper%27s_ghost",
+    "status": "draft",
+    "checker": null
+  }
+]

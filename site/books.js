@@ -95,5 +95,14 @@ window.OMBOOKS = {
     textNote: 'First published in 1818; this is the revised third-edition text of 1831 (with Elizabeth Lavenza introduced as an adopted child rather than Victor’s blood cousin), set in the reader across twenty-eight sections (Letters I–IV and Chapters I–XXIV).',
     blurb: 'Obsessed with uncovering the secret of animation, a young Genevan scientist brings a sentient being to life—and abandons his creation to grief and vengeance.',
     meta: 'The complete 1831 novel, in four letters and twenty-four chapters'
+  },
+  'time-machine': {
+    form: 'Novella', notes: 217,
+    title: 'The Time Machine', coverTitle: 'The Time<br>Machine', sub: 'An Invention', author: 'H. G. Wells', year: 1895, chapters: 17,
+    unit: 'Chapter', cloth: '#26313d', gutenberg: 35, coverClass: 'long',
+    titles: ['Introduction', 'The Machine', 'The Time Traveller Returns', 'Time Travelling', 'In the Golden Age', 'The Sunset of Mankind', 'A Sudden Shock', 'Explanation', 'The Morlocks', 'When Night Came', 'The Palace of Green Porcelain', 'In the Darkness', 'The Trap of the White Sphinx', 'The Further Vision', 'The Time Traveller’s Return', 'After the Story', 'Epilogue'],
+    textNote: 'First published in book form in 1895 (Heinemann); text follows Project Gutenberg’s HTML edition with its sixteen numbered chapters and Epilogue preserved, and precomposed ellipses set as three dots for typing mode.',
+    blurb: 'A Victorian scientist builds a brass-and-quartz machine to cross the Fourth Dimension and journeys eight hundred thousand years forward—then to the dying edge of Earth.',
+    meta: 'The complete 1895 novella, in sixteen chapters and an epilogue'
   }
 };
