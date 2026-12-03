@@ -18,7 +18,7 @@
       : '<span class="cover-frame">' + title + '<span class="cover-rule"></span><span class="cover-sub">' + esc(b.sub) + '</span><span class="cover-author">' + esc(b.author) +
         '</span><span class="logo"></span></span>';
     const spine = '<span class="cover-face cover-spine" aria-hidden="true"><span class="spine-band"></span><span class="cover-spine-title">' +
-      esc(b.title.split(',')[0]) + '</span><span class="spine-band"></span><span class="cover-spine-author">' +
+      esc(b.spineTitle || b.title.split(',')[0]) + '</span><span class="spine-band"></span><span class="spine-author">' +
       esc(b.author.replace(', ed.', '')) + '</span></span>';
     return '<span class="cover-face cover-back" aria-hidden="true"></span>' +
       '<span class="cover-face cover-back-inner" aria-hidden="true"></span>' +
@@ -56,15 +56,17 @@
     }).join('');
   }
 
-  // Spines: height and width vary a little with the book, deterministically.
+  // Spines: show a curated selection of featured volumes on the front shelf.
   function renderShelf(el) {
-    const ids = Object.keys(BOOKS);
+    const all = Object.keys(BOOKS);
+    const featured = all.filter(id => BOOKS[id].featured);
+    const ids = featured.length ? featured : all;
     el.innerHTML = ids.map((id, i) => {
       const b = BOOKS[id];
       const h = 19 + ((b.title.length * 7 + i * 3) % 5) * .6;
       const w = 3.3 + Math.min(b.chapters, 45) / 45 * 1.2;
       return '<li class="spine-item"><a class="spine" href="book.html?book=' + id + '" style="--cloth:' + b.cloth + ';--h:' + h.toFixed(2) + 'em;--w:' + w.toFixed(2) + 'em" aria-label="' + esc(b.title) + ', ' + esc(b.author) + '">' +
-        '<span class="spine-band"></span><span class="spine-title">' + esc(b.title.split(',')[0]) + '</span><span class="spine-band"></span><span class="spine-author">' + esc(b.author.replace(', ed.', '')) + '</span></a></li>';
+        '<span class="spine-band"></span><span class="spine-title">' + esc(b.spineTitle || b.title.split(',')[0]) + '</span><span class="spine-band"></span><span class="spine-author">' + esc(b.author.replace(', ed.', '')) + '</span></a></li>';
     }).join('');
   }
 

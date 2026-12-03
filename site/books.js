@@ -1,7 +1,7 @@
 // The library: one registry shared by every page and script.
 window.OMBOOKS = {
   'lord-jim': {
-    form: 'Novel', notes: 2957,
+    form: 'Novel', featured: true, notes: 2957,
     title: 'Lord Jim', sub: 'A Tale', author: 'Joseph Conrad', year: 1900, chapters: 45,
     unit: 'Chapter', cloth: '#22403a', gutenberg: 5658,
     blurb: 'A parson’s son trains for a life of adventure at sea.',
@@ -15,14 +15,14 @@ window.OMBOOKS = {
     meta: 'The complete novella, in three parts'
   },
   'ivan-ilyich': {
-    form: 'Novella', notes: 362,
+    form: 'Novella', featured: true, notes: 362,
     title: 'The Death of Ivan Ilyich', coverTitle: 'The Death of<br>Ivan Ilyich', sub: 'A Novella', author: 'Leo Tolstoy', year: 1886, chapters: 12,
     unit: 'Chapter', cloth: '#2f3a52', gutenberg: 79990, translator: 'Constance Garnett',
     blurb: 'A Russian judge\u2019s colleagues read of his death in the newspaper, and the story goes back to show how he lived.',
     meta: 'The complete novella, in twelve chapters'
   },
   'bartleby': {
-    form: 'Story', notes: 306,
+    form: 'Story', featured: true, notes: 306,
     title: 'Bartleby, the Scrivener', coverTitle: 'Bartleby,<br>the Scrivener', sub: 'A Story', author: 'Herman Melville', year: 1853, chapters: 6,
     unit: 'Part', cloth: '#5a3e2b', gutenberg: 11231,
     blurb: 'A Wall Street lawyer hires a quiet copyist who answers every request with the same polite refusal.',
@@ -37,7 +37,7 @@ window.OMBOOKS = {
     meta: 'The complete novel, in twelve chapters'
   },
   'romantic-poets': {
-    form: 'Poetry', notes: 732,
+    form: 'Poetry', featured: true, notes: 732,
     title: 'The Romantic Poets', coverTitle: 'The Romantic<br>Poets', sub: 'From the Golden Treasury', author: 'F. T. Palgrave, ed.', year: 1861, chapters: 12,
     unit: 'Poet', cloth: '#3f4a3a', gutenberg: 19221, verse: true, coverClass: 'xlong',
     titles: ['William Wordsworth', 'Walter Scott', 'Samuel Taylor Coleridge', 'Robert Southey', 'Charles Lamb', 'Thomas Campbell', 'Thomas Moore', 'Lord Byron', 'Percy Bysshe Shelley', 'John Keats', 'Thomas Hood', 'Hartley Coleridge, Allan Cunningham, and Charles Wolfe'],
@@ -55,7 +55,7 @@ window.OMBOOKS = {
     meta: 'The complete novella, in thirty chapters'
   },
   'great-gatsby': {
-    form: 'Novel', notes: 826,
+    form: 'Novel', featured: true, notes: 826,
     title: 'The Great Gatsby', coverTitle: 'The Great<br>Gatsby', sub: 'A Novel', author: 'F. Scott Fitzgerald', year: 1925, chapters: 9,
     unit: 'Chapter', cloth: '#1b2d45', gutenberg: 64317, coverClass: 'long',
     textNote: 'The dedication and the epigraph are not included in the reader.',
@@ -81,14 +81,14 @@ window.OMBOOKS = {
   },
   'frederick-douglass': {
     form: 'Memoir', notes: 328,
-    title: 'Narrative of the Life of Frederick Douglass', coverTitle: 'Narrative of the Life<br>of Frederick Douglass', sub: 'An American Slave', author: 'Frederick Douglass', year: 1845, chapters: 11,
-    unit: 'Chapter', cloth: '#2b2438', gutenberg: 23, coverClass: 'xlong',
+    title: 'Narrative of the Life of Frederick Douglass', coverTitle: 'The Life of<br>Douglass', spineTitle: 'Life of Douglass', sub: 'An American Slave', author: 'Frederick Douglass', year: 1845, chapters: 11,
+    unit: 'Chapter', cloth: '#2b2438', gutenberg: 23, coverClass: 'long',
     textNote: 'Published in 1845 as Narrative of the Life of Frederick Douglass, an American Slave; the preface by William Lloyd Garrison, the letter from Wendell Phillips, and the appendix are not included in the reader.',
     blurb: 'Born enslaved on Maryland’s Eastern Shore, Frederick Douglass recounts his bondage, self-education, and flight to freedom.',
     meta: 'The complete narrative, in eleven chapters'
   },
   'frankenstein': {
-    form: 'Novel', notes: 347,
+    form: 'Novel', featured: true, notes: 347,
     title: 'Frankenstein', coverTitle: 'Frankenstein', sub: 'Or, The Modern Prometheus', author: 'Mary Shelley', year: 1818, chapters: 28,
     unit: 'Section', cloth: '#243536', gutenberg: 84, coverClass: 'long',
     titles: ['Letter I', 'Letter II', 'Letter III', 'Letter IV', 'Chapter I', 'Chapter II', 'Chapter III', 'Chapter IV', 'Chapter V', 'Chapter VI', 'Chapter VII', 'Chapter VIII', 'Chapter IX', 'Chapter X', 'Chapter XI', 'Chapter XII', 'Chapter XIII', 'Chapter XIV', 'Chapter XV', 'Chapter XVI', 'Chapter XVII', 'Chapter XVIII', 'Chapter XIX', 'Chapter XX', 'Chapter XXI', 'Chapter XXII', 'Chapter XXIII', 'Chapter XXIV'],
